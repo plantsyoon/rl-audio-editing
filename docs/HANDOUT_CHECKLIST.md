@@ -1,7 +1,7 @@
 # HANDOUT_CHECKLIST — 과제 안내문 대조표
 
 - 대조 기준: `../project_handout.pdf` p.3(팀 구성), p.5(제출 방법), p.6(보고서 내용), p.7(평가 기준), p.8(주의사항).
-- 대상 덱: `presentation/Reinforcement_Learning_Project_Final.pptx`(61장) / 같은 내용의 PDF(2026-12-07 슬라이드 29·32·46 수정 후 다시 렌더링).
+- 대상 덱: `presentation/Reinforcement_Learning_Project_Final.pptx`(62장) / 같은 내용의 PDF(2026-12-07 RL-test 결과 반영·A20 추가 후 다시 렌더링).
 - 점검일: 2026-12-07. 슬라이드 번호 = Final 덱 번호. 경로 = 저장소 루트 기준.
 - 상태: 완료 / 부분 / 미완료.
 
@@ -28,7 +28,7 @@
 | 요구 항목 | 상태 | 근거 / 남은 일 |
 |---|---|---|
 | 팀원 1명의 GitHub에 코드 게시 | 완료 | `https://github.com/plantsyoon/rl-audio-editing` (public, 2026-12-07). 로그인 없이 접근 확인. |
-| README에 설치·실행 방법 | 부분 | `README.md` §1(설치·데이터·명령·예상 출력, 2026-12-07 새 가상환경에서 실행 확인), 알고리즘별 명령은 `docs/REPRODUCTION.md` §6. 한계: `aecrl/data/table.npz`를 넣지 않아 저장소만으로는 테스트·학습·재평가를 실행할 수 없다(공개 여부는 사용자 결정). |
+| README에 설치·실행 방법 | 완료 | `README.md` §1(설치·데이터·명령·예상 출력, 2026-12-07 새 가상환경에서 실행 확인), 알고리즘별 명령은 `docs/REPRODUCTION.md` §6. `aecrl/data/table.npz` 등 학습용 표를 2026-12-07 공개해 저장소만으로 테스트·학습·재평가·RL-test 재현을 실행할 수 있다. |
 | 학습 모델 다운로드 링크 (README) | 완료 | Release v1.0 `model_bundle.tar.gz`. 로그인 없이 받아 크기 55,949,870 B, sha256 일치 확인(2026-12-07). |
 | 보고서 PPT를 GitHub에서 볼 수 있게 | 완료 | Final pptx·pdf가 저장소 `presentation/`에 있고 README 첫 표에 링크. 로그인 없이 접근 확인. |
 | Cyber Campus 제출 | 미완료 | 사용자가 직접 제출(기한 2026-12-09). |
@@ -45,7 +45,7 @@
 | 결과 분석·해석 (30) | 완료 | `aecrl/algos/*/aggregate.py`·`analyze.py`, `phase2/*/`, `phase3/active/scripts/analyze_final.py` | `aecrl/algos/reinforce/RESULT_TABLES.md`, `aecrl/algos/ppo/results_summary.json`, `aecrl/algos/ddqn/results.json`, `aecrl/algos/X6_offline/summary.json`, `aecrl/algos/linucb_lints/summary.json`, `aecrl/runs/baselines/oof_baselines.json`, `phase2/sequential/results/*.json`, `phase2/seqenv/results_gates_final.json`, `phase3/active/results/FINAL_ANALYSIS.json`, `presentation/VERIFIED_NUMBERS.md` | 18–32, 45–58 |
 | 보고서·코드 완성도, README (15) | 부분 | `README.md`, `requirements.txt`, `.gitignore`, `docs/` | `presentation/Reinforcement_Learning_Project_Final.pptx`/`.pdf` | 1, 33(참고문헌), 60 |
 
-평가 항목 4의 남은 일: Cyber Campus 제출(본인). `table.npz`는 공개하지 않기로 결정(README §1.2).
+평가 항목 4의 남은 일: Cyber Campus 제출(본인). `table.npz`는 2026-12-07 공개로 결정을 바꿈(README §1.2).
 
 ## 4. 수치·표기 대조 결과 — 2026-12-07 반영 상태
 
@@ -65,5 +65,5 @@
 | CascadeEnv | RL-dev 바깥 5-fold OOF, n = 1,347, seed 5 | J, Jμ (×100, 공식 다수결); 비용 = NNLS 추정 도구 시간 | 2–25, 35–52, 56 |
 | SeqEditEnv | RL-dev 120 clip 파일럿 (2단계 60) | V, U (J점); 비용 = 실측 라우터 시간 × 같은 μ | 26–28, 51(n 43·15), 54–55 |
 | Active Editing | 통제 환경 test 240 (과목 RL-test 300과 별개) | 정답 대비 dB (IF·CR·EMR 아님) | 29, 30, 57, 58 |
-| RL-test 300 | 봉인, 평가 미실시 | — | 5, 31, 60 |
+| RL-test 300 | FREEZE.json 커밋 후 2026-12-07 1회 평가, n = 300 | J, Jμ (CascadeEnv와 같음), `aecrl/runs/final/FINAL_TEST.md` | 5, 31, 32, 60, 62 |
 | RLAIF (Phase 4, 덱 미포함) | c11 내부 보류 69 clip(66 묶음) | ΔJ %p vs 기존 verifier, Qwen3-Omni 심사기 | 없음. 저장소 `phase4_rlaif/`(코드·문서·결과, 원자료 jsonl 제외), README 별도 실험 표에 링크 |

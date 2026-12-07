@@ -4,7 +4,7 @@
 원본은 `aecrl/algos/<알고리즘>/RESULT.md`(DDQN은 `aecrl/algos/ddqn/tables.md`)이며 아래 수치는 모두 그 파일에서 그대로 옮겼다.
 
 - **평가 단위**: RL-dev 바깥 5-fold OOF, n = 1,347 clip. 공식 sample macro(다수결 judge) ×100.
-- **RL-test 300 clip은 아직 쓰지 않았다**(FREEZE 전). 아래는 모두 dev 단계 결과다.
+- 아래는 dev 단계 결과다. 이후 RL-test 300은 평가 계획 `aecrl/FREEZE.json`을 먼저 커밋한 뒤 2026-12-07에 한 번 평가했다(`aecrl/runs/final/FINAL_TEST.md`). REINFORCE − E15 J_μ +2.26 [+0.68, +3.98](Holm .009), − rule_cascade +1.86(Holm .008)은 재현됐고, 사전 정지 분류기(+0.74)·DP plug-in(+0.52) 대비 우위와 사전 등록 P1(동등성)·P2(PPO − E15 품질, Holm .11)는 확인되지 않았다.
 - **지표**: J = 0.5·IF + 0.5·CR (품질). J_μ = J − 100·μ·평균 비용(분) (비용 반영 점수). μ* = 0.1018/분, 주 설정 μ = 0.5μ*.
 - **CI**: 별도 표기 없으면 clip 단위 complexity 층화 paired bootstrap 95%(10,000회), seed 5개 평균 정책 기준. "seed CI"는 학습 난수만 반영한 t-구간.
 - **공통 환경**: 자체 구현 `CascadeEnv`(Gymnasium·RL 라이브러리 미사용). arm = {E15, E12, E13†}, 행동 7개(CALL_k ×3, SUBMIT_k ×3, SUBMIT identity), 실행 예산 B = 3, γ = 1.
@@ -84,7 +84,7 @@ LinUCB/LinTS(Track A)는 세 arm을 모두 실행한 뒤 고르는 1단계 문�
 
 ## 7. 한계
 
-- dev 단계 결과다. RL-test 300에서의 1회 확인이 남아 있다.
+- dev 단계 결과다. RL-test 300 1회 확인(2026-12-07)에서는 E15·규칙 정책 대비 우위만 재현됐다(`aecrl/runs/final/FINAL_TEST.md`).
 - 검정력: OOF 1,347 clip에서 최소 검출 효과 ≈ 1.5 J. 품질 쪽의 "차이 없음"은 "작은 차이를 배제했다"는 뜻이 아니다.
 - E15는 RL-test를 포함한 1,686 clip 전체를 보고 고른 조건이라 기준선 자체가 부풀려져 있다(winner's curse). E15 대비 비교는 RL에 불리한 쪽으로 기운다.
 - 대부분의 비교(REINFORCE, DDQN, 오프라인, 탐색적 설정)는 사전 지정 확증 검정(PPO P1·P2)이 아니라 탐색적이다.
@@ -93,7 +93,7 @@ LinUCB/LinTS(Track A)는 세 arm을 모두 실행한 뒤 고르는 1단계 문�
 
 ## 8. 다음 단계
 
-1. 최종 정책 확정(FREEZE): 주 알고리즘 PPO와 최고 성능 REINFORCE의 P1 설정. RL-test 300에서 1회 평가.
+1. (완료, 2026-12-07) 최종 정책 확정(FREEZE.json)과 RL-test 300 1회 평가.
 2. 그림 정리: Pareto(μ별 J–비용), 학습 곡선, 셔플 대조, 알고리즘 비교 막대.
 3. GitHub(README·실행 방법·체크포인트 링크)와 PPT 보고서.
 

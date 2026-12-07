@@ -9,7 +9,7 @@
 강화학습 (2026년 2학기) 기말 프로젝트 · 1인 프로젝트
 GitHub: https://github.com/plantsyoon/rl-audio-editing · 학습 모델: [Release v1.0 — model_bundle.tar.gz](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0)
 
-> **평가 범위.** CascadeEnv 주요 비교(§7)는 **RL-dev 1,347 clip의 바깥 5-fold OOF(out-of-fold)** 결과다. 실제 순차 편집 환경 SeqEditEnv(§3.2)의 수치는 이와 별도인 **RL-dev 120 clip 파일럿** 결과다. 따로 떼어 둔 RL-test 300 clip은 봉인했다 — **독립 테스트 평가 미실시.** 서버에는 `FREEZE.json`과 `test_once.json`이 없고(2026-11-30 확인), `rl/evaluate.py`는 `FREEZE.json`이 없으면 `split="test"` 요청을 거부한다.
+> **평가 범위.** CascadeEnv 주요 비교(§7)는 **RL-dev 1,347 clip의 바깥 5-fold OOF(out-of-fold)** 결과다. 실제 순차 편집 환경 SeqEditEnv(§3.2)의 수치는 이와 별도인 **RL-dev 120 clip 파일럿** 결과다. 따로 떼어 둔 RL-test 300 clip은 모든 개발이 끝날 때까지 봉인했다. `rl/evaluate.py`는 `FREEZE.json`이 없으면 `split="test"` 요청을 거부한다. RL-test 300은 평가 계획 `aecrl/FREEZE.json`을 먼저 커밋한 뒤 2026-12-07에 한 번 평가했다(`aecrl/runs/final/FINAL_TEST.md`). REINFORCE − E15 J_μ +2.26 [+0.68, +3.98](Holm .009), − rule_cascade +1.86(Holm .008)은 재현됐고, 사전 정지 분류기(+0.74)·DP plug-in(+0.52) 대비 우위와 사전 등록 P1(동등성)·P2(PPO − E15 품질, Holm .11)는 확인되지 않았다. 재현 명령은 `aecrl/scripts/final_train.py`, `final_test.py`다(README §1.3 (4)).
 
 ---
 
@@ -37,7 +37,7 @@ GitHub: https://github.com/plantsyoon/rl-audio-editing · 학습 모델: [Releas
 | 원천 | MMAE eval1686: 1,686 clip. arm 9개(identity, E15, E12, E13, E10, E10b, E5b, E5bR, E5bR2)의 편집 로그(trace)와 공식 judge 채점(rubric별 3표) | `aecrl/data/build_report.md` |
 | 제외 | newarch test500과 겹치는 clip **39개**를 뺐다. test500 겹침 53개 중 eval1686 안에 있는 것이 39개다 | `aecrl/data/splits.json` `excluded_test500_overlap` |
 | pool | 1,647 | 동상 |
-| 분할 | **RL-dev 1,347** (해시 4876d60d5239) / **RL-test 300, 봉인** (해시 04529a71899e). 분할 seed 20261127 | `aecrl/data/splits_report.md` |
+| 분할 | **RL-dev 1,347** (해시 4876d60d5239) / **RL-test 300** (해시 04529a71899e, 2026-12-07 1회 평가). 분할 seed 20261127 | `aecrl/data/splits_report.md` |
 | 그룹 | 입력 wav md5가 같은 clip은 한 분할에만 넣었다. 137 그룹 / 370 clip이고, 분할을 가로지르는 그룹은 0개다 | `splits.json` `groups` |
 | 교차검증 | RL-dev 바깥 5-fold(outer_test 269/270/270/270/268). 각 outer_train을 inner_train(≈80%)과 inner_val(≈20%)로 나눈다 | `splits.json` `folds` |
 | 표(시뮬레이터) | `table.npz`: [1,686 × 9 arm] 배열. IF/CR/EM(Exact Match; 다수결·soft·vote 분할), trace 요약 φ(30차원), 도구 호출 수, wall-clock, 지시문 텍스트, 분류기 특징 | `aecrl/build/build_table.py` |
@@ -48,8 +48,8 @@ GitHub: https://github.com/plantsyoon/rl-audio-editing · 학습 모델: [Releas
 
 - **원본/편집 오디오(WAV(Waveform Audio File Format))를 넣지 않았다.** 상태 실험 캐시 `phase2/state/audio_cache/`만 해도 약 4.7 GB(1,831 파일)라 GitHub 용량 한도를 넘는다. 또 MMAE 챌린지 오디오는 재배포 권한을 확인하지 못했다.
 - **챌린지 원천 데이터를 넣지 않았다.** 대상은 원본 편집 trace, `per_sample.json` 채점, `MMAE-meta-eval1686.json` 지시문이다. 챌린지 참가 과정에서 얻은 비공개 산출물이고, 재배포 권한을 확인하지 못했다. 서버 경로(`~/aec-agent-v2/…`, `~/aec/…`)에만 있다.
-- **파생 표 `aecrl/data/table.npz`, `transitions_K3.npz`, `cost_*.npy`는 기본 제외다.** 이 표에는 지시문 텍스트와 clip별 judge 점수가 들어 있다(봉인한 RL-test 300의 점수도 있다). 공개 여부는 저장소 소유자가 정한다. 공개하지 않으면 아래 §6의 학습·평가 명령은 표를 가진 환경(서버)에서만 실행할 수 있다.
-- **봉인 test 자료를 넣지 않았다.** RL-test 300의 평가 결과는 존재하지 않는다.
+- **파생 표 `aecrl/data/table.npz`, `transitions_K3.npz`, `cost_*.npy`는 저장소에 들어 있다(2026-12-07 공개).** 지시문 텍스트와 clip별 judge 점수(RL-test 300 포함)가 들어 있어, §6의 학습·평가 명령을 저장소만으로 실행할 수 있다.
+- **RL-test 300 평가 결과**는 `aecrl/runs/final/`(FINAL_TEST.md, test_results.json)와 호출 기록 `aecrl/test_once.json`에 있다. 최종 모델 checkpoint(`*.pt`)는 넣지 않았고 `final_train.py`로 다시 만든다.
 
 ---
 
@@ -152,7 +152,7 @@ ln -s ppo "$HOME/aecrl/algos/PPO-clip (masked, GAE) — Track B 주 알고리즘
 | 수준 | 필요한 것 | 할 수 있는 것 |
 |---|---|---|
 | ① 저장소만 | 이 저장소 + CPU torch | 코드·수식 검토, 문서·결과 JSON(JavaScript Object Notation)·그림 확인, `presentation/scripts/generate_figures.py`로 그림 재생성(`figure_data/`만 읽는다. 이번에 다시 실행해 보지는 않았다) |
-| ② + 파생 표 📊 | `aecrl/data/table.npz`(+ `transitions_K3.npz`, `cost_*.npy`). **기본 비공개**(§2) | smoke test, 비RL 기준선, 모든 CascadeEnv 학습·평가(REINFORCE, PPO, DDQN, LinUCB/LinTS, CQL/BC), Phase 2 보상·순차성·일반화 실험 |
+| ② + 파생 표 📊 | `aecrl/data/table.npz`(+ `transitions_K3.npz`, `cost_*.npy`). 저장소에 포함(§2) | smoke test, 비RL 기준선, 모든 CascadeEnv 학습·평가(REINFORCE, PPO, DDQN, LinUCB/LinTS, CQL/BC), Phase 2 보상·순차성·일반화 실험 |
 | ③ + checkpoint 💾 | ② + 모델 묶음(§9) | 학습 없이 선택 checkpoint를 로드해 OOF 수치 재현(`load_and_eval.py`) |
 | ④ + 원천 데이터 🔒 | 챌린지 원본 trace·judge 채점·지시문·오디오(재배포 불가) | `build/build_table.py`, `make_splits.py`로 표 재생성, 상태 실험 임베딩 재추출 |
 | ⑤ + 편집 서비스·GPU | 챌린지 라우터, GPU 편집 서비스, judge 모델 | SeqEditEnv 트리 수집(`tree.py`, `route_worker.py`, `judge_stage.py`). **이 저장소만으로는 실행할 수 없다** |
@@ -164,7 +164,7 @@ ln -s ppo "$HOME/aecrl/algos/PPO-clip (masked, GAE) — Track B 주 알고리즘
 - 서버에서는 `nice -n 19`를 붙여 1 job = 1 thread로 돌렸다.
 - **표시:**
   - 🔒 **원천 데이터 필요.** 서버의 챌린지 원천 파일이 있어야 한다.
-  - 📊 **`data/table.npz` 필요.** 파생 표가 있어야 한다. 기본 미포함(§2)이다.
+  - 📊 **`data/table.npz` 필요.** 파생 표가 있어야 한다. 저장소에 포함돼 있다(§2).
   - 💾 **checkpoint 필요.** 학습된 모델이 있어야 한다(§9 다운로드).
 
 ### 6.1 데이터셋 생성 (`aecrl/build/`)
@@ -282,7 +282,7 @@ PYTHONUTF8=1 python scripts/generate_figures.py    # figure_data/*.json → figu
 | 선택 규칙 | HP(Hyperparameter) 선택과 조기 종료/best checkpoint는 **inner_val에서만** 한다. 기준은 fold별 seed 평균 best inner_val J_μ다. outer_test는 보고에만 쓴다 |
 | 예산 | 알고리즘당 환경 step 약 50k(PPO 51,200). 같은 seed·fold·특징을 쓴다 |
 | 통계 | seed t-CI(학습 난수만 반영). clip 단위 complexity 층화 paired bootstrap 95%, 10,000회. Holm 보정(`aecrl/rl/stats.py`) |
-| 봉인 | RL-test 300은 봉인 상태다(머리말). FREEZE 전에는 평가 코드가 거부한다 |
+| test | RL-test 300은 개발 내내 봉인했고, FREEZE.json 커밋 후 2026-12-07에 1회 평가했다(머리말). FREEZE 전에는 평가 코드가 거부한다 |
 | 수치 출처 | 덱과 README의 수치는 모두 `presentation/VERIFIED_NUMBERS.md`(`figure_data/numbers.json`, 124 항목)에서 왔다 |
 
 ### 7.2 주 결과 (P1: B = 3, μ = 0.5μ\*, RL-dev OOF n = 1,347, seed 5)
@@ -425,7 +425,7 @@ python load_and_eval.py --bundle . --code <저장소>/aecrl --report verify.json
 
 | 파일 | 내용 |
 |---|---|
-| `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` | **최종 보고서**, 61장(본문 33 + 부록 28), 한국어 Speaker Notes |
+| `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` | **최종 보고서**, 62장(본문 33 + 부록 29), 한국어 Speaker Notes |
 | `presentation/VERIFIED_NUMBERS.md`, `figure_data/numbers.json` | 모든 수치의 출처·상태 검증표 |
 | `presentation/MATH_AND_IMPLEMENTATION.md`, `HYPERPARAMS.md` | 수식–코드 대조, 하이퍼파라미터 |
 | `presentation/figures/` | 그림 PNG(Portable Network Graphics; 200 dpi)/SVG. `scripts/generate_figures.py`로 다시 만들 수 있다 |
@@ -442,7 +442,7 @@ python load_and_eval.py --bundle . --code <저장소>/aecrl --report verify.json
 - **순차성 부재.** 학습된 정책은 사실상 1단계 결정(실행할지 말지)만 한다. SeqEditEnv의 사전 등록 게이트는 120 clip 파일럿에서 모두 미달했다. 작은 표본의 비유의 결과는 효과가 없다는 뜻이 아니다.
 - **관측 정보.** 상태를 바꿔 본 실험(텍스트·오디오 임베딩 추가)으로 false prestop이 줄지 않았다. 다만 이것은 "현재 방식으로 활용하지 못했다"는 것이다. 정보가 원천적으로 없다는 뜻은 아니다.
 - **환경 차이.** Phase 2의 일부(A1 재현, P5 PPO)는 로컬 torch 2.11 CPU에서 돌렸다. 서버 torch 2.5.1과 선택이 완전히 같은 run은 76/500이다.
-- **봉인 test 미사용.** 모든 결과는 RL-dev 안에서 나왔다. RL-test 300은 봉인 상태로 남아 있다.
+- **test 1회.** 주요 분석은 RL-dev 안에서 했다. RL-test 300 1회 평가에서는 E15·규칙 정책 대비 우위만 재현됐고, 분류기·DP 대비 우위와 사전 등록 P1·P2는 확인되지 않았다. n = 300의 최소 검출 효과는 약 3.2 J다. 최종 학습은 로컬 Windows CPU에서 했고 서버 실행과 비트 단위로 같지 않다.
 - **도구 수준 RL**(행동 = 도구·파라미터·구간) 조사는 RL 학습 조건을 만족하는 문제를 찾지 못해 종료했다(덱 57장). 정보 획득 구조는 Active Editing 통제 환경에서 따로 시험했다(덱 29장, `phase3/active/`).
 
 ---

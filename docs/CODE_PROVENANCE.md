@@ -87,8 +87,8 @@
 아래 확인은 학생이 직접 해야 한다. 이 문서는 확인을 대신하지 않는다.
 
 **실행 준비(공통)**
-- 테스트는 파생 표 `data/table.npz`가 있어야 돈다. 이 표는 저장소에 없다(.gitignore).
-- 표가 있는 폴더를 `AECRL_ROOT`로 지정하고 `aecrl/`에서 실행한다. 예: `cd aecrl && AECRL_ROOT=<table.npz가 있는 aecrl 폴더> CUDA_VISIBLE_DEVICES="" python -W ignore -m tests.test_env`
+- 테스트는 파생 표 `data/table.npz`를 읽는다. 이 표는 저장소에 들어 있다(2026-12-07 공개).
+- `aecrl` 폴더를 `AECRL_ROOT`로 지정하고 `aecrl/`에서 실행한다. 예: `cd aecrl && AECRL_ROOT=$(pwd) CUDA_VISIBLE_DEVICES="" python -W ignore -m tests.test_env`
 - Windows Git Bash에서는 한글 경로를 환경 변수로 넘기면 Python이 값을 받지 못한 일이 있었다. 이때는 Python 안에서 `os.environ["AECRL_ROOT"]`를 설정한 뒤 `runpy`로 실행한다. torch가 `pwd` 모듈 오류를 내면 `TORCHINDUCTOR_CACHE_DIR`를 지정한다.
 - 참고: 문서 작성 중 로컬(Windows, torch 2.11 CPU)에서 실행한 결과는 다음과 같다.
   - `tests.test_env`: 마지막 Linux 전용 검사(`cpu_guard`, `/proc/self/fd`) 직전까지 모두 PASS.
@@ -139,7 +139,7 @@
 
 | 데이터 | 출처 | 저장소에 있는 것 | 저장소에 없는 것 | 남은 확인 사항 |
 |---|---|---|---|---|
-| MMAE eval1686 (GC-4 Track 2) | Ma et al. 2026, arXiv:2606.07229. 챌린지 참가로 받음 | clip ID(`aecrl/data/splits.json`, `phase2/seqenv/pilot/*.json`, `phase3/active/data/instances.jsonl`), 집계 지표·보고서, clip별 J 기여값(`phase2/sequential/results/c1_*_clip.npz`, RL-dev 1,347개), 발표용 지시문 예시 몇 개(`presentation/figure_data/prestop_example.json`, `fig16_tree.json`, `instances.jsonl`의 지시문) | 오디오(WAV), 원본 지시문 전체(`MMAE-meta-eval1686.json`), 편집 trace, judge 원점수(`per_sample.json`), 파생 표 `table.npz`·`cost_*.npy`·`transitions_K3.npz` | 데이터 라이선스·재배포 조건 미확인. clip별 J 기여값과 지시문 예시를 공개해도 되는지 챌린지 규정 확인 |
+| MMAE eval1686 (GC-4 Track 2) | Ma et al. 2026, arXiv:2606.07229. 챌린지 참가로 받음 | clip ID(`aecrl/data/splits.json`, `phase2/seqenv/pilot/*.json`, `phase3/active/data/instances.jsonl`), 집계 지표·보고서, clip별 J 기여값(`phase2/sequential/results/c1_*_clip.npz`, RL-dev 1,347개), 발표용 지시문 예시 몇 개(`presentation/figure_data/prestop_example.json`, `fig16_tree.json`, `instances.jsonl`의 지시문) | 오디오(WAV), 원본 지시문 전체(`MMAE-meta-eval1686.json`), 편집 trace, judge 원점수(`per_sample.json`). 파생 표 `table.npz`·`cost_*.npy`·`transitions_K3.npz`는 2026-12-07 공개(사용자 결정) | 데이터 라이선스·재배포 조건 미확인. clip별 J 기여값과 지시문 예시를 공개해도 되는지 챌린지 규정 확인 |
 | Phase 3 통제 환경 음원 | MMAE 배경 오디오 + 챌린지 파이프라인의 TTA 생성음에서 추출(`extract_sources.py`) | 레시피·프롬프트·서버 경로(`phase3/active/sources/sources.jsonl`, `data/instances.jsonl`), 오프라인 데이터 요약(`data/offline/*.json`) | 음원 `.flac`, 인스턴스 `.npz` | 생성음을 만든 TTA 모델의 출력 이용 조건 미확인 |
 
 ### 3.4 모델

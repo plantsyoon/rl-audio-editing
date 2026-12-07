@@ -14,7 +14,7 @@
 |---|---|---|
 | 확증(사전 지정) | 결과를 보기 전에 정한 검정 | Phase 1 PPO P1·P2, SeqEditEnv G1–G5, active editing G1–G5(test 1회) |
 | 탐색적 | 사후 비교, 여러 설정 중 선택 | REINFORCE의 J_μ 이득, 대부분의 알고리즘 비교, Phase 2, 모방·오프라인 파일럿 |
-| 미실시 | | **과목 RL-test 300은 한 번도 평가하지 않았다(봉인 유지).** Phase 1 결과는 모두 RL-dev 1,347의 5-fold OOF다 |
+| test 1회 (사전 고정) | 계획을 FREEZE.json에 고정한 뒤 1회 평가 | **과목 RL-test 300 (2026-12-07).** RL-test 300은 평가 계획 `aecrl/FREEZE.json`을 먼저 커밋한 뒤 2026-12-07에 한 번 평가했다(`aecrl/runs/final/FINAL_TEST.md`). REINFORCE − E15 J_μ +2.26 [+0.68, +3.98](Holm .009), − rule_cascade +1.86(Holm .008)은 재현됐고, 사전 정지 분류기(+0.74)·DP plug-in(+0.52) 대비 우위와 사전 등록 P1(동등성)·P2(PPO − E15 품질, Holm .11)는 확인되지 않았다. Phase 1의 나머지 결과는 RL-dev 1,347의 5-fold OOF다 |
 
 - 주의: Phase 1의 TF-IDF/SVD/스케일러는 outer-train(inner-val 포함)에 맞췄으므로 엄밀한 nested CV는 아니다.
 - E15는 전체 1,686 clip을 보고 고른 조건이라 기준선이 부풀어 있다(winner's curse). E15 대비 비교는 RL에 불리한 쪽으로 기운다.
@@ -23,7 +23,7 @@
 
 | 환경 | 데이터 | 상태 / 행동 / 보상 | 원문서 |
 |---|---|---|---|
-| **CascadeEnv** (주 환경) | GC-4/MMAE eval 1,686 clip의 실제 편집 로그. RL-dev 1,347 / RL-test 300(봉인) | 상태 149차원(지시 54 + 예산 3 + 관측 90 + 2). 마스크된 행동 7개(CALL ×3, SUBMIT ×3, identity). γ = 1. 보상: CALL −μc, SUBMIT R_ij. J = 0.5·IF + 0.5·CR, J_μ = J − 100·μ·C̄. μ* = 0.10186/분 | `MDP_FORMULATION.md`, `INTEGRATED_RESULTS.md` |
+| **CascadeEnv** (주 환경) | GC-4/MMAE eval 1,686 clip의 실제 편집 로그. RL-dev 1,347 / RL-test 300(2026-12-07 1회 평가) | 상태 149차원(지시 54 + 예산 3 + 관측 90 + 2). 마스크된 행동 7개(CALL ×3, SUBMIT ×3, identity). γ = 1. 보상: CALL −μc, SUBMIT R_ij. J = 0.5·IF + 0.5·CR, J_μ = J − 100·μ·C̄. μ* = 0.10186/분 | `MDP_FORMULATION.md`, `INTEGRATED_RESULTS.md` |
 | SeqEditEnv | 120-clip 파일럿(실제 편집 서비스 + judge) | INITIAL_EDIT, REROUTE, REPAIR_VERIFY, UNDO, STOP | `phase2/seqenv/GATE_FINAL_RESULTS.md` |
 | Tool-level | DSP 16종 + CPU 분리기, 726 노드 | 도구 단위 행동, CPU 대리 보상 | `phase2/toolrl/RESEARCH_PIVOT_PLAN.md` |
 | Active editing | 실제 RL-dev 배경 + 생성음 38종, 720 인스턴스(train 360/val 120/test 240) | 행동 38개(Read 3 · 구간 이득 편집 33 · UNDO · STOP). 보상 −λ·CPU s + 종료 시 dB 품질 | `phase3/active/ACTIVE_EDITING_MDP.md` |
@@ -120,12 +120,12 @@
 - 편집 품질(J, IF)을 RL이 올렸다는 주장
 - PPO가 E15를 "이겼다"는 주장(Holm p 0.099)
 - PPO가 DP plug-in과 "동등하다"는 주장(TOST 실패)
-- RL-test 300 결과(평가하지 않음)
+- RL-test 300에서 REINFORCE가 분류기·DP plug-in보다 낫다는 주장(재현 안 됨)
 - Active editing 결과를 실제 벤치마크(IF/CR/EMR) 결과로 쓰는 것(통제 환경의 정답 dB다)
 
 ## 7. 한계
 
-- 주 결과는 dev OOF이고 RL-test 300 확인이 없다. 검정력: 최소 검출 효과 ≈ 1.5 J.
+- 주 결과는 dev OOF다. RL-test 300 1회 확인에서는 E15·규칙 정책 대비 우위만 재현됐다(n = 300 최소 검출 효과 ≈ 3.2 J). OOF 검정력: 최소 검출 효과 ≈ 1.5 J.
 - 분류기 고정비를 넣으면 J_μ 이득이 유의하지 않다.
 - 대부분의 비교는 탐색적이다. inner-val 216 clip의 잡음 때문에 HP 선택에 낙관 편향이 있다(0.1~0.7 J).
 - Active editing은 통제 환경(구간 이득 편집만, CLAP 창 검출 Read만)이다. 더 강한 도구에서는 결론이 달라질 수 있다. 실제 오디오 판정은 judge가 필요해서 하지 않았다.
@@ -133,7 +133,7 @@
 ## 8. 제출 전 남은 일 (사용자)
 
 - (완료, 2026-12-07) 발표자료(`presentation/Reinforcement_Learning_Project_Final.pptx`)에 이름, 학번, GitHub URL, 제출일, 모델 URL을 넣고 PDF를 다시 내보냈다.
-- GitHub 저장소를 만들고 모델 묶음(`release/model_bundle.tar.gz`, 약 56 MB)을 올린다. `table.npz`를 공개할지 정한다.
+- GitHub 저장소를 만들고 모델 묶음(`release/model_bundle.tar.gz`, 약 56 MB)을 올린다. (완료) `table.npz`는 2026-12-07 공개했다.
 - `docs/CODE_PROVENANCE.md` 2부의 학생 확인 항목을 확인한다.
 - Active editing 결과는 Final 덱 29·30장(본문)과 57·58장(부록)에 반영했다(§4.1 표 + "Case A").
 - 제출 기한 12/9를 확인한다.

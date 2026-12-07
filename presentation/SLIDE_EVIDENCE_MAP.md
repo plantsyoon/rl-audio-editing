@@ -135,7 +135,7 @@
 
 ---
 
-# Final 덱 (`Reinforcement_Learning_Project_Final.pptx`, 61장, 2026-11-30 Active Editing 반영 빌드)
+# Final 덱 (`Reinforcement_Learning_Project_Final.pptx`, 62장, 2026-11-30 Active Editing 반영 빌드, 2026-12-07 A20 추가)
 
 위의 표는 원본 51장 덱 기준이다. 아래는 Final 번호 기준이다. 슬라이드 하단에는 짧은 출처만 있고, 파일 경로·JSON 키·해시는 각 슬라이드 노트의 "근거:" 줄과 이 표에 있다.
 
@@ -201,3 +201,5 @@
 | 58 | A17 Active Editing 세부: 모방학습·Ablation·사전 등록 변경 | phase3/active/FINAL_ADDITIONAL_EXPERIMENT_REPORT.md(핵심 수치 표); CONTRIBUTION_DECOMPOSITION.md(BC − B4 −0.94, BC→PPO − PPO −1.09, 사후 B4 대비 +0.24/+0.20); results/FINAL_ANALYSIS.json(exploratory.D_DAgger +0.032); RL_NECESSITY_ANALYSIS.md §2; PREREG_DEVIATIONS.md D1–D8. 상태: exploratory / doc. |
 | 59 | A18 강의 예제 ↔ 구현 대응 | MATH_AND_IMPLEMENTATION.md; docs/CODE_PROVENANCE.md. |
 | 60 | A18 재현성·실행 환경 | HYPERPARAMS.md §9; aecrl/README.md; HANDOUT_REQUIREMENTS.md §2; algos/*/RESULT.md; REWARD_EXPERIMENTS.md. |
+| 61 | A19 약어 목록 | scripts/abbr.js; REFERENCES_VERIFIED.md; MATH_AND_IMPLEMENTATION.md. |
+| 62 | A20 RL-test 300 1회 평가 | aecrl/FREEZE.json; aecrl/runs/final/FINAL_TEST.md, test_results.json, selection.json; aecrl/test_once.json; aecrl/scripts/final_train.py, final_test.py. |

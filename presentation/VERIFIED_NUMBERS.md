@@ -4,7 +4,7 @@
 - 상태 표기: **raw** = 원 결과 JSON/로그에서 직접 확인 · **raw-recomputed** = 원 run 파일에서 다시 계산해 문서와 일치 확인 · **doc-CI** = 점추정은 raw, CI는 집계 스크립트가 쓴 표(`*.md`)에만 있음 · **doc-only** = 문서 값, raw 미저장 · **exploratory** = 사전 등록 아님.
 - 경로는 ROOT(`audio_rl/`) 기준. "서버" = `~/aecrl/…`(읽기만 함).
 - 로컬 사본과 서버 비교: `aecrl/data/*`, 알고리즘 요약 JSON, `phase2/seqenv/*.json|md`의 md5가 서버와 같다(14:56 갱신분 포함). 서버에만 있던 `algos/reinforce/results/*.json`, `seqenv/analysis/results/*.json`은 사본을 `figure_data/server_copies/`에 두었다.
-- 코드 검증 정정(MATH_AND_IMPLEMENTATION.md)과 일치시킴: μ* = 0.10186/분, 겹침 39, RL-dev 1,347, REINFORCE 그룹 기준선은 **RLOO**(GRPO식 LOO, std 정규화 없음), DDQN 손실 **Huber**, 행동 이름 **REPAIR_VERIFY**, **RL-test는 한 번도 평가하지 않음**.
+- 코드 검증 정정(MATH_AND_IMPLEMENTATION.md)과 일치시킴: μ* = 0.10186/분, 겹침 39, RL-dev 1,347, REINFORCE 그룹 기준선은 **RLOO**(GRPO식 LOO, std 정규화 없음), DDQN 손실 **Huber**, 행동 이름 **REPAIR_VERIFY**, **RL-test는 개발 중 평가하지 않음(2026-12-07 FREEZE 후 1회 평가, 아래 끝 절)**.
 
 ## 0. 공통 설정 (모든 Phase 1·2 로그 시뮬레이터 수치)
 
@@ -29,7 +29,7 @@
 | test500 겹침 제외 | **39** | splits.json `excluded_test500_overlap` | raw |
 | pool | 1,647 | splits.json `n_pool` | raw |
 | RL-dev | **1,347** (해시 4876d60d5239) | splits.json | raw |
-| RL-test | **300**, 봉인 (해시 04529a71899e) | splits.json | raw |
+| RL-test | **300** (해시 04529a71899e), 2026-12-07 1회 평가 | splits.json | raw |
 | RL-test 상태 | **Final held-out evaluation pending.** 서버 `~/aecrl` 전체에 FREEZE.json·test_once.json 없음(find, 11/28 14:53); evaluate.py는 FREEZE.json 없이 split='test'를 거부 | splits.json `note`, 서버 find | raw |
 | outer fold | 5 (outer_test 269/270/270/270/268) | splits.json folds | raw |
 | inner 분할 | outer_train의 ≈80/20: inner_train 861–863 / inner_val 216–217 | splits.json folds | raw |
@@ -282,3 +282,16 @@ fig01_dataset_categories · fig04a_algorithms_Jmu · fig04b_algorithms_J_mu05 ·
 ## 부록: Final 덱(2026-11-30) 추가 확인
 - 잘못된 사전 정지 실제 사례(Final 슬라이드 23): `scripts/extract_prestop_example.py` → `figure_data/prestop_example.json`. 고정 규칙(REINFORCE seed 0, C2b 291 clip 중 IF 이득이 중앙값 1/3에 가장 가까운 clip, 동률은 작은 행). 결과 행 1, id 69e897fbf1844435bec75ece, E15 arm, IF 1/3→2/3, CR 1→1, EM 0. 지시문은 `aecrl/data/table.npz` `texts[1]`에서 id 일치를 assert한 뒤 기록(공개 벤치마크 MMAE 지시문). clip J 66.7 vs 83.3, E15 추정 비용 0.274분.
 - 전처리 적합 범위: `build_fold(fit_split="outer_train")`이 TF-IDF·SVD·표준화·보상 정규화 상수를 outer_train 전체(inner_val 포함)에서 적합 → HP 선택은 엄밀한 nested CV가 아님. Final 슬라이드 5에 명시.
+
+## RL-test 300 1회 평가 (덱 5·31·32·60·62장, README §3)
+
+출처: `aecrl/runs/final/test_results.json`, `FINAL_TEST.md` (2026-12-07 17:32:44, FREEZE.json sha1 897823128cce, n = 300). 등급: raw.
+
+| 항목 | 값 |
+|---|---|
+| 선택 설정 | REINFORCE μ0.5 lr1e-3·M1, μ0 lr1e-3·M8; PPO μ0.5 eps0.3·c2 0.05, μ0 eps0.3·c2 0.01 |
+| μ = 0.5μ* J / J_μ / 비용 / 사전 정지 / 오판 비율 | REINFORCE 62.35 / 61.73 / 0.123 / 42.7% / 48.3%; PPO 61.98 / 61.41 / 0.110 / 48.4% / 49.5% |
+| 기준선 J / J_μ | identity 60.04/60.04; E15 60.80/59.47; rule_cascade 61.20/59.87; prestop_x+E15 61.94/60.99; dp_plugin 62.97/61.20 |
+| REINFORCE − E15 / rule_cascade / prestop / DP (J_μ, Holm 4) | +2.26 [+0.68, +3.98] .009 / +1.86 [+0.66, +3.20] .008 / +0.74 [−0.42, +2.03] .42 / +0.52 [−0.28, +1.36] .42 |
+| REINFORCE − E15 품질 J / 실측 시간 + 고정비 | +1.55 [−0.02, +3.27] p .054 / +1.28 [−0.30, +3.02] p .12 |
+| P1 PPO − DP (J_μ, 동등 ±1) / P2 PPO − E15 (J, μ = 0) | +0.21 [−0.78, +1.20] Holm .67, 동등 아님 / +1.22 [−0.02, +2.61] Holm .11 |
