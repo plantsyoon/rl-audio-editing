@@ -330,7 +330,7 @@ PYTHONUTF8=1 python scripts/generate_figures.py    # figure_data/*.json → figu
    - 비용을 실측 wall 시간으로 바꾸고 정책이 쓰는 분류기 특징의 공유 고정비(13.6 s/clip, 상한 근사)를 더하면 REINFORCE − E15는 **+0.41 [−0.22, +1.08], p_Holm 0.21로 유의하지 않다.**
 3. **비유의 ≠ 동등.**
    - CI(Confidence Interval)가 0을 포함하는 차이(CQL, BC, PPO − rule_cascade, μ=0의 모든 RL − E15)는 "차이를 검출하지 못했다"는 뜻이지 "같다"는 뜻이 아니다.
-   - PPO − DP plug-in 동등성 TOST(Two One-Sided Tests) p = 0.1385로, 동등 판정에 **실패**했다.
+   - PPO − DP plug-in 동등성은 사전 등록 기준(95% CI ⊂ [−1, +1])으로도, 보조 TOST(Two One-Sided Tests, p = 0.1385, 90% CI에 해당)로도 동등 판정에 **실패**했다. test도 사전 등록 기준인 95% CI로 판정했다.
 4. **이득의 출처는 주로 사전 정지다.**
    - 사전 정지는 아무것도 실행하지 않고 원본을 제출하는 것이다. REINFORCE 41%, PPO 51%다.
    - E15 대비 IF 손실 −4.47 중 −3.72(83%)가 사전 정지 identity에서 나왔다.

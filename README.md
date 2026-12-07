@@ -84,7 +84,7 @@ Windows에서 저장소 경로에 한글이 있으면 `AECRL_ROOT`가 Python에 
 | State | 149차원: 지시문 특징 54 + 실행 마스크 3 + 실행한 arm의 로그 요약 3×30 + 누적 비용 + 남은 예산 비율 |
 | Action | 7개, 유효 행동 마스크 적용: CALL_{E15, E12, E13}(arm 실행), SUBMIT_identity(원본 제출), SUBMIT_k(실행한 결과 제출) |
 | Reward | CALL: −μ × 추정 도구 비용(분). SUBMIT: IF·CR 가중 점수. γ = 1, 예산 B = 3 |
-| 지표 | J = ½IF + ½CR(×100), J_μ = J − 100·μ·평균 비용. 주 설정 μ = 0.5μ\* (μ\* = 0.10186/분) |
+| 지표 | J = ½IF + ½CR(×100), J_μ = J − 100·μ·평균 비용. 주 설정 μ = 0.5μ\* (μ\* = 0.10186/분). 비용 단가와 μ\*는 fold를 나누기 전 RL-dev 전체(outer_test 포함)로 한 번 적합해 고정한 보상 상수입니다(경미한 누설, 덱 5장). |
 
 직접 구현한 정책: REINFORCE(가치 기준선), PPO-clip(GAE), Double DQN, LinUCB/LinTS, 오프라인 CQL. 비교 대상: 기존 LLM 에이전트 E15, 규칙 기반 정책, DP plug-in, 행동 복제(BC). 하이퍼파라미터는 fold마다 inner validation으로 골랐습니다(`presentation/HYPERPARAMS.md`).
 
