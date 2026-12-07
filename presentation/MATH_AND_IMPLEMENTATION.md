@@ -455,7 +455,7 @@ $$\lambda_{CR}\leftarrow\max(0,\lambda_{CR}+10\,\eta_d(\tau-\widehat{\mathrm{CR}
 | 15 | THEORY_NOTES A8 | GRPO를 [09 p.49; 08 p.35]에 인용 | 08 p.35 슬라이드 본문은 "Which method to use"이고, GRPO는 하단 참고문헌 줄에만 있다 | [09 p.49]만 인용 |
 | 16 | THEORY_NOTES B2·B3·B10 | γ를 val에서 고름; 보상 = micro 통과 개수 | γ=1 고정, **macro 분해 보상**(MDP v2가 우선한다고 명시) | 코드 값 |
 | 17 | RESOURCES / 과제 서술 | "GPU는 SeqEditEnv 편집·judge에만" | Phase 2 상태 표현 실험의 bge/e5/CLAP 특징 추출은 **로컬 RTX 5070 Laptop GPU**에서 했다(STATE_EXPERIMENTS.md L43) | 정정해서 표기 |
-| 18 | 발표 문구 일반 | "test 성능" | **RL-test는 한 번도 평가하지 않았다**(서버에 FREEZE.json·test_once.json 없음) | "RL-dev 5-fold OOF" |
+| 18 | 발표 문구 일반 | "test 성능" | 대조 당시(11/28) RL-test는 평가 전이었다(FREEZE.json·test_once.json 없음). 이후 2026-12-07 FREEZE 후 1회 평가(aecrl/runs/final/FINAL_TEST.md, 덱 A20) | OOF 수치는 "RL-dev 5-fold OOF", test 수치는 "RL-test 300 1회 평가"로 구분 |
 | 19 | REINFORCE THEORY 표기 | baseline 학습 | critic은 정책 갱신 **후**에 갱신한다. 정책은 갱신 전 V(detach)를 쓴다 | 코드 순서 |
 | 20 | CMDP (1+λ) 정규화 출처 | "Ray et al. 2019" | Safety Gym 공개 구현(safety-starter-agents)의 관례로 알려져 있다. 논문 본문 수식은 이번에 확인하지 못했다 | "Safety Gym 구현 관례" |
 

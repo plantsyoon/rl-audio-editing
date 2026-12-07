@@ -2,12 +2,12 @@
 
 - 기준: VERIFIED_NUMBERS.md, `figure_data/numbers.json`(키 = 마지막 열 괄호). 상태: raw / raw-recomputed / doc-CI / doc-only / exploratory (정의는 VERIFIED_NUMBERS.md 머리말).
 - 공통 설정 약어: **OOF** = RL-dev 바깥 5-fold OOF n = 1,347, 공식 sample macro ×100, B = 3, K = 3, seed 0–4. **P1** = OOF + μ = 0.5μ*. **P2** = OOF + μ = 0. **SEQ** = SeqEditEnv 파일럿 RL-dev 무작위 120 clip, μ = 0.5μ*, v1 선택 → v23 평가.
-- RL-test 300은 한 번도 평가하지 않았다: 모든 덱 수치 옆에 "dev(OOF) 결과 · Final held-out evaluation pending".
+- 덱 본문 수치는 RL-dev OOF 결과다. RL-test 300은 FREEZE.json 커밋 후 2026-12-07에 1회만 평가했고, 그 결과는 A20(63장)과 aecrl/runs/final/FINAL_TEST.md에만 있다.
 
 | Slide | Claim | Metric | Dataset / n / split / seeds | Source file | Verification status |
 |---|---|---|---|---|---|
 | 4, 5 | 데이터: eval1686 − 겹침 39 = pool 1,647 → RL-dev 1,347 / RL-test 300 봉인 | clip 수 | splits seed 20261127 | aecrl/data/splits.json (data.*) | raw |
-| 1, 4, 5, A12, A14 | RL-test는 평가하지 않았다 (Final held-out evaluation pending) | FREEZE.json·test_once.json 부재 | 서버 ~/aecrl find | splits.json note + server find (data.rl_test_status) | raw |
+| 4, 5, 63 | RL-test 300은 OOF 단계에서 봉인, FREEZE 후 2026-12-07 1회 평가 | test_once.json 기록 | RL-test 300 | aecrl/FREEZE.json, aecrl/test_once.json, aecrl/runs/final/FINAL_TEST.md | raw |
 | 5 | 같은 입력 wav는 한 분할에만 (137 그룹, 370 clip) | md5 그룹 | eval1686 | splits.json groups (data.md5_groups) | raw-recomputed |
 | 5 | 5 outer fold, inner 80/20 (861–863 / 216–217) | fold 크기 | RL-dev | splits.json folds (data.fold_sizes) | raw |
 | 4, A2 | RL-dev 범주 분포 (그림 fig01) | complexity/modality/granularity 개수 | RL-dev 1,347 | table.npz meta_*, dataset_granularity_server.json | raw-recomputed |

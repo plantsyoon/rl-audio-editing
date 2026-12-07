@@ -30,7 +30,7 @@
 | pool | 1,647 | splits.json `n_pool` | raw |
 | RL-dev | **1,347** (해시 4876d60d5239) | splits.json | raw |
 | RL-test | **300** (해시 04529a71899e), 2026-12-07 1회 평가 | splits.json | raw |
-| RL-test 상태 | **Final held-out evaluation pending.** 서버 `~/aecrl` 전체에 FREEZE.json·test_once.json 없음(find, 11/28 14:53); evaluate.py는 FREEZE.json 없이 split='test'를 거부 | splits.json `note`, 서버 find | raw |
+| RL-test 상태 | **2026-12-07 1회 평가 완료.** FREEZE.json을 먼저 커밋한 뒤 scripts/final_test.py로 한 번만 평가(test_once.json에 기록). 그 전(11/28 기준)에는 FREEZE.json·test_once.json이 없었고 evaluate.py는 FREEZE.json 없이 split='test'를 거부 | aecrl/FREEZE.json, aecrl/test_once.json, aecrl/runs/final/FINAL_TEST.md | raw |
 | outer fold | 5 (outer_test 269/270/270/270/268) | splits.json folds | raw |
 | inner 분할 | outer_train의 ≈80/20: inner_train 861–863 / inner_val 216–217 | splits.json folds | raw |
 | 입력 wav md5 공유 그룹 | **137 그룹 / 370 clip**(그룹은 한 분할에만). RL-dev 안 119 그룹 / 325 clip | splits.json `groups` | raw-recomputed |
