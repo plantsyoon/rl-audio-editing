@@ -430,7 +430,7 @@ $$\lambda_{CR}\leftarrow\max(0,\lambda_{CR}+10\,\eta_d(\tau-\widehat{\mathrm{CR}
 
 ## 10. 강의 예제 ↔ 구현 대응 요약
 
-덱 59장(A18)과 `docs/CODE_PROVENANCE.md`에 정리했다.
+덱 60장(A18)과 `docs/CODE_PROVENANCE.md`에 정리했다.
 
 ---
 

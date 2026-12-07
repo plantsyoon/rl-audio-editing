@@ -283,7 +283,7 @@ fig01_dataset_categories · fig04a_algorithms_Jmu · fig04b_algorithms_J_mu05 ·
 - 잘못된 사전 정지 실제 사례(Final 슬라이드 23): `scripts/extract_prestop_example.py` → `figure_data/prestop_example.json`. 고정 규칙(REINFORCE seed 0, C2b 291 clip 중 IF 이득이 중앙값 1/3에 가장 가까운 clip, 동률은 작은 행). 결과 행 1, id 69e897fbf1844435bec75ece, E15 arm, IF 1/3→2/3, CR 1→1, EM 0. 지시문은 `aecrl/data/table.npz` `texts[1]`에서 id 일치를 assert한 뒤 기록(공개 벤치마크 MMAE 지시문). clip J 66.7 vs 83.3, E15 추정 비용 0.274분.
 - 전처리 적합 범위: `build_fold(fit_split="outer_train")`이 TF-IDF·SVD·표준화·보상 정규화 상수를 outer_train 전체(inner_val 포함)에서 적합 → HP 선택은 엄밀한 nested CV가 아님. Final 슬라이드 5에 명시.
 
-## RL-test 300 1회 평가 (덱 5·31·32·60·62장, README §3)
+## RL-test 300 1회 평가 (덱 5·26·27·61·63장, README §3)
 
 출처: `aecrl/runs/final/test_results.json`, `FINAL_TEST.md` (2026-12-07 17:32:44, FREEZE.json sha1 897823128cce, n = 300). 등급: raw.
 

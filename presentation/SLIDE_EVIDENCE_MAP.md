@@ -135,7 +135,7 @@
 
 ---
 
-# Final 덱 (`Reinforcement_Learning_Project_Final.pptx`, 62장, 2026-11-30 Active Editing 반영 빌드, 2026-12-07 A20 추가)
+# Final 덱 (`Reinforcement_Learning_Project_Final.pptx`, 63장 = 본문 28 + 부록 35, 2026-11-30 Active Editing 반영 빌드, 2026-12-07 A20 추가·본문 축소)
 
 위의 표는 원본 51장 덱 기준이다. 아래는 Final 번호 기준이다. 슬라이드 하단에는 짧은 출처만 있고, 파일 경로·JSON 키·해시는 각 슬라이드 노트의 "근거:" 줄과 이 표에 있다.
 
@@ -164,42 +164,43 @@
 | 21 | 비용–품질 관계 | figure_data/fig08_pareto.json; aecrl/algos/reinforce/RESULT_TABLES.md(Pareto 표); data/mu_star.json; phase2/sequential/results/a5_cost.json. |
 | 22 | IF·CR·EMR 비교와 보상 변형 | figure_data/fig09_if_cr_emr.json; phase2/reward/results/{A1_own,A2_own,A3}.json; phase2/reward/REWARD_EXPERIMENTS.md. |
 | 23 | 잘못된 사전 정지 | phase2/reward/results/a4_identity.json(rates, attrib), phase2/reward/a4_identity.py; 사례: figure_data/prestop_example.json ← scripts/extract_prestop_example.py, 서버 reinforce runs/sel/*/f0_s0/result.json(test_best) 읽기 전용 사본, aecrl/data/table.npz 행 1(id 69e897fbf1844435bec75ece). |
-| 24 | 상태 표현 비교 | phase2/state/results/state_summary.json, prestop_state.json; phase2/state/STATE_EXPERIMENTS.md. |
-| 25 | 순차 의사결정 검증 | phase2/sequential/results/c2_horizon.json, c1_main.json, c3_diversity.json; figure_data/fig15_budget.json. |
-| 26 | 실제 순차 편집 환경 | phase2/seqenv/tree.py L23, L113–146; route_worker.py L100–136; SEQUENTIAL_MDP_V2.md; MATH_AND_IMPLEMENTATION.md §9. |
-| 27 | 분기 데이터 수집 | phase2/seqenv/pilot/nodes_all.jsonl; figure_data/fig16_tree.json; results_headroom_final.json; PREREG_DEVIATIONS.md. |
-| 28 | 순차 환경 평가 | phase2/seqenv/results_gates_final.json, GATE_FINAL_RESULTS.md, PREREG_GATES.md(sha256 fa6027ea…, PREREG_GATES.sha256), PREREG_DEVIATIONS.md, results_rescore_exploratory.json; analysis/SUMMARY_SECTIONS.md(rl_d1); figure_data/fig17_gates.json, fig18_cprime.json. |
-| 29 | 통제 환경 실험: Active Editing (G1 +0.18 [0.00, 0.38] Holm .098; G3 +0.09 [−0.14, 0.30] Holm .219; G5 +0.49 [−0.10, 1.09] Holm .149; test J REINFORCE 0.796 / PPO 0.614 / B4 0.304 / STOP 0 / DQN·DDQN −0.70; 신탁 6.644; Case A) | phase3/active/results/FINAL_ANALYSIS.json(case, gates.G1/G3a/G5); RL_NECESSITY_ANALYSIS.md §1; FINAL_ADDITIONAL_EXPERIMENT_REPORT.md(핵심 수치 표); INDEPENDENT_EVALUATION.md(분할, FREEZE sha256 e3680ae4…d264); PREREG_EXPERIMENTS.md(+ .sha256 34ff0afb…254d); PREREG_DEVIATIONS.md D1; ACTIVE_EDITING_MDP.md. 상태: raw(JSON) + doc. 정답 dB 통제 환경, IF/CR/EMR 아님. |
-| 30 | 오프라인 RL: DQN과 CQL (max Q DQN 7.5×10⁶ / 1.5×10⁶ / 3.9×10⁸ vs CQL 1.87 / 0.17 / 2.05; CQL − DQN narrow +4.06 [3.08, 5.10]; BC −0.366 / CQL −0.428 / DQN −4.489; CascadeEnv naive offline DQN − π_β narrow −1.30 [−1.91, −0.70], wide +0.05; CQL 61.77, BC 61.72, rule_cascade 61.81) | phase3/active/OFFLINE_RL_RESULTS.md(결과 표, seed 1); results/FINAL_ANALYSIS.json(exploratory.D_offline); CONTRIBUTION_DECOMPOSITION.md; CascadeEnv: VERIFIED_NUMBERS.md(naive offline DQN − π_β ← aecrl/algos/X6_offline/summary.json), INTEGRATED_RESULTS.md §5. 상태: doc(통제 환경 max Q는 문서 값) / raw(JSON Δ) / exploratory. |
-| 31 | 결과 해석 및 한계 | INTEGRATED_RESULTS.md §3, §7; COURSE_PROJECT_FINAL_RESULTS.md §0, §3.2, §4, §4.2, §7; phase2/seqenv/GATE_FINAL_RESULTS.md, FAILURE_ANALYSIS_V3.md §2, §5, §7; phase3/active/RL_NECESSITY_ANALYSIS.md §1, §4. |
-| 32 | 결론 및 향후 연구 | 슬라이드 19–30의 근거 파일; COURSE_PROJECT_FINAL_RESULTS.md §0, §4, §6; phase2/toolrl/RESEARCH_PIVOT_PLAN.md. |
-| 33 | References | REFERENCES_VERIFIED.md |
-| 34 | Appendix | — |
-| 35 | A1 데이터 통계 | aecrl/data/table.npz(meta_modality, meta_ops) × splits.json rl_dev; figure_data/dataset_granularity_server.json(편집 범위, 서버 메타데이터 읽기 전용). |
-| 36 | A2 전체 상태 표현 | rl/featurize.py L13–24, L28–71; aecrl/data/table_meta.json. |
-| 37 | A3 DQN·DDQN 세부 | aecrl/algos/ddqn/results.json, tables.md; INTEGRATED_RESULTS.md §3, §5; algos/ddqn/train.py L98–101. |
-| 38 | A4 REINFORCE 기울기 유도 | aecrl/algos/reinforce/reinforce.py L108–149. |
-| 39 | A5 RLOO 기준선 | aecrl/algos/reinforce/reinforce.py docstring L15–17, L129–133. |
-| 40 | A6 PPO·GAE | aecrl/algos/ppo/ppo.py L32–45, L114–171; rl/buffers.py L56–68; INTEGRATED_RESULTS.md §5. |
-| 41 | A7 문맥 밴딧 (LinUCB, LinTS) | aecrl/algos/linucb_lints/summary.json; aecrl/runs/baselines/oof_baselines.json(B3_mu0.00, plugin_ridge); INTEGRATED_RESULTS.md §2, §5. |
-| 42 | A8 오프라인 RL·CQL | aecrl/algos/X6_offline/summary.json, RESULT.md §6; X6_offline/x6lib.py L69–250; 강의 [11 p.4], [12 p.6–8, p.15, p.25]. |
-| 43 | A9 전체 하이퍼파라미터 | HYPERPARAMS.md §1–8; algos/ddqn/run_grid.py; aecrl/algos/reinforce/sel.json; aecrl/algos/ppo/ppo.py(PPOConfig); X6_offline/train.py; phase2/reward/jobs_*.txt. |
-| 44 | A9 하이퍼파라미터 비교 (전체 격자) | figure_data/hp_grid.json ← aecrl/algos/ppo/results_summary.json(per_setting.P1.hp), aecrl/algos/ddqn/results.json(hp_table), aecrl/algos/reinforce/RESULT_TABLES.md. |
-| 45 | A10 전체 실험 결과 (μ = 0.5μ*) | figure_data/fig04_algorithms.json; aecrl/runs/baselines/oof_baselines.json; aecrl/algos/X6_offline/summary.json(오프라인 행, 문서 값). |
-| 46 | A11 보상 가중·EM·CMDP (IF–CR) | phase2/reward/results/{A1_own,A2_own,A3}.json; phase2/reward/REWARD_EXPERIMENTS.md. |
-| 47 | A11 보상 가중·EM·CMDP 전체 표 | phase2/reward/results/{A1_own,A2_own,A3}.json; phase2/reward/run_lag.py L6–84; REWARD_EXPERIMENTS.md. |
-| 48 | A12 상태 Ablation 전체 (1/2) | phase2/state/results/state_summary.json(B.states), prestop_state.json; phase2/state/STATE_EXPERIMENTS.md. |
-| 49 | A12 상태 Ablation 전체 (2/2) | phase2/state/results/state_summary.json(B.states); phase2/state/STATE_EXPERIMENTS.md. |
-| 50 | A13 데이터 크기와 개선 가능성의 상한 | phase2/generalization/results/{summary,noise}.json, GENERALIZATION_EXPERIMENTS.md L72; phase2/sequential/results/c3_diversity.json. |
-| 51 | A13 평가·실행의 변동성 | phase2/generalization/results/noise.json(D4); phase2/seqenv/results_judge_retest.json, results_headroom_final.json(RQ2), results_rescore_exploratory.json. |
-| 52 | A14 비용 모형 검증 | data/mu_star.json(NNLS, n_fit 3,815/4,016); phase2/sequential/results/a5_cost.json(r2_all, Kendall τ, OLS 절편 13.56 s); build/unit_costs.py L31–49. |
+| 24 | 순차성 검증: 1단계 문제와 직접 비교 | phase2/sequential/results/c2_horizon.json, c1_main.json, c3_diversity.json; figure_data/fig15_budget.json. |
+| 25 | 추가 검증: 실제 순차 편집과 통제 환경 | phase2/seqenv/GATE_FINAL_RESULTS.md, PREREG_GATES.md; phase3/active/results/FINAL_ANALYSIS.json(요약, 세부는 50–52·58장 근거). |
+| 26 | 결과 해석 및 한계 | INTEGRATED_RESULTS.md §3, §7; COURSE_PROJECT_FINAL_RESULTS.md §0, §3.2, §4, §4.2, §7; phase2/seqenv/GATE_FINAL_RESULTS.md, FAILURE_ANALYSIS_V3.md §2, §5, §7; phase3/active/RL_NECESSITY_ANALYSIS.md §1, §4. |
+| 27 | 결론 및 향후 연구 | 슬라이드 19–25와 부록 A8·A12·A15·A17의 근거 파일; COURSE_PROJECT_FINAL_RESULTS.md §0, §4, §6; phase2/toolrl/RESEARCH_PIVOT_PLAN.md. |
+| 28 | References | REFERENCES_VERIFIED.md |
+| 29 | Appendix | — |
+| 30 | A1 데이터 통계 | aecrl/data/table.npz(meta_modality, meta_ops) × splits.json rl_dev; figure_data/dataset_granularity_server.json(편집 범위, 서버 메타데이터 읽기 전용). |
+| 31 | A2 전체 상태 표현 | rl/featurize.py L13–24, L28–71; aecrl/data/table_meta.json. |
+| 32 | A3 DQN·DDQN 세부 | aecrl/algos/ddqn/results.json, tables.md; INTEGRATED_RESULTS.md §3, §5; algos/ddqn/train.py L98–101. |
+| 33 | A4 REINFORCE 기울기 유도 | aecrl/algos/reinforce/reinforce.py L108–149. |
+| 34 | A5 RLOO 기준선 | aecrl/algos/reinforce/reinforce.py docstring L15–17, L129–133. |
+| 35 | A6 PPO·GAE | aecrl/algos/ppo/ppo.py L32–45, L114–171; rl/buffers.py L56–68; INTEGRATED_RESULTS.md §5. |
+| 36 | A7 문맥 밴딧 (LinUCB, LinTS) | aecrl/algos/linucb_lints/summary.json; aecrl/runs/baselines/oof_baselines.json(B3_mu0.00, plugin_ridge); INTEGRATED_RESULTS.md §2, §5. |
+| 37 | A8 오프라인 RL·CQL | aecrl/algos/X6_offline/summary.json, RESULT.md §6; X6_offline/x6lib.py L69–250; 강의 [11 p.4], [12 p.6–8, p.15, p.25]. |
+| 38 | A8 오프라인 RL: DQN과 CQL | phase3/active/OFFLINE_RL_RESULTS.md(결과 표, seed 1); results/FINAL_ANALYSIS.json(exploratory.D_offline); CONTRIBUTION_DECOMPOSITION.md; CascadeEnv: VERIFIED_NUMBERS.md(naive offline DQN − π_β ← aecrl/algos/X6_offline/summary.json), INTEGRATED_RESULTS.md §5. 상태: doc(통제 환경 max Q는 문서 값) / raw(JSON Δ) / exploratory. |
+| 39 | A9 전체 하이퍼파라미터 | HYPERPARAMS.md §1–8; algos/ddqn/run_grid.py; aecrl/algos/reinforce/sel.json; aecrl/algos/ppo/ppo.py(PPOConfig); X6_offline/train.py; phase2/reward/jobs_*.txt. |
+| 40 | A9 하이퍼파라미터 비교 (전체 격자) | figure_data/hp_grid.json ← aecrl/algos/ppo/results_summary.json(per_setting.P1.hp), aecrl/algos/ddqn/results.json(hp_table), aecrl/algos/reinforce/RESULT_TABLES.md. |
+| 41 | A10 전체 실험 결과 (μ = 0.5μ*) | figure_data/fig04_algorithms.json; aecrl/runs/baselines/oof_baselines.json; aecrl/algos/X6_offline/summary.json(오프라인 행, 문서 값). |
+| 42 | A11 보상 가중·EM·CMDP (IF–CR) | phase2/reward/results/{A1_own,A2_own,A3}.json; phase2/reward/REWARD_EXPERIMENTS.md. |
+| 43 | A11 보상 가중·EM·CMDP 전체 표 | phase2/reward/results/{A1_own,A2_own,A3}.json; phase2/reward/run_lag.py L6–84; REWARD_EXPERIMENTS.md. |
+| 44 | A12 상태 표현 비교 | phase2/state/results/state_summary.json, prestop_state.json; phase2/state/STATE_EXPERIMENTS.md. |
+| 45 | A12 상태 Ablation 전체 (1/2) | phase2/state/results/state_summary.json(B.states), prestop_state.json; phase2/state/STATE_EXPERIMENTS.md. |
+| 46 | A12 상태 Ablation 전체 (2/2) | phase2/state/results/state_summary.json(B.states); phase2/state/STATE_EXPERIMENTS.md. |
+| 47 | A13 데이터 크기와 개선 가능성의 상한 | phase2/generalization/results/{summary,noise}.json, GENERALIZATION_EXPERIMENTS.md L72; phase2/sequential/results/c3_diversity.json. |
+| 48 | A13 평가·실행의 변동성 | phase2/generalization/results/noise.json(D4); phase2/seqenv/results_judge_retest.json, results_headroom_final.json(RQ2), results_rescore_exploratory.json. |
+| 49 | A14 비용 모형 검증 | data/mu_star.json(NNLS, n_fit 3,815/4,016); phase2/sequential/results/a5_cost.json(r2_all, Kendall τ, OLS 절편 13.56 s); build/unit_costs.py L31–49. |
+| 50 | A15 실제 순차 편집 환경 (SeqEditEnv) | phase2/seqenv/tree.py L23, L113–146; route_worker.py L100–136; SEQUENTIAL_MDP_V2.md; MATH_AND_IMPLEMENTATION.md §9. |
+| 51 | A15 분기 데이터 수집 | phase2/seqenv/pilot/nodes_all.jsonl; figure_data/fig16_tree.json; results_headroom_final.json; PREREG_DEVIATIONS.md. |
+| 52 | A15 순차 환경 평가 (사전 등록 게이트) | phase2/seqenv/results_gates_final.json, GATE_FINAL_RESULTS.md, PREREG_GATES.md(sha256 fa6027ea…, PREREG_GATES.sha256), PREREG_DEVIATIONS.md, results_rescore_exploratory.json; analysis/SUMMARY_SECTIONS.md(rl_d1); figure_data/fig17_gates.json, fig18_cprime.json. |
 | 53 | A15 기존 로그의 궤적 감사 | phase2/seqenv/audit/summary.json, tiers_summary.json; TRAJECTORY_AUDIT.md §3.2. |
 | 54 | A15 순차 환경: A·B·C 분해와 변동성 | figure_data/server_copies/seqenv_analysis_results/tree_d1.json(abc.d1_gains), rl_d1.json; phase2/seqenv/results_headroom_final.json, results_judge_retest.json, results_rescore_exploratory.json. |
 | 55 | A15 순차 환경: 고정 정책·행동 효과·경로 비용 | phase2/seqenv/results_headroom_final.json(RQ6, edges); GATE_FINAL_RESULTS.md §4–5. |
 | 56 | A16 통계 방법과 비교의 성격 | INTEGRATED_RESULTS.md §7; MDP_FORMULATION.md §6–7; aecrl/algos/ppo/results_summary.json(summary.P1/P2); phase2/sequential/results/c1_main.md; PREREG_GATES.md; rl/stats.py. |
 | 57 | A17 도구 단위 행동 조사 (종료) | phase2/toolrl/{TOOL_LEVEL_ACTION_AUDIT, ACTION_HEADROOM_PILOT, NEW_MDP_CANDIDATES, RESEARCH_PIVOT_PLAN}.md(문서 값); COURSE_PROJECT_FINAL_RESULTS.md §4("조건을 만족하는 문제가 없었다. RL 학습하지 않음"). V0–V4 실행 기록은 없음(파일럿 값만). |
-| 58 | A17 Active Editing 세부: 모방학습·Ablation·사전 등록 변경 | phase3/active/FINAL_ADDITIONAL_EXPERIMENT_REPORT.md(핵심 수치 표); CONTRIBUTION_DECOMPOSITION.md(BC − B4 −0.94, BC→PPO − PPO −1.09, 사후 B4 대비 +0.24/+0.20); results/FINAL_ANALYSIS.json(exploratory.D_DAgger +0.032); RL_NECESSITY_ANALYSIS.md §2; PREREG_DEVIATIONS.md D1–D8. 상태: exploratory / doc. |
-| 59 | A18 강의 예제 ↔ 구현 대응 | MATH_AND_IMPLEMENTATION.md; docs/CODE_PROVENANCE.md. |
-| 60 | A18 재현성·실행 환경 | HYPERPARAMS.md §9; aecrl/README.md; HANDOUT_REQUIREMENTS.md §2; algos/*/RESULT.md; REWARD_EXPERIMENTS.md. |
-| 61 | A19 약어 목록 | scripts/abbr.js; REFERENCES_VERIFIED.md; MATH_AND_IMPLEMENTATION.md. |
-| 62 | A20 RL-test 300 1회 평가 | aecrl/FREEZE.json; aecrl/runs/final/FINAL_TEST.md, test_results.json, selection.json; aecrl/test_once.json; aecrl/scripts/final_train.py, final_test.py. |
+| 58 | A17 통제 환경 실험: Active Editing | phase3/active/results/FINAL_ANALYSIS.json(case, gates.G1/G3a/G5); RL_NECESSITY_ANALYSIS.md §1; FINAL_ADDITIONAL_EXPERIMENT_REPORT.md(핵심 수치 표); INDEPENDENT_EVALUATION.md(분할, FREEZE sha256 e3680ae4…d264); PREREG_EXPERIMENTS.md(+ .sha256 34ff0afb…254d); PREREG_DEVIATIONS.md D1; ACTIVE_EDITING_MDP.md. 상태: raw(JSON) + doc. 정답 dB 통제 환경, IF/CR/EMR 아님. |
+| 59 | A17 Active Editing 세부: 모방학습·Ablation·사전 등록 변경 | phase3/active/FINAL_ADDITIONAL_EXPERIMENT_REPORT.md(핵심 수치 표); CONTRIBUTION_DECOMPOSITION.md(BC − B4 −0.94, BC→PPO − PPO −1.09, 사후 B4 대비 +0.24/+0.20); results/FINAL_ANALYSIS.json(exploratory.D_DAgger +0.032); RL_NECESSITY_ANALYSIS.md §2; PREREG_DEVIATIONS.md D1–D8. 상태: exploratory / doc. |
+| 60 | A18 강의 예제 ↔ 구현 대응 | MATH_AND_IMPLEMENTATION.md; docs/CODE_PROVENANCE.md. |
+| 61 | A18 재현성·실행 환경 | HYPERPARAMS.md §9; aecrl/README.md; HANDOUT_REQUIREMENTS.md §2; algos/*/RESULT.md; REWARD_EXPERIMENTS.md. |
+| 62 | A19 약어 목록 | scripts/abbr.js; REFERENCES_VERIFIED.md; MATH_AND_IMPLEMENTATION.md. |
+| 63 | A20 RL-test 300 1회 평가 | aecrl/FREEZE.json; aecrl/runs/final/FINAL_TEST.md, test_results.json, selection.json; aecrl/test_once.json; aecrl/scripts/final_train.py, final_test.py. |

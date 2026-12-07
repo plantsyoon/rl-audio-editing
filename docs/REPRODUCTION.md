@@ -80,7 +80,7 @@ CascadeEnv에는 "편집 결과가 다음 입력이 되는" 구조가 없다. �
 
 | 항목 | 내용 |
 |---|---|
-| 행동 | INITIAL_EDIT, REROUTE, REPAIR_VERIFY, UNDO, STOP<br>· REPAIR_VERIFY: 청취기 확인 후 수리. 덱 표기는 "REPAIR-VERIFY"(26장)<br>· INITIAL_RETRY: run 분산 측정용, smoke 15 clip만 |
+| 행동 | INITIAL_EDIT, REROUTE, REPAIR_VERIFY, UNDO, STOP<br>· REPAIR_VERIFY: 청취기 확인 후 수리. 덱 표기는 "REPAIR-VERIFY"(50장)<br>· INITIAL_RETRY: run 분산 측정용, smoke 15 clip만 |
 | 보상 | STOP 시 judge 점수(×100)에서 μ·실측 편집 시간을 뺀다. preserve는 행동이 아니라 종료 후처리다 |
 | 파일럿 | RL-dev 120 clip, 노드 735, 실제 전이 615회, 분기점 240 |
 | 결론 | 사전 등록 게이트 G1–G5가 모두 미달해서 **계획했던 본격 RL 학습은 중단했다.** 실패 원인을 확인하는 탐색적·진단용 분석에서만, 파일럿에서 수집한 실제 분기 트리 캐시로 REINFORCE·PPO(Proximal Policy Optimization) 정책을 학습해 보았다(§7.4-6) |
@@ -89,7 +89,7 @@ CascadeEnv에는 "편집 결과가 다음 입력이 되는" 구조가 없다. �
 
 ## 4. Implemented Algorithms (구현한 알고리즘)
 
-모두 직접 구현했다(PyTorch, RL 라이브러리 미사용). 강의 예제와의 대응은 덱 59장(A18)과 `docs/CODE_PROVENANCE.md`에 정리했다.
+모두 직접 구현했다(PyTorch, RL 라이브러리 미사용). 강의 예제와의 대응은 덱 60장(A18)과 `docs/CODE_PROVENANCE.md`에 정리했다.
 
 | 분류 | 알고리즘 | 코드 | 비고 |
 |---|---|---|---|
@@ -362,10 +362,11 @@ aecrl/                     ← 서버 ~/aecrl 과 같은 구조 (~/aecrl 로 sym
 phase2/                    ← 보상(reward)·상태(state)·순차성(sequential)·일반화(generalization)
                              ·SeqEditEnv(seqenv)·도구 수준 감사(toolrl, 종료)
 presentation/              ← 보고서 PPT/PDF, 그림, 수치 검증표, MODEL_CHECKPOINTS.md
-phase3/active/             ← Active Editing 통제 환경(덱 29·30·57·58)
-phase4_rlaif/              ← RLAIF 후보 선택 추가 연구(덱 이후, 원자료 jsonl 제외)
+phase3/active/             ← Active Editing 통제 환경(덱 25·58·59)
+extra/phase4_rlaif/        ← 과제 범위 밖: RLAIF 후보 선택 추가 연구(덱 이후, 원자료 jsonl 제외)
 (release/)                 ← 로컬 모델 묶음 사본. .gitignore로 제외, Release 자산/외부 링크로만 배포(§9)
-MDP_FORMULATION.md  THEORY_NOTES.md  INTEGRATED_RESULTS.md  COURSE_PROJECT_FINAL_RESULTS.md
+MDP_FORMULATION.md         ← MDP 정식화·사전 지정 비교(P1·P2) 계획서
+docs/background/           ← 개발 중 정리 문서: COURSE_PROJECT_FINAL_RESULTS.md, INTEGRATED_RESULTS.md, THEORY_NOTES.md
 ```
 
 ---
@@ -425,7 +426,7 @@ python load_and_eval.py --bundle . --code <저장소>/aecrl --report verify.json
 
 | 파일 | 내용 |
 |---|---|
-| `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` | **최종 보고서**, 62장(본문 33 + 부록 29), 한국어 Speaker Notes |
+| `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` | **최종 보고서**, 63장(본문 28 + 부록 35), 한국어 Speaker Notes |
 | `presentation/VERIFIED_NUMBERS.md`, `figure_data/numbers.json` | 모든 수치의 출처·상태 검증표 |
 | `presentation/MATH_AND_IMPLEMENTATION.md`, `HYPERPARAMS.md` | 수식–코드 대조, 하이퍼파라미터 |
 | `presentation/figures/` | 그림 PNG(Portable Network Graphics; 200 dpi)/SVG. `scripts/generate_figures.py`로 다시 만들 수 있다 |
@@ -443,7 +444,7 @@ python load_and_eval.py --bundle . --code <저장소>/aecrl --report verify.json
 - **관측 정보.** 상태를 바꿔 본 실험(텍스트·오디오 임베딩 추가)으로 false prestop이 줄지 않았다. 다만 이것은 "현재 방식으로 활용하지 못했다"는 것이다. 정보가 원천적으로 없다는 뜻은 아니다.
 - **환경 차이.** Phase 2의 일부(A1 재현, P5 PPO)는 로컬 torch 2.11 CPU에서 돌렸다. 서버 torch 2.5.1과 선택이 완전히 같은 run은 76/500이다.
 - **test 1회.** 주요 분석은 RL-dev 안에서 했다. RL-test 300 1회 평가에서는 E15·규칙 정책 대비 우위만 재현됐고, 분류기·DP 대비 우위와 사전 등록 P1·P2는 확인되지 않았다. n = 300의 최소 검출 효과는 약 3.2 J다. 최종 학습은 로컬 Windows CPU에서 했고 서버 실행과 비트 단위로 같지 않다.
-- **도구 수준 RL**(행동 = 도구·파라미터·구간) 조사는 RL 학습 조건을 만족하는 문제를 찾지 못해 종료했다(덱 57장). 정보 획득 구조는 Active Editing 통제 환경에서 따로 시험했다(덱 29장, `phase3/active/`).
+- **도구 수준 RL**(행동 = 도구·파라미터·구간) 조사는 RL 학습 조건을 만족하는 문제를 찾지 못해 종료했다(덱 57장). 정보 획득 구조는 Active Editing 통제 환경에서 따로 시험했다(덱 25장·58장, `phase3/active/`).
 
 ---
 

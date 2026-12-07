@@ -107,7 +107,7 @@
 | 12 오프라인 RL | 오프라인 DQN의 Q가 10⁶–10⁸로 폭발하고 CQL이 이를 억제한다(+4.06 dB). CascadeEnv에서도 naive offline DQN이 행동 정책보다 나빠졌다 |
 | 04 Q-learning | 고정 α에서는 지연된 Read 가치를 못 배웠다. Robbins–Monro(count) 일정에서는 정확한 DP와 일치했다(D7) |
 
-강의자료 대응은 덱 59장(A18)과 `presentation/MATH_AND_IMPLEMENTATION.md`에 있다.
+강의자료 대응은 덱 60장(A18)과 `presentation/MATH_AND_IMPLEMENTATION.md`에 있다.
 
 ## 6. 보고서·발표에 쓸 주장과 쓰지 않을 주장
 
@@ -135,5 +135,5 @@
 - (완료, 2026-12-07) 발표자료(`presentation/Reinforcement_Learning_Project_Final.pptx`)에 이름, 학번, GitHub URL, 제출일, 모델 URL을 넣고 PDF를 다시 내보냈다.
 - GitHub 저장소를 만들고 모델 묶음(`release/model_bundle.tar.gz`, 약 56 MB)을 올린다. (완료) `table.npz`는 2026-12-07 공개했다.
 - `docs/CODE_PROVENANCE.md` 2부의 학생 확인 항목을 확인한다.
-- Active editing 결과는 Final 덱 29·30장(본문)과 57·58장(부록)에 반영했다(§4.1 표 + "Case A").
+- Active editing 결과는 Final 덱 25장(본문 요약)과 58·59장(부록 A17)에 반영했다(§4.1 표 + "Case A").
 - 제출 기한 12/9를 확인한다.
