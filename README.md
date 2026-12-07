@@ -108,7 +108,7 @@ CascadeEnv, RL-dev OOF n = 1,347, seed 5개, μ = 0.5μ\*, B = 3. 괄호는 E15 
 
 - **기존 에이전트와 비RL 정책들보다 높았습니다.** REINFORCE의 J_μ 차이(95% CI)는 E15 대비 +1.33 [+0.70, +1.99](Holm p .0014), 예산 3회 조건에서 가장 강한 비RL인 지도학습 MLP(`direct_mlp`) 대비 +0.39 [+0.10, +0.69](Holm p .016), 규칙 정책 rule_cascade 대비 +0.88 [+0.29, +1.48], 사전 정지 분류기 대비 +0.95 [+0.42, +1.53], DP plug-in 대비 +1.13 [+0.68, +1.58]입니다. PPO도 E15 대비 +0.93 [+0.22, +1.67]입니다(Holm p .07). PPO와 지도학습 MLP는 차이가 없습니다(−0.01 [−0.36, +0.33]). 즉 같은 예산 조건의 가장 강한 비RL 대비 RL의 우위는 0.4점 이하입니다. 예산 1회의 DP plug-in(J_μ 62.61)은 이 MLP보다 높고 REINFORCE와 같습니다.
 - **품질은 지키고 비용을 줄였습니다.** 품질 점수 J는 REINFORCE 63.36, E15 62.64로 비슷합니다. 비용은 clip당 0.250분에서 REINFORCE 0.130분(−48%), PPO 0.105분(−58%)으로 줄었습니다. 같은 비용 조건에서 오프라인 CQL·BC는 비용을 거의 줄이지 못해(0.26~0.29분) E15와 차이가 검출되지 않았습니다.
-- **어디서 비용을 아꼈나.** REINFORCE는 41%, PPO는 51%의 clip에서 도구를 실행하지 않고 원본을 제출했습니다(사전 정지). E15 대비 IF는 −4.47 낮아졌지만(그중 83%가 사전 정지 clip에서 발생), CR은 +5.92 높아져 J가 유지됐습니다.
+- **어디서 비용을 아꼈나.** REINFORCE는 41%, PPO는 51%의 clip에서 도구를 하나도 실행하지 않고 원본을 제출했습니다(사전 정지). 도구를 실행해 본 뒤 원본을 낸 경우까지 합친 원본 제출 비율은 46.1%·54.4%입니다(`phase2/sequential/results/c1_main.md`의 "identity 제출"). E15 대비 IF는 −4.47 낮아졌지만(그중 83%가 사전 정지 clip에서 발생), CR은 +5.92 높아져 J가 유지됐습니다.
 - **정책이 실제로 학습했습니다.** 학습 전 같은 망보다 REINFORCE +3.68 [+3.06, +4.31], PPO +3.06 [+2.53, +3.61] 높았습니다. 보상을 clip끼리 섞어 학습한 대조군보다 REINFORCE +2.09 [+1.58, +2.61], PPO +1.73 [+1.25, +2.23] 높아, 이득이 clip별 신호에서 왔다는 것을 확인했습니다.
 
 **확인하지 못한 것**
@@ -122,7 +122,7 @@ CascadeEnv, RL-dev OOF n = 1,347, seed 5개, μ = 0.5μ\*, B = 3. 괄호는 E15 
 
 **RL-test 300 1회 확인 (2026-12-07)**
 
-평가 계획(`aecrl/FREEZE.json`: 학습·HP 선택 규칙, seed 0–4, 비교 목록, 다중비교 보정)을 먼저 커밋한 뒤, RL-dev로만 최종 모델을 학습하고 test를 한 번 평가했습니다. 결과는 아래 그대로이며 다시 돌리지 않았습니다(`aecrl/runs/final/FINAL_TEST.md`, 호출 기록 `aecrl/test_once.json`). 호출 기록의 마지막 두 건(2026-12-07 19:29·19:30, policy identity)은 평가가 아니라 단위 테스트 `tests/test_env.py`의 봉인 확인이 FREEZE.json이 생긴 뒤 test를 실제로 읽은 것입니다. 학습하지 않는 고정 정책(원본 그대로 제출)이고 값은 FINAL_TEST의 identity 행(J 60.04)과 같아, 모델·설정 선택에는 쓰이지 않았습니다. 기록은 지우지 않았고, 테스트는 test를 읽지 않도록 고쳤습니다. 학습은 로컬 Windows CPU에서 했고 서버 OOF 실행과 비트 단위로 같지는 않습니다. 최종 학습의 inner_train 1,077 / inner_val 270은 RL-dev 전체를 8:2로 나눈 고정 분할(`aecrl/data/splits.json`의 `dev_inner`)이고, 5-fold OOF 안의 inner_train ≈861 / inner_val ≈216과는 다른 분할입니다.
+평가 계획(`aecrl/FREEZE.json`: 학습·HP 선택 규칙, seed 0–4, 비교 목록, 다중비교 보정)을 먼저 커밋한 뒤, RL-dev로만 최종 모델을 학습하고 test를 한 번 평가했습니다. 결과는 아래 그대로이며 다시 돌리지 않았습니다(`aecrl/runs/final/FINAL_TEST.md`, 호출 기록 `aecrl/test_once.json`). FREEZE.json 커밋(17:23) 뒤 첫 test 실행 7초 전에 `final_test.py`를 한 번 고쳤습니다(커밋 9f41e9e: inner_val 리허설에서 찾은 버그 2개, 사전 정지가 없는 seed의 오판율 평균과 출력 형식). J·J_μ와 비교 통계 계산은 바뀌지 않았습니다. 호출 기록의 마지막 두 건(2026-12-07 19:29·19:30, policy identity)은 평가가 아니라 단위 테스트 `tests/test_env.py`의 봉인 확인이 FREEZE.json이 생긴 뒤 test를 실제로 읽은 것입니다. 학습하지 않는 고정 정책(원본 그대로 제출)이고 값은 FINAL_TEST의 identity 행(J 60.04)과 같아, 모델·설정 선택에는 쓰이지 않았습니다. 기록은 지우지 않았고, 테스트는 test를 읽지 않도록 고쳤습니다. 학습은 로컬 Windows CPU에서 했고 서버 OOF 실행과 비트 단위로 같지는 않습니다. 최종 학습의 inner_train 1,077 / inner_val 270은 RL-dev 전체를 8:2로 나눈 고정 분할(`aecrl/data/splits.json`의 `dev_inner`)이고, 5-fold OOF 안의 inner_train ≈861 / inner_val ≈216과는 다른 분할입니다.
 
 | 정책 (μ = 0.5μ\*) | J | J_μ | 비용(분/clip) | 사전 정지 |
 |---|---:|---:|---:|---:|

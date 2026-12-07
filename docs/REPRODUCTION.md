@@ -49,7 +49,7 @@ GitHub: https://github.com/plantsyoon/rl-audio-editing · 학습 모델: [Releas
 - **원본/편집 오디오(WAV(Waveform Audio File Format))를 넣지 않았다.** 상태 실험 캐시 `phase2/state/audio_cache/`만 해도 약 4.7 GB(1,831 파일)라 GitHub 용량 한도를 넘는다. 또 MMAE 챌린지 오디오는 재배포 권한을 확인하지 못했다.
 - **챌린지 원천 데이터를 넣지 않았다.** 대상은 원본 편집 trace, `per_sample.json` 채점, `MMAE-meta-eval1686.json` 지시문이다. 챌린지 참가 과정에서 얻은 비공개 산출물이고, 재배포 권한을 확인하지 못했다. 서버 경로(`~/aec-agent-v2/…`, `~/aec/…`)에만 있다.
 - **파생 표 `aecrl/data/table.npz`, `transitions_K3.npz`, `cost_*.npy`는 저장소에 들어 있다(2026-12-07 공개).** 지시문 텍스트와 clip별 judge 점수(RL-test 300 포함)가 들어 있어, §6의 학습·평가 명령을 저장소만으로 실행할 수 있다.
-- **RL-test 300 평가 결과**는 `aecrl/runs/final/`(FINAL_TEST.md, test_results.json)와 호출 기록 `aecrl/test_once.json`에 있다. 기록의 마지막 두 건(12-07 19:29·19:30, identity)은 단위 테스트의 봉인 확인이 FREEZE 뒤 test를 읽은 것으로, 고정 정책이라 선택에 쓰이지 않았고 값은 FINAL_TEST의 identity 행과 같다. 테스트는 이후 test를 읽지 않도록 고쳤다. 최종 모델 checkpoint(`*.pt`)는 넣지 않았고 `final_train.py`로 다시 만든다.
+- **RL-test 300 평가 결과**는 `aecrl/runs/final/`(FINAL_TEST.md, test_results.json)와 호출 기록 `aecrl/test_once.json`에 있다. FREEZE 커밋 뒤 첫 test 실행 전에 `final_test.py`를 한 번 고쳤다(9f41e9e, 사전 정지 없는 seed의 오판율 평균·출력 형식 버그, J·J_μ·비교 계산은 불변). 기록의 마지막 두 건(12-07 19:29·19:30, identity)은 단위 테스트의 봉인 확인이 FREEZE 뒤 test를 읽은 것으로, 고정 정책이라 선택에 쓰이지 않았고 값은 FINAL_TEST의 identity 행과 같다. 테스트는 이후 test를 읽지 않도록 고쳤다. 최종 모델 checkpoint(`*.pt`)는 넣지 않았고 `final_train.py`로 다시 만든다.
 
 ---
 

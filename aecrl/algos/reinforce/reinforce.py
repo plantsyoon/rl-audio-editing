@@ -126,7 +126,7 @@ class Reinforce:
             with torch.no_grad():
                 base = self.v(s).squeeze(-1)
             adv = Gt_t - base
-        elif self.baseline == "group":                    # GRPO-style leave-one-out group mean [09 p.49]
+        elif self.baseline == "group":                    # RLOO: leave-one-out group mean (group idea from GRPO [09 p.49], but no std normalisation)
             R0 = b["ep_ret"].reshape(-1, self.G)            # [n_clips, G]  (episodes are grouped by clip)
             loo = (R0.sum(1, keepdims=True) - R0) / (self.G - 1)
             adv_ep = (R0 - loo).reshape(-1)
