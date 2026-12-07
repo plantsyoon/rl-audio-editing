@@ -32,7 +32,7 @@
 | 학습 모델 다운로드 링크 (README) | 완료 | Release v1.0 `model_bundle.tar.gz`. 로그인 없이 받아 크기 55,949,870 B, sha256 일치 확인(2026-12-07). |
 | 보고서 PPT를 GitHub에서 볼 수 있게 | 완료 | Final pptx·pdf가 저장소 `presentation/`에 있고 README 첫 표에 링크. 로그인 없이 접근 확인. |
 | Cyber Campus 제출 | 미완료 | 사용자가 직접 제출(기한 2026-12-09). |
-| 첫 슬라이드에 학번·이름·GitHub 링크 | **미완료 (본인 작성 예정)** | 슬라이드 1: GitHub URL·제출일 기입 완료. 이름·학번은 본인이 직접 작성한다. `README.md` 3행의 `[이름] ([학번])`도 같다. |
+| 첫 슬라이드에 학번·이름·GitHub 링크 | 완료 | 슬라이드 1: 이름 윤경주, 학번 320260094, GitHub URL, 제출일 2026-12-09. `README.md` 3행에도 같은 정보. |
 | 다인 팀 기여도 기재 | 해당 없음 | 1인 프로젝트(`README.md` 3행). |
 | AI 코딩 사용·검증 (p.8) | 완료 | `docs/REPRODUCTION.md` 끝부분, `presentation/MATH_AND_IMPLEMENTATION.md`(수식–코드 줄 단위 대조), 덱 59(A18), `docs/CODE_PROVENANCE.md`(출처 분류·학생 확인 항목). |
 
@@ -45,7 +45,7 @@
 | 결과 분석·해석 (30) | 완료 | `aecrl/algos/*/aggregate.py`·`analyze.py`, `phase2/*/`, `phase3/active/scripts/analyze_final.py` | `aecrl/algos/reinforce/RESULT_TABLES.md`, `aecrl/algos/ppo/results_summary.json`, `aecrl/algos/ddqn/results.json`, `aecrl/algos/X6_offline/summary.json`, `aecrl/algos/linucb_lints/summary.json`, `aecrl/runs/baselines/oof_baselines.json`, `phase2/sequential/results/*.json`, `phase2/seqenv/results_gates_final.json`, `phase3/active/results/FINAL_ANALYSIS.json`, `presentation/VERIFIED_NUMBERS.md` | 18–32, 45–58 |
 | 보고서·코드 완성도, README (15) | 부분 | `README.md`, `requirements.txt`, `.gitignore`, `docs/` | `presentation/Reinforcement_Learning_Project_Final.pptx`/`.pdf` | 1, 33(참고문헌), 60 |
 
-평가 항목 4의 남은 일: 이름·학번 기입(본인), Cyber Campus 제출(본인). `table.npz`는 공개하지 않기로 결정(README §1.2).
+평가 항목 4의 남은 일: Cyber Campus 제출(본인). `table.npz`는 공개하지 않기로 결정(README §1.2).
 
 ## 4. 수치·표기 대조 결과 — 2026-12-07 반영 상태
 
