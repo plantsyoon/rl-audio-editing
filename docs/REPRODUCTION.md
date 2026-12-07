@@ -2,9 +2,9 @@
 
 > 저장소 첫 화면은 [README.md](../README.md)다. 이 문서는 데이터·환경·알고리즘·명령·결과를 자세히 적은 재현 문서이고, 경로는 모두 **저장소 루트 기준**이다.
 
-## Reinforcement Learning for Audio Editing Agents: Design and Empirical Analysis of Sequential Decision-Making
+## Reinforcement Learning for Audio Editing Agents: Learning Cost-Aware Stop-or-Edit Decisions and Testing Sequential Value
 
-**오디오 편집 강화학습 에이전트: 순차적 의사결정의 설계 및 실증적 분석**
+**오디오 편집 강화학습 에이전트: 비용 인지형 정지·편집 결정 학습과 순차성 검증**
 
 강화학습 (2026년 2학기) 기말 프로젝트 · 1인 프로젝트
 GitHub: https://github.com/plantsyoon/rl-audio-editing · 학습 모델: [Release v1.0 — model_bundle.tar.gz](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0)
@@ -49,7 +49,7 @@ GitHub: https://github.com/plantsyoon/rl-audio-editing · 학습 모델: [Releas
 - **원본/편집 오디오(WAV(Waveform Audio File Format))를 넣지 않았다.** 상태 실험 캐시 `phase2/state/audio_cache/`만 해도 약 4.7 GB(1,831 파일)라 GitHub 용량 한도를 넘는다. 또 MMAE 챌린지 오디오는 재배포 권한을 확인하지 못했다.
 - **챌린지 원천 데이터를 넣지 않았다.** 대상은 원본 편집 trace, `per_sample.json` 채점, `MMAE-meta-eval1686.json` 지시문이다. 챌린지 참가 과정에서 얻은 비공개 산출물이고, 재배포 권한을 확인하지 못했다. 서버 경로(`~/aec-agent-v2/…`, `~/aec/…`)에만 있다.
 - **파생 표 `aecrl/data/table.npz`, `transitions_K3.npz`, `cost_*.npy`는 저장소에 들어 있다(2026-12-07 공개).** 지시문 텍스트와 clip별 judge 점수(RL-test 300 포함)가 들어 있어, §6의 학습·평가 명령을 저장소만으로 실행할 수 있다.
-- **RL-test 300 평가 결과**는 `aecrl/runs/final/`(FINAL_TEST.md, test_results.json)와 호출 기록 `aecrl/test_once.json`에 있다. 최종 모델 checkpoint(`*.pt`)는 넣지 않았고 `final_train.py`로 다시 만든다.
+- **RL-test 300 평가 결과**는 `aecrl/runs/final/`(FINAL_TEST.md, test_results.json)와 호출 기록 `aecrl/test_once.json`에 있다. 기록의 마지막 두 건(12-07 19:29·19:30, identity)은 단위 테스트의 봉인 확인이 FREEZE 뒤 test를 읽은 것으로, 고정 정책이라 선택에 쓰이지 않았고 값은 FINAL_TEST의 identity 행과 같다. 테스트는 이후 test를 읽지 않도록 고쳤다. 최종 모델 checkpoint(`*.pt`)는 넣지 않았고 `final_train.py`로 다시 만든다.
 
 ---
 
@@ -379,7 +379,7 @@ checkpoint는 git에 넣지 않는다(파일 수가 많고, 단일 파일은 최
 
 ### 9.1 묶음 내용 (checkpoint 285개, 압축 전 70.9 MB)
 
-| 폴더 (`checkpoints/…`) | 알고리즘 | 설정 | 선택 근거 | 개수 |
+| 폴더 (`checkpoints/…`) | 알고리즘 | 설정 | 선택 근거 (묶음 안 `selection/`) | 개수 |
 |---|---|---|---|---:|
 | `reinforce/mu0.50`, `mu0.00` | REINFORCE (V / RLOO 기준선) | μ = 0.5μ\* (주 설정), μ = 0 | `selection/reinforce_sel.json` (fold별 lr·G) | 25 + 25 |
 | `ppo/P1`, `P2` | PPO-clip (GAE) | P1 = μ 0.5μ\*, P2 = μ 0 | `selection/ppo_selection.json` (fold별 ε·c2) | 25 + 25 |

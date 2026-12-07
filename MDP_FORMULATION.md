@@ -154,7 +154,7 @@ $$J_\mu(\pi)=\mathbb{E}_{i\sim\mathcal{I}}\,\mathbb{E}_{\tau\sim\pi}\Big[R_{i,j_
 
 - **손익분기점** $\mu^*=(J_{E15}-J_{id})/\bar c_{E15}$.
   - wall 비용 기준 추정은 $2.03\text{ J점}/0.31\text{분}\approx0.066$/분이다.
-  - 주 비용 모형(§4.2)으로 H+6에 RL-dev에서 한 번 계산하고 `config/mu_star.json`에 동결한다.
+  - 주 비용 모형(§4.2)으로 H+6에 RL-dev에서 한 번 계산하고 `config/mu_star.json`에 동결한다. *(주석 2026-12-07: 실제 동결 파일은 `aecrl/data/mu_star.json`이다.)*
   - **[확인 결과, 2026-12-07 덧붙임]** 2026-11-27 RL-dev에서 계산해 `aecrl/data/mu_star.json`에 동결했다. μ* = 0.10186/분.
 - μ 격자는 $\{0,0.1,0.25,0.5,0.75,1.0,1.5\}\times\mu^*$다.
   - v1의 {0,…,0.1} 격자는 0.05부터 "항상 identity"가 거의 최적이 되어 곡선의 오른쪽 절반이 자명해졌다.

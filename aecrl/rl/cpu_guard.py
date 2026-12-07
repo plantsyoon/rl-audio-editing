@@ -23,6 +23,8 @@ torch.set_num_threads(int(os.environ.get("AECRL_THREADS", "2")))
 def nvidia_fds():
     """Open file descriptors pointing at /dev/nvidia* (must stay empty)."""
     out = []
+    if not os.path.isdir("/proc/self/fd"):   # Windows/macOS: no /proc and no /dev/nvidia* device files
+        return out
     for fd in os.listdir("/proc/self/fd"):
         try:
             t = os.readlink("/proc/self/fd/" + fd)

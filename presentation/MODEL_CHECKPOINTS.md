@@ -4,7 +4,7 @@
 
 - 서버 작업 폴더는 `~/aecrl/release_check/` 하나다. 그 밖의 서버 파일은 읽기만 했다. GPU는 쓰지 않았다(CPU, `CUDA_VISIBLE_DEVICES=""`, `nice -n 19`).
 - RL-test 300은 건드리지 않았다. 재평가 대상은 RL-dev outer_test 5 fold뿐이다.
-- 다운로드 링크는 아직 없다: `[Model Download URL]`. 사용자가 올린 뒤 채운다.
+- 다운로드: [GitHub Release v1.0 `model_bundle.tar.gz`](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0) (55,949,870 B, sha256 `8aee3a39…f324f1fc`).
 
 ## 1. 선택 checkpoint 표
 
@@ -25,7 +25,7 @@
 | Double DQN | main_B3_mu1.00 | 같은 위치 | (1e-3, 250) / (1e-3, 250) / (5e-4, 250) / (1e-3, 250) / (5e-4, 500) | 0–4 | 149 / 7 | 같음 | 25 | 5,913,500 B |
 | CQL α = 0.1 (오프라인 RL, wide 로그) | 0.5μ\* | 선택 파일 없음. X6 RESULT.md §3: α = 0.1이 inner_val로 5/5 fold 선택 | 전 fold α = 0.1 | 0–4 | 149 / 7 | MLP 149-64-64-7 state_dict | 25 | 1,478,600 B |
 | BC (비RL, 모방) | 0.5μ\* | HP 격자 없음 | — | 0–4 | 149 / 7 | 같음 | 25 | 1,478,600 B |
-| LinUCB-bandit (Track A) | μ = 0 | `linucb_lints/cache/selected.json`, `summary.json` fam | (α, λ) = (2, 10) / (1, 0.1) / (0.5, 1) / (1, 1) / (0.5, 10) | **0–2** | 문맥 145 / arm 4 | 선형. `{state: A, b, θ, …}`, A⁻¹은 로드 때 다시 계산 | 15 | 10,350,921 B |
+| LinUCB-bandit (Track A) | μ = 0 | 묶음 `selection/linucb_selected.json`(서버 `linucb_lints/cache/selected.json` 사본), `summary.json` fam | (α, λ) = (2, 10) / (1, 0.1) / (0.5, 1) / (1, 1) / (0.5, 10) | **0–2** | 문맥 145 / arm 4 | 선형. `{state: A, b, θ, …}`, A⁻¹은 로드 때 다시 계산 | 15 | 10,350,921 B |
 | LinTS-bandit | μ = 0 | 같음 | (v, λ) = (1, 0.1) / (1, 0.1) / (0.5, 1) / (1, 10) / (0.1, 10) | 0–2 | 145 / 4 | 같음 | 15 | 10,350,840 B |
 | LinUCB-full | μ = 0 | 같음 | (1, 10) × 4, fold 4 = (1, 1) | 0–2 | 145 / 4 | 같음 | 15 | 10,350,543 B |
 | LinTS-full | μ = 0 | 같음 | (0.5, 10) × 4, fold 4 = (0.5, 1) | 0–2 | 145 / 4 | 같음 | 15 | 10,350,678 B |

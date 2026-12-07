@@ -275,12 +275,17 @@ def main():
     ok("rule cascade flag == build_table rule_flag (E15)", np.array_equal(np.array(flags, float), tab.rule_flag[:, cols[0]]),
        "flagged %d" % int(np.sum(flags)))
 
-    # 11. sealed test split
+    # 11. sealed test split. Point FREEZE at a missing file so this check never reads RL-test, even after
+    #     the real FREEZE.json exists (before 2026-12-07 19:30 it evaluated identity on test once FREEZE existed).
+    import rl.evaluate as EV
+    real_freeze, EV.FREEZE = EV.FREEZE, os.path.join(os.path.dirname(EV.FREEZE), "__no_such_freeze__.json")
     try:
         evaluate_split(lambda c: BL.IdentityPolicy(c["K"]), tab, "test")
-        sealed = os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "FREEZE.json"))
+        sealed = False
     except PermissionError:
         sealed = True
+    finally:
+        EV.FREEZE = real_freeze
     ok("evaluate: split='test' refused without FREEZE.json", sealed)
 
     # 12. transition dataset

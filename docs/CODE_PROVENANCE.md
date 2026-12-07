@@ -146,7 +146,7 @@
 
 | 모델 | 용도 | 저장소에 있는 것 | 알려진 라이선스(미확인) |
 |---|---|---|---|
-| Qwen3-Omni-30B-A3B-Instruct (bf16, vLLM) | 공식 judge(보상 원천) | 실행 스크립트 `phase2/seqenv/launch_judge.sh`, 설정 기록 | Apache-2.0로 알려짐. 가중치 없음 |
+| Qwen3-Omni-30B-A3B-Instruct (bf16, vLLM) | 공식 judge(보상 원천) | 실행 스크립트 `phase2/seqenv/launch_judge.sh`(서버 경로가 들어 있어 저장소 비공개), 설정 기록 | Apache-2.0로 알려짐. 가중치 없음 |
 | Qwen3-Omni AWQ8 양자화본 | 편집 에이전트의 청취기 | 설정 기록만 | 양자화 배포자 조건 **미확인** |
 | laion/clap-htsat-unfused | 상태 특징, Phase 3 Read 관측 | 모델 ID·revision만 | Apache-2.0로 알려짐 |
 | openai/whisper-large-v3-turbo | ASR 특징(`asr_feats.py`) | 모델 ID만 | MIT로 알려짐 |
