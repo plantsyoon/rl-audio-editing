@@ -58,8 +58,8 @@
 
 | 정책 | 종류 | IF | CR | EMR | J | J_μ [seed t-CI] | 비용(분) | identity % | 사전정지 % | vs E15 ΔJ_μ [paired 95%] |
 |---|---|---:|---:|---:|---:|---|---:|---:|---:|---|
-| REINFORCE (V/RLOO 기준선) | RL | 37.17 | 89.55 | 6.68 | 63.36 | **62.69** [62.35, 63.04] | 0.130 | 46.1 | 41.0 | **+1.33 [+0.68, +1.99]** |
-| PPO-clip (GAE) | RL | 35.88 | 89.76 | 6.34 | 62.82 | **62.29** [62.14, 62.44] | 0.105 | 54.4 | 50.6 | +0.93 [+0.21, +1.67] |
+| REINFORCE (V/RLOO 기준선) | RL | 37.17 | 89.55 | 6.68 | 63.36 | **62.69** [62.35, 63.04] | 0.130 | 46.1 | 41.0 | **+1.33 [+0.70, +1.99]** |
+| PPO-clip (GAE) | RL | 35.88 | 89.76 | 6.34 | 62.82 | **62.29** [62.14, 62.44] | 0.105 | 54.4 | 50.6 | +0.93 [+0.22, +1.67] |
 | CQL α=0.1 (선택) | 오프라인 RL | 39.02 | 87.46 | 7.45 | 63.24 | 61.77 [61.67, 61.86] | 0.289 | 32.6 | 1.4 | +0.41 [−0.08, +0.91] |
 | BC | 모방 | 39.22 | 86.86 | 7.48 | 63.04 | 61.72 [61.68, 61.75] | 0.260 | 30.4 | 0.6 | +0.36 [−0.12, +0.83] |
 | Double DQN (Huber) | RL | 35.72 | 88.29 | 6.79 | 62.01 | 60.57 [60.30, 60.84] | 0.282 | 43.2 | 30.7 | −0.79 [−1.50, −0.08] |
@@ -73,7 +73,7 @@
 
 출처: REINFORCE `server_copies/reinforce_results/main.json` mu0.50.summary(+cmp) · PPO `aecrl/algos/ppo/results_summary.json` per_setting.P1(J_μ, CI, vs E15); PPO의 IF/CR/EMR/비용/비율은 서버 25 run `test_best`의 fold 크기 가중 평균(`figure_data/curves_raw.json`)으로 다시 계산했고 PPO RESULT.md와 소수 둘째 자리까지 같다 · CQL/BC/offline DQN `aecrl/algos/X6_offline/summary.json` tables(+selection: 5 fold 모두 cql_a0.1) · DDQN `aecrl/algos/ddqn/results.json` main_B3_mu0.50 · 비RL `aecrl/runs/baselines/oof_baselines.json` B3_mu0.50. 모두 raw.
 
-추가 비교(raw): REINFORCE − rule_cascade +0.88 [+0.30, +1.47]; − prestop +0.95 [+0.42, +1.51]; − DP plug-in +1.13 [+0.67, +1.58]; double bootstrap vs E15 [+0.65, +2.03]. PPO − rule_cascade +0.48 [−0.17, +1.14]; − DP +0.72 [+0.22, +1.21].
+추가 비교(raw): REINFORCE − rule_cascade +0.88 [+0.29, +1.48]; − prestop +0.95 [+0.42, +1.53]; − DP plug-in +1.13 [+0.68, +1.58]; double bootstrap vs E15 [+0.65, +2.03]. PPO − rule_cascade +0.48 [−0.17, +1.14]; − DP +0.72 [+0.22, +1.21].
 사전 지정 확증 검정(PPO만): P1 PPO − DP plug-in +0.72, 90% CI [+0.31, +1.13], 동등성(±1) TOST p = 0.1385 → **동등 판정 실패**(상한 > +1). P2 PPO − E15 +0.48 [+0.00, +0.97], Holm p = 0.099 → 유의 아님.
 
 비용 절감(파생): REINFORCE 0.130 vs E15 0.250분 = **−47.9%**, PPO 0.105 = **−58.1%** (덱 "48–58%").
@@ -107,7 +107,7 @@
 
 | 주장 | 값 | 출처 | 상태 |
 |---|---|---|---|
-| REINFORCE − E15 (J_μ) | +1.33 [+0.68, +1.99] | main.json cmp.E15 | raw (C1 재추출은 [+0.70, +1.99] — 같은 데이터 다른 bootstrap 난수) |
+| REINFORCE − E15 (J_μ) | +1.33 [+0.70, +1.99], p_Holm 0.0014 | phase2/sequential/results/c1_main.json cmp.E15 | raw (2026-12-07 덱·README의 비교 CI·Holm p를 c1_main 한 곳으로 통일. 알고리즘별 main.json은 다른 bootstrap 난수로 [+0.68, +1.99]) |
 | REINFORCE − direct_mlp (Δ_seq) | **+0.39 [+0.10, +0.69]**, p_Holm 0.016 | phase2/sequential/results/c1_main.json cmp | raw |
 | PPO − direct_mlp | **−0.01 [−0.36, +0.33]**, p_Holm 1.0 | c1_main.json | raw |
 | direct_mlp (x만 보는 MLP 라우터) | J_μ 62.30 [61.96, 62.65], J 63.01, 비용 0.139 | c1_main.json methods | raw |

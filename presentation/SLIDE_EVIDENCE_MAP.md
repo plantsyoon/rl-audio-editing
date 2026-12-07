@@ -13,13 +13,13 @@
 | 4, A2 | RL-dev 범주 분포 (그림 fig01) | complexity/modality/granularity 개수 | RL-dev 1,347 | table.npz meta_*, dataset_granularity_server.json | raw-recomputed |
 | 6 | 손익분기 비용 μ* = 0.10186/분, 주 설정 μ = 0.5μ* | μ | RL-dev, E15 vs identity | aecrl/data/mu_star.json (metric.mu_star) | raw |
 | 22, A9 | 비용 모형: NNLS 적합 R² 0.40, 실측 wall 대비 0.28 | R² | RL-dev (clip, arm) 3,815 trim / 4,041 | mu_star.json r2; a5_cost.json fit.r2_all (cost.*) | raw |
-| 21 | REINFORCE가 E15보다 비용 반영 점수에서 높다 +1.33 [+0.68, +1.99] | ΔJ_μ | P1 | server_copies/reinforce_results/main.json (stat.REINFORCE_minus_E15) | raw |
-| 21 | PPO도 E15보다 높다 +0.93 [+0.21, +1.67] | ΔJ_μ | P1 | aecrl/algos/ppo/results_summary.json (stat.PPO_minus_E15) | raw |
+| 21 | REINFORCE가 E15보다 비용 반영 점수에서 높다 +1.33 [+0.70, +1.99] | ΔJ_μ | P1 | server_copies/reinforce_results/main.json (stat.REINFORCE_minus_E15) | raw |
+| 21 | PPO도 E15보다 높다 +0.93 [+0.22, +1.67] | ΔJ_μ | P1 | aecrl/algos/ppo/results_summary.json (stat.PPO_minus_E15) | raw |
 | 21, A6 | REINFORCE J_μ 62.69 [62.35, 63.04], J 63.36, 비용 0.130분, 사전정지 41.0%, identity 46.1% | J_μ, J, cost, 비율 | P1 | main.json mu0.50.summary (p1.REINFORCE) | raw |
 | 21, A6 | PPO J_μ 62.29 [62.14, 62.44], J 62.82, 비용 0.105분, 사전정지 50.6%, identity 54.4% | 〃 | P1 | results_summary.json + 25 run test_best (p1.PPO) | raw / raw-recomputed |
 | 16, 21, A5, A6 | CQL 61.77, BC 61.72, DDQN 60.57, offline DQN 60.16 — E15 대비 개선 없음 | J_μ, ΔJ_μ | P1 | X6_offline/summary.json; ddqn/results.json (p1.*) | raw |
 | 16, 21, A6 | 비RL: rule_cascade 61.81, prestop 61.74, DP 61.57, E15 61.36, identity 60.09, random 58.81 | J_μ | P1 | runs/baselines/oof_baselines.json (p1.*) | raw |
-| 21 | REINFORCE는 rule_cascade(+0.88 [+0.30, +1.47])·prestop(+0.95)·DP(+1.13)도 넘는다 | ΔJ_μ | P1 | main.json cmp (stat.REINFORCE_minus_*) | raw |
+| 21 | REINFORCE는 rule_cascade(+0.88 [+0.29, +1.48])·prestop(+0.95)·DP(+1.13)도 넘는다 | ΔJ_μ | P1 | main.json cmp (stat.REINFORCE_minus_*) | raw |
 | 22 | 비용 절감 REINFORCE −48%, PPO −58% (0.130 / 0.105 vs 0.250분) | 비용 | P1 | 파생 (cost.reduction) | raw (파생) |
 | 21, A6, A12 | 품질만(μ=0)으로는 어떤 RL도 E15와 구분 안 됨; PPO 63.12, +0.48 [+0.00, +0.97], Holm p 0.099 | J, ΔJ | P2 | results_summary.json, main.json, linucb summary, ddqn (p2.*) | raw |
 | 21, A12 | 사전 지정 P1: PPO − DP +0.72, 90% CI [+0.31, +1.13] → 동등성 판정 실패 | ΔJ_μ, TOST | P1 | results_summary.json summary.P1 (stat.PPO_P1_prereg_vs_DP) | raw |
