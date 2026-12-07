@@ -1,0 +1,573 @@
+{
+ "time": "2026-11-30T15:26:21+0900",
+ "env": {
+  "H": 4,
+  "lam": 1.0,
+  "cmax": 4.5
+ },
+ "items": {
+  "B1": {
+   "kind": "template",
+   "name": "stop"
+  },
+  "B2": {
+   "kind": "template",
+   "name": "read_n3_t0.12"
+  },
+  "B3": {
+   "kind": "template",
+   "name": "readdesc_n1_t0.12"
+  },
+  "B0": {
+   "kind": "random",
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "B4": {
+   "kind": "sup",
+   "tag": "main",
+   "model": "B4",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/main_B4.pkl",
+   "sha": "5b6dd2b5806077a59024c48cd643df719c03908c2839a1522b890813a0138fe9"
+  },
+  "B5": {
+   "kind": "sup",
+   "tag": "main",
+   "model": "B5",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/main_B5.pkl",
+   "sha": "fa3ddb0bde67e1ad250cf1a42c473803bbd4b009bfa35cff2e1ef66b5261a10f"
+  },
+  "B6": {
+   "kind": "sup",
+   "tag": "main",
+   "model": "B6",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/main_B6.pkl",
+   "sha": "17b80e213fc7317eee92f415084ce7203b53b5c11685208e20309ffade2811f1"
+  },
+  "B7": {
+   "kind": "sup",
+   "tag": "main",
+   "model": "B7",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/main_B7.pkl",
+   "sha": "1595d8cf540285829bc6278746429672369b3cb86ddde9a8520daad1890741e3"
+  },
+  "B8": {
+   "kind": "sup",
+   "tag": "main",
+   "model": "B8",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/main_B8.pkl",
+   "sha": "737e088db7a868a43b1a1253a2121bb0b1f86fde972841ac26e67a5a3b5496e4"
+  },
+  "B4_noread": {
+   "kind": "sup",
+   "tag": "noread",
+   "model": "B4",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/noread_B4.pkl",
+   "sha": "89f356227f4037cad1ffef9f3217cfea1a1e380f6e89d32f6323f44b907a9ba9"
+  },
+  "B5_noread": {
+   "kind": "sup",
+   "tag": "noread",
+   "model": "B5",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/noread_B5.pkl",
+   "sha": "89f356227f4037cad1ffef9f3217cfea1a1e380f6e89d32f6323f44b907a9ba9"
+  },
+  "B6_noread": {
+   "kind": "sup",
+   "tag": "noread",
+   "model": "B6",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/noread_B6.pkl",
+   "sha": "3db7a8ac5ba19b3a148ef69e422af9cecca10b8b42a2a88953b9d9745cfa5510"
+  },
+  "B7_noread": {
+   "kind": "sup",
+   "tag": "noread",
+   "model": "B7",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/noread_B7.pkl",
+   "sha": "c78ebe60a16b18e41a609ed174e6d6ddc41a7527f95729a7e20bee91297d020d"
+  },
+  "B8_noread": {
+   "kind": "sup",
+   "tag": "noread",
+   "model": "B8",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/noread_B8.pkl",
+   "sha": "ee916b9596b82ea96e8963363b9f963c48e72cabdfd06a34280a1e302daf47ad"
+  },
+  "B4_H1": {
+   "kind": "sup",
+   "tag": "H1",
+   "model": "B4",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/H1_B4.pkl",
+   "sha": "f2212fe0b20b53b5d46195c8db698460c46e97d2a66dc7365e5133ce32bbc927"
+  },
+  "B5_H1": {
+   "kind": "sup",
+   "tag": "H1",
+   "model": "B5",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/H1_B5.pkl",
+   "sha": "f2212fe0b20b53b5d46195c8db698460c46e97d2a66dc7365e5133ce32bbc927"
+  },
+  "B6_H1": {
+   "kind": "sup",
+   "tag": "H1",
+   "model": "B6",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/H1_B6.pkl",
+   "sha": "0a1dad414f3d3a8dda49c064784fce01b1c6964ba7dea5625b4cf9398a83705f"
+  },
+  "B7_H1": {
+   "kind": "sup",
+   "tag": "H1",
+   "model": "B7",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/H1_B7.pkl",
+   "sha": "74de52ddee8324fcc59669493d1fc3bace1d49fd49aad8308203c91fe717f696"
+  },
+  "B8_H1": {
+   "kind": "sup",
+   "tag": "H1",
+   "model": "B8",
+   "path": "/home/graceyoon/aecrl/phase3/active/results/supervised/H1_B8.pkl",
+   "sha": "be76f3f5419c28f65fca3905eb97474babb65c8b5432dd90b9de3e2a987cd797"
+  },
+  "TPL_H1": {
+   "kind": "template",
+   "name": "stop",
+   "H": 1
+  },
+  "RL_dqn": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_dqn_lr0.0003_x50000_seed0",
+     "sha": "a0c8570d1e4395b3243723de846154a0b69f3c929589d3751466803068e0169d"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_dqn_lr0.0003_x50000_seed1",
+     "sha": "293c47e29215621ba340ee7fe55b1809aa25f36a644f227552f262ca17de83bf"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_dqn_lr0.0003_x50000_seed2",
+     "sha": "3b27d0d9d542f5b8d527a3298605cd242d64a2ff4cb917c6db652da2fe563c7c"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_dqn_lr0.0003_x50000_seed3",
+     "sha": "0824fcb1edaa65d7966a9bcca7138fc3df13ac702f443a6426ab3fd9cd6da1d5"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_dqn_lr0.0003_x50000_seed4",
+     "sha": "1256ccea6f7d71ac24405293d177bb0bd0e7ff0ddf411d116448940e822e2ba6"
+    }
+   ]
+  },
+  "RL_ddqn": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ddqn_lr0.0003_x150000_seed0",
+     "sha": "f70c27b30bbb91122d40f5d3040fc953990bf0caf54f70020bb5e292c1019c1b"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ddqn_lr0.0003_x150000_seed1",
+     "sha": "3e0aaeafc60a071103ef85a746c263c6762190c90f9340eec067d442e5f87d30"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ddqn_lr0.0003_x150000_seed2",
+     "sha": "a5324f3ba9e4a0367ac70c9f3c06770b108748c7ca43ee2abf8607280b0ea392"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ddqn_lr0.0003_x150000_seed3",
+     "sha": "e40ba5a21ff035c41f9d50c074aab1dc95332c2721d6578cedfa3f762e4979b9"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ddqn_lr0.0003_x150000_seed4",
+     "sha": "7c38d3552179dcb2d3931c6fd4b5b65735cd28390df1698e61f28a3350a4132e"
+    }
+   ]
+  },
+  "RL_reinforce": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_reinforce_lr0.0003_x0.0_seed0",
+     "sha": "f25861d6b63d528349c61e7f45b9ed4bf4d08df0a85fae681028c1c45aed469b"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_reinforce_lr0.0003_x0.0_seed1",
+     "sha": "c884746f2a23aa8c79af045ab46e6de5f238500bbc21a08382978aa75049a185"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_reinforce_lr0.0003_x0.0_seed2",
+     "sha": "438a38eb123a935a98d93d5541c15e0fbd7743ba0568fe7bf6499374fc70980e"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_reinforce_lr0.0003_x0.0_seed3",
+     "sha": "2f25be18f326b41797be640b8a47d8cc94ce8269d27e607eb288ad37adaf08de"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_reinforce_lr0.0003_x0.0_seed4",
+     "sha": "8e25ac8ef3548c5a9624e1bf90e29c811be78b7c22b9aa6d45075cf19557068d"
+    }
+   ]
+  },
+  "RL_ppo": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ppo_lr0.0003_x0.01_seed0",
+     "sha": "765ddf90d6180280d6a1b1f39c77702027c0c81c690157bf583c2fd31eaa843b"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ppo_lr0.0003_x0.01_seed1",
+     "sha": "836cc921692aa403a61882244ae93fd548bf248beebc73b7ad7a9677cf572659"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ppo_lr0.0003_x0.01_seed2",
+     "sha": "f73659b779e1f264d3e57a1bd3e89107ba966295cb27e28d4de29f275341225d"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ppo_lr0.0003_x0.01_seed3",
+     "sha": "f18743d8c60da8e958ff95739b0619c2934bba748a32ae638eb2870b175413b8"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/main_ppo_lr0.0003_x0.01_seed4",
+     "sha": "b9472c21f3c37839fb65e3408d28bf9549ace450a1c7ca8cd7358be7ae6fceff"
+    }
+   ]
+  },
+  "RL_abl_noreadact": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadact_seed0",
+     "sha": "eda8eddd588f9b8810773a72f284264ba1aa2e6fafe257644cc7efb9ae43ae41"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadact_seed1",
+     "sha": "c06eea758dca81c283a5099105d64b8ae318499894cba67d13306ef9c0b82975"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadact_seed2",
+     "sha": "a4341c4081d2973181db5d5da349c6624eeba16a7ea4905b0d86e6ebc75209cf"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadact_seed3",
+     "sha": "492e520f644d60090915b51cf434bbf2b610b0ff145fd4031e6c8e4a47b72d19"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadact_seed4",
+     "sha": "6da8b5b85a88e2f6add0f2bb6d313b635a20629ca16e7e9f77f0aeaa3963241a"
+    }
+   ]
+  },
+  "RL_abl_noreadfeat": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadfeat_seed0",
+     "sha": "4ff996996422ac1d388aed5b23caa6ad05ef6114ab1aecfecc4b2a3891a33863"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadfeat_seed1",
+     "sha": "f9612cf7e9ceba2d31d43fd73965e2feb7fbbf742d99c7d086f94e0751451603"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadfeat_seed2",
+     "sha": "815180361068484fb24baa77b59cc442a1be9dd1de2d1a397d161be81e7ca06d"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadfeat_seed3",
+     "sha": "2ab6988770ccf7b400b1868e76fd087ec9a493efe009b4515dfd9fc385840790"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_noreadfeat_seed4",
+     "sha": "6e57a2631fc275166148e8c642446ab746a243bb87e140bfdddfebbcc68b60f0"
+    }
+   ]
+  },
+  "RL_abl_nobudget": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_nobudget_seed0",
+     "sha": "44b5d09ed2888a62f9a21db9b7debd2b14ce0599cf51108c8e350ba1aa9f373b"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_nobudget_seed1",
+     "sha": "32f6f5e9d2f21fe514cdd90d343f898b0c5756b5a73d52eabef112b2e498892f"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_nobudget_seed2",
+     "sha": "0bfd5712d0574ff1584f3701123e46d723ce8ee8fe5380130ea76a177db437e7"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_nobudget_seed3",
+     "sha": "7d5f8bae5adfc77402f8dc820b91b19443a00352b9245fe042af5c591d3f07da"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_nobudget_seed4",
+     "sha": "944a369861a9c8ccb3af1211b41f98ccbc5f14be86b06e6210df58274cdbba6a"
+    }
+   ]
+  },
+  "RL_abl_shuffle": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_shuffle_seed0",
+     "sha": "b869e3cb39177037751842703c5f6d04dae58a72f00fd06ff4d8e346a58fa7c8"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_shuffle_seed1",
+     "sha": "4a6ec255ddceea774aadfcf30c915a8d8c08a40664e3227d2223f03c4abebd06"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_shuffle_seed2",
+     "sha": "02902f982db9eb6fed41be9ff4a85fe8050dfc5587c09c630c23b348ce0aec7a"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_shuffle_seed3",
+     "sha": "6d8382eef0211074915b1bd0c8826654603a96d3ff902cef1d9193aff7f6a565"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_shuffle_seed4",
+     "sha": "82f3bee7c1cabfbf96a06c157d7c3eb00cfcf15d95948ac80d5f9f5c2241d14c"
+    }
+   ]
+  },
+  "RL_abl_H2": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_H2_seed0",
+     "sha": "784abfea1e173b4a5dbce3b3b8aa1c941c4e9cffee46b616535ed5b45f2da744"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_H2_seed1",
+     "sha": "19b7c8f3db8ddbd52616b2edf75637ae71b70a8877471fa1edc645dbb6e399b2"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_H2_seed2",
+     "sha": "5fa226778179fb8c09bbc68815b3ecada1a77c8f55e808d5e523dfd77bef9ac3"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_H2_seed3",
+     "sha": "33cbbc4b86d56587dcb5af515b75d90539da2190eb44caf0e08c3a7fa7c03dcd"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/abl_H2_seed4",
+     "sha": "a3797613b6c3068b0019be9111da79486172c600bbd58b86847d6388b0bb45b6"
+    }
+   ]
+  },
+  "RL_hsweep_H1": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/hsweep_H1_seed0",
+     "sha": "4832d56045f60cd75764007ad85734e2ad216a933f70d02de14fe2024a4b5a87"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/hsweep_H1_seed1",
+     "sha": "17004145b63ad2172166d39e707914fd0e82ea376bf6a79bc96b7b57a832e5bb"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/hsweep_H1_seed2",
+     "sha": "da71d0b2a8367d9ad22a260f0ece4d074359297176497ea6e680f21b91fb7d57"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/hsweep_H1_seed3",
+     "sha": "24cc6af9cceef5da158cb167ed138aa27166e2c34e479b4680870595e3947bc8"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/hsweep_H1_seed4",
+     "sha": "a12e92eb8b6823a087810f77bfee230e1b623be35574fc2ad12a2754846afbc6"
+    }
+   ]
+  },
+  "X_explo_bc_b4": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bc_b4_seed0",
+     "sha": "ad8013600dda805fbb14cb4a29e9bc468d645d0f889459e1bea90f262c1bb890"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bc_b4_seed1",
+     "sha": "f946eaa05d9bebb1ff9081618861971ccc03f70aa719d256199cc715aac51169"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bc_b4_seed2",
+     "sha": "193ce4e2ee73576e9f0d7155868fee64c03e0e62279150006a5776f6a0dedac8"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bc_b4_seed3",
+     "sha": "f09fc8217775cba311474b89e70e3b93e33915d309b8caade0a44200f080d5a9"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bc_b4_seed4",
+     "sha": "b2a05751def69379607188969be75bb4e7c6236fa728738086ce8744790efaf1"
+    }
+   ],
+   "exploratory": true
+  },
+  "X_explo_dagger_b4": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_dagger_b4_seed0",
+     "sha": "a6a029738127d6f02d74ed45f31ea491eb29636c881716b66ee42d44678fdef0"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_dagger_b4_seed1",
+     "sha": "2c055eae7309c63c9e98b7a62ee14be5c80e65349a6f27b104f2ea59bb748f5a"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_dagger_b4_seed2",
+     "sha": "418e62ebbec50823bcbee973b844cf2b862bad62876f0e503b37a721f93149d2"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_dagger_b4_seed3",
+     "sha": "cc5ec1084726b7a40fc090f960efef018d23e359b4b273ee3c9fe092a1f98dc1"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_dagger_b4_seed4",
+     "sha": "12727bb3a24309376d81699305b8e3982cbb4aac5a320324ccf1eb595d84d9a8"
+    }
+   ],
+   "exploratory": true
+  },
+  "X_explo_bcppo_b4": {
+   "kind": "rl",
+   "runs": [
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bcppo_b4_seed0",
+     "sha": "aebaa5c85be2451ac185a2488b1f2fbea2f7d24eccd442408ba582c429438ad3"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bcppo_b4_seed1",
+     "sha": "f946eaa05d9bebb1ff9081618861971ccc03f70aa719d256199cc715aac51169"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bcppo_b4_seed2",
+     "sha": "193ce4e2ee73576e9f0d7155868fee64c03e0e62279150006a5776f6a0dedac8"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bcppo_b4_seed3",
+     "sha": "f09fc8217775cba311474b89e70e3b93e33915d309b8caade0a44200f080d5a9"
+    },
+    {
+     "dir": "/home/graceyoon/aecrl/phase3/active/runs/explo_bcppo_b4_seed4",
+     "sha": "b2a05751def69379607188969be75bb4e7c6236fa728738086ce8744790efaf1"
+    }
+   ],
+   "exploratory": true
+  },
+  "X_pilot_bc_b4": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_bc_b4",
+   "sha": "b8a6e83de00b8244d3e1e0666765f4559ea1e50e8b9c56dc719ea8377261510b",
+   "exploratory": true
+  },
+  "X_pilot_bc_oracle": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_bc_oracle",
+   "sha": "024dc47171afa8416307319f4a3c0675ab8252bbbe3046b2be93fac58377e641",
+   "exploratory": true
+  },
+  "X_pilot_bcppo_b4": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_bcppo_b4",
+   "sha": "457fb5e3c4f87eea8ea80fd837e9962134136b12b7582f16019088244dd0fef2",
+   "exploratory": true
+  },
+  "X_pilot_dagger_b4": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_dagger_b4",
+   "sha": "a6a029738127d6f02d74ed45f31ea491eb29636c881716b66ee42d44678fdef0",
+   "exploratory": true
+  },
+  "X_pilot_off_bc_medium": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_off_bc_medium",
+   "sha": "f39c7761558fb967bd572c36708437ed639ce42b4f4129999b759173b8e88707",
+   "exploratory": true
+  },
+  "X_pilot_off_bc_narrow": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_off_bc_narrow",
+   "sha": "12f2e2a8f5b5192723fb994a42485bcb4be3f4b19a38ee109439e0e56fb6b809",
+   "exploratory": true
+  },
+  "X_pilot_off_bc_wide": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_off_bc_wide",
+   "sha": "d3f870419a4df308ed963bbe3a7b88c12b45e33299c2ffe54dc37df9292513f6",
+   "exploratory": true
+  },
+  "X_pilot_off_cql_medium": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_off_cql_medium",
+   "sha": "5b34384f9d905f8b40c45af3fa34e153d3c6d9dd48c4e6d43ac5df4450899e95",
+   "exploratory": true
+  },
+  "X_pilot_off_cql_narrow": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_off_cql_narrow",
+   "sha": "3e1c4c7b168da358daa7f3a9ddbce2a79a5990e453cff83f7194baac4e4647a2",
+   "exploratory": true
+  },
+  "X_pilot_off_cql_wide": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_off_cql_wide",
+   "sha": "451238823ef196319a0a948d132930f56b74067ce0a832ab20f9f960ca97183b",
+   "exploratory": true
+  },
+  "X_pilot_off_dqn_medium": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_off_dqn_medium",
+   "sha": "13e99e2b32fe7b6d607e5b68538bf887b7b1cc82a3fc4697e4451e5ca714b200",
+   "exploratory": true
+  },
+  "X_pilot_off_dqn_narrow": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_off_dqn_narrow",
+   "sha": "997a6f91ac1d1cbf745b0d867e13eb4d1357a96c792c95735ad32b24977b8062",
+   "exploratory": true
+  },
+  "X_pilot_off_dqn_wide": {
+   "kind": "rl_single",
+   "dir": "/home/graceyoon/aecrl/phase3/active/runs/pilot_off_dqn_wide",
+   "sha": "e7f51223a8b55ab96e4e39afdfbd8c692d68cb19646123891f5bded1b722fb3a",
+   "exploratory": true
+  }
+ },
+ "scripts": {
+  "env_core.py": "98f7a828099af594d51eff468bd32f35b6d3443f33509585565b89e1d07f2b44",
+  "run_templates.py": "6fba17dcf335ff5495edf09cfa34cf80ebddc8c0a462a5dd25a8d7c29ada445d",
+  "make_figs.py": "c5a5e126b151c70cb4d7429c8fb324ff4b8ea4795d23a096fd3ec96af2714e13",
+  "validate_env.py": "abc7d1f81c6160640ef022f804c95bd580fc7230755a8f76137cf956c3c9842f",
+  "oracle_all.py": "81e65e4e0e39b0f160b7b8e21cb700dc8df09356fe095cb642215ebd28deb36a",
+  "sim_snr.py": "b0a79192db6bdb9e11574b4c0ca66de6c9c169b768f8366df8ceed1436ae2e6b",
+  "read_cpu_test.py": "41697d2875c511a643000281fc8508d0255b18cddf43229c0a9a45e9e63c6a40",
+  "policies.py": "4bcf932542a97da8ceaebea89d44750e6828b641f6f398103285ec4654ae9652",
+  "extract_sources.py": "2b483e53af8f9624d33b73c3420d13ac2523ab9fe4bc8c37b4685fb2a762e898",
+  "supervised.py": "43d27b896b6196eac84b18140797acce29f7bed4d7446ffc4353fddb7722d2b8",
+  "tabular.py": "4b74b07290f2d49d3a630c9b93ddc8c4c24c739a69fba7330349a74352c510f5",
+  "il_offline.py": "bb93dc8aadfdf38bb3e86e5a8005836f3f4593aa2982b66e52c91cc431e6afdc",
+  "read_effect.py": "700861570272f28b0aa1cd773759f6090463b04fc7b8ad7c004931d6f2055d3b",
+  "analyze_gates.py": "dd2a986f246e1a3487a79f7414995a8a49e72864036c3e53575713066b074036",
+  "analyze_final.py": "54f6c877e9602c1fbf5ebd9900798baae5999025e3ef059ddf8457cb4f7bb84e",
+  "inv_cache.py": "68d3822190cdcd73faf689a738c70411671bfa9b4842584058d526aecec4b703",
+  "make_instances.py": "570ec2a84c3dfef737f050ea99da03b5378b6fa37747be6addbdf88d10d8f8b4",
+  "active_env.py": "e362a195ff4938da66db35619e0e5c603ab22bc9f573736d987cbd9cebc262f0",
+  "build_env.py": "07c67d275a3d342f165679eaacf14428bb0693ba28341331af76c72f5dd2dbf7",
+  "dev_summary.py": "4fa44afcc7cc0807f10af3ecced4fc7ec70c8cfe0b1d6efa1ff3f7098075b59d",
+  "rl_train.py": "4717475090e37daf47ab1edb3cad7e9278e4d9ad9d53dbac240d3b67cf6a7518",
+  "final_eval.py": "fc4473ae7de1de867fb8f58530138515377d4229aaaedbcb1ee2e70d25d55da3"
+ },
+ "prereg_sha": "34ff0afb69db83a352a84dbe7b34123e2af2e03e7957b1ce6b7cdb8f0f13254d"
+}

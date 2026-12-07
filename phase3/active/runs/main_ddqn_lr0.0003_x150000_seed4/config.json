@@ -1,0 +1,17 @@
+{
+ "algo": "ddqn",
+ "seed": 4,
+ "lr": 0.0003,
+ "eps_decay": 150000,
+ "ent": 0.0,
+ "H": 4,
+ "lam": 1.0,
+ "allow_read": 1,
+ "read_feat": 1,
+ "budget_feat": 1,
+ "shuffle_reward": 0,
+ "steps": 300000,
+ "eval_every": 10000,
+ "tag": "main_ddqn_lr0.0003_x150000_seed4",
+ "dataset": "main"
+}

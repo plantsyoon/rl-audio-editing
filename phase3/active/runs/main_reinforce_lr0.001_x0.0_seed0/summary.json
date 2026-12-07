@@ -1,0 +1,10 @@
+{
+ "tag": "main_reinforce_lr0.001_x0.0_seed0",
+ "best_val_J": 1.2053301691991636,
+ "best_step": 90038,
+ "reload_val_J": 1.2053301691991636,
+ "reload_ok": true,
+ "val_read_rate": 0.0,
+ "train_sec": 78.3,
+ "env_steps": 300000
+}

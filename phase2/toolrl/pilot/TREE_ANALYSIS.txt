@@ -1,0 +1,33 @@
+
+## C1T htd states 46
+ λ=0.0 {'dp': (19.9, 'v+15>m-15>eqB'), 'greedy': (18.02, 'm-15>v+6'), 'rule': (15.88, 'm-15>v+15'), 'best_single': (12.11, 'm-15'), 'n_internal': 22, 'frac_greedy_suboptimal': 0.182, 'mean_gap': 0.28, 'max_gap': 2.14}
+ λ=0.5 {'dp': (18.4, 'v+15>m-15>eqB'), 'greedy': (17.02, 'm-15>v+6'), 'rule': (14.88, 'm-15>v+15'), 'best_single': (11.61, 'm-15'), 'n_internal': 22, 'frac_greedy_suboptimal': 0.182, 'mean_gap': 0.21, 'max_gap': 1.64}
+ λ=2.0 {'dp': (14.93, 'v+15>m-15'), 'greedy': (14.02, 'm-15>v+6'), 'rule': (11.88, 'm-15>v+15'), 'best_single': (10.11, 'm-15'), 'n_internal': 22, 'frac_greedy_suboptimal': 0.136, 'mean_gap': 0.1, 'max_gap': 1.21}
+ 상호작용 I(R): n=16, mean|I| 0.93, max|I| 3.63
+ 순서 Δ(R) (A>B − B>A): n=8, mean|Δ| 1.27, max|Δ| 3.77
+   G: mean|I| 0.76 max|I| 3.79; mean|Δorder| 0.17 max 0.88
+   P: mean|I| 0.61 max|I| 3.21; mean|Δorder| 1.10 max 3.05
+ 삼중 순열 R 폭: [{'set': 'eqB>m-6>v+6', 'n': 6, 'spread': 0.22}, {'set': 'eqB>m-6>v+15', 'n': 6, 'spread': 4.23}, {'set': 'eqB>m-15>v+6', 'n': 6, 'spread': 0.25}, {'set': 'eqB>m-15>v+15', 'n': 6, 'spread': 3.96}]
+ 상위: [('v+15>m-15>eqB', 19.9, 24.0, -4.1), ('v+15>eqB>m-15', 19.47, 24.0, -4.53), ('eqB>v+15>m-15', 19.1, 24.0, -4.9), ('v+15>m-15', 18.93, 24.0, -5.07), ('m-15>v+15>eqB', 18.93, 24.0, -5.07), ('v+6>m-15', 18.17, 18.21, -0.04)]
+
+## C2T dnr states 46
+ λ=0.0 {'dp': (20.0, 'res'), 'greedy': (20.0, 'res'), 'rule': (14.0, 'res>s+6'), 'best_single': (20.0, 'res'), 'n_internal': 22, 'frac_greedy_suboptimal': 0.0, 'mean_gap': 0.0, 'max_gap': 0.0}
+ λ=0.5 {'dp': (19.5, 'res'), 'greedy': (19.5, 'res'), 'rule': (13.0, 'res>s+6'), 'best_single': (19.5, 'res'), 'n_internal': 22, 'frac_greedy_suboptimal': 0.0, 'mean_gap': 0.0, 'max_gap': 0.0}
+ λ=2.0 {'dp': (18.0, 'res'), 'greedy': (18.0, 'res'), 'rule': (10.0, 'res>s+6'), 'best_single': (18.0, 'res'), 'n_internal': 22, 'frac_greedy_suboptimal': 0.0, 'mean_gap': 0.0, 'max_gap': 0.0}
+ 상호작용 I(R): n=16, mean|I| 0.04, max|I| 0.14
+ 순서 Δ(R) (A>B − B>A): n=8, mean|Δ| 0.04, max|Δ| 0.14
+   G: mean|I| 0.06 max|I| 0.15; mean|Δorder| 0.01 max 0.04
+   P: mean|I| 0.03 max|I| 0.15; mean|Δorder| 0.04 max 0.14
+ 삼중 순열 R 폭: [{'set': 'eqT>res>s+6', 'n': 6, 'spread': 0.12}, {'set': 'eqT>res>s+3', 'n': 6, 'spread': 0.14}, {'set': 'eqB>res>s+6', 'n': 6, 'spread': 0.13}, {'set': 'eqB>res>s+3', 'n': 6, 'spread': 0.14}]
+ 상위: [('res', 20.0, 20.0, 0.0), ('res>eqT', 19.99, 20.0, -0.01), ('eqB>res', 19.99, 20.0, -0.01), ('eqT>res', 19.98, 20.0, -0.02), ('res>eqB', 19.97, 20.0, -0.03), ('res>s+3', 17.0, 20.0, -3.0)]
+
+## C4T dnr states 46
+ λ=0.0 {'dp': (12.08, 's+6>m-10>eqB'), 'greedy': (4.23, 'm-6'), 'rule': (2.79, 's+10>m-10'), 'best_single': (4.23, 'm-6'), 'n_internal': 22, 'frac_greedy_suboptimal': 0.091, 'mean_gap': 0.5, 'max_gap': 7.85}
+ λ=0.5 {'dp': (10.58, 's+6>m-10>eqB'), 'greedy': (3.73, 'm-6'), 'rule': (1.79, 's+10>m-10'), 'best_single': (3.73, 'm-6'), 'n_internal': 22, 'frac_greedy_suboptimal': 0.091, 'mean_gap': 0.43, 'max_gap': 6.85}
+ λ=2.0 {'dp': (6.08, 's+6>m-10>eqB'), 'greedy': (2.23, 'm-6'), 'rule': (-1.21, 's+10>m-10'), 'best_single': (2.23, 'm-6'), 'n_internal': 22, 'frac_greedy_suboptimal': 0.091, 'mean_gap': 0.23, 'max_gap': 3.85}
+ 상호작용 I(R): n=16, mean|I| 2.92, max|I| 9.46
+ 순서 Δ(R) (A>B − B>A): n=8, mean|Δ| 2.20, max|Δ| 8.40
+   G: mean|I| 0.83 max|I| 1.90; mean|Δorder| 0.14 max 0.31
+   P: mean|I| 3.40 max|I| 11.36; mean|Δorder| 2.22 max 8.71
+ 삼중 순열 R 폭: [{'set': 'eqB>m-10>s+10', 'n': 6, 'spread': 1.79}, {'set': 'eqB>m-10>s+6', 'n': 6, 'spread': 9.73}, {'set': 'eqB>m-6>s+10', 'n': 6, 'spread': 4.38}, {'set': 'eqB>m-6>s+6', 'n': 6, 'spread': 6.84}]
+ 상위: [('s+6>m-10>eqB', 12.08, 14.49, -2.41), ('s+6>eqB>m-10', 10.58, 14.8, -4.22), ('s+6>m-6', 8.95, 11.17, -2.22), ('m-10>s+6>eqB', 8.14, 13.91, -5.77), ('m-10>s+6', 8.02, 12.8, -4.78), ('eqB>m-6>s+10', 6.19, 15.11, -8.92)]

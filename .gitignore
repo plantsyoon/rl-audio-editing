@@ -1,0 +1,189 @@
+# .gitignore draft — RL 프로젝트 저장소 (repo root = audio_rl/)
+# 근거: presentation/SUBMISSION_CHECKLIST.md §4. git init 전 검토용 초안.
+
+# ---------------------------------------------------------------
+# 1. 비밀값·인증 정보 (절대 커밋 금지)
+# ---------------------------------------------------------------
+.env
+.env.*
+*.env
+env*.sh
+_env.sh
+**/_env.sh
+*.pem
+*.key
+id_rsa*
+*secret*
+*credential*
+.netrc
+.claude/settings.local.json
+
+# ---------------------------------------------------------------
+# 2. 원본/편집 오디오와 대용량 오디오 캐시 (≈4.7 GB, 재배포 권한 미확인)
+# ---------------------------------------------------------------
+**/audio_cache/
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+
+# ---------------------------------------------------------------
+# 3. 챌린지 원천·파생 데이터 (지시문 텍스트, clip별 judge 점수, 서버 경로 포함)
+#    → 공개 허락을 확인하면 해당 줄을 지우고 커밋한다 (SUBMISSION_CHECKLIST §4.3)
+# ---------------------------------------------------------------
+aecrl/data/table.npz
+aecrl/data/transitions_K3.npz
+aecrl/data/cost_tool.npy
+aecrl/data/cost_wall.npy
+# 상태 실험 임베딩 특징 (챌린지 오디오·지시문에서 추출)
+phase2/state/feats/
+# SeqEditEnv 파일럿 clip별 노드 로그 (지시문 원문 + 서버 wav 경로)
+phase2/seqenv/pilot/*.jsonl
+phase2/seqenv/pilot/work/
+phase2/seqenv/pilot/runs/
+# 도구 수준 RL 파일럿 (진행 중, clip별 로그)
+phase2/toolrl/pilot/out*/
+phase2/toolrl/proxy_judge/*.jsonl
+# 챌린지 서버 시스템 감사 (서버 구성·점수 인벤토리)
+audit/
+
+# ---------------------------------------------------------------
+# 4. 학습 checkpoint (Release/외부 링크로 배포, README §9)
+# ---------------------------------------------------------------
+*.pt
+*.pth
+*.ckpt
+**/ckpt/
+# 로컬 배포 묶음 사본 (model_bundle.tar.gz, ≈56 MB) — Release 자산/외부 링크로만 올린다
+release/
+*.tar.gz
+
+# ---------------------------------------------------------------
+# 5. 재생성 가능한 캐시·빌드 산출물
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+**/cache/
+*.pkl
+**/baseline_cache_*.npz
+.venv/
+venv/
+node_modules/
+presentation/node_modules/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# 실행 환경용 symlink (README §5: aecrl/phase2 -> ../phase2, PPO 원래 폴더명)
+aecrl/phase2
+aecrl/algos/PPO-clip*
+
+# ---------------------------------------------------------------
+# 6. 선택: 용량을 줄이려면 주석 해제 (원 run JSON, 약 31 MB)
+# ---------------------------------------------------------------
+# phase2/reward/_server_copy/
+# phase2/state/local_replication/runs/
+
+# ---------------------------------------------------------------
+# 7. OS·편집기
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+.vscode/
+.idea/
+
+# --- 제출 대상 정리 (2026-12-07) ---
+
+# ===============================================================
+# 8. 제출본 큐레이션 (2026-12-07) — 아래를 .gitignore 끝에 붙인 뒤
+#    `git rm -r --cached -q . && git add -A` 하면 제출 세트만 남는다.
+#    (원 연구 기록 전체는 원본 audio_rl/ 폴더에 그대로 있다)
+# ===============================================================
+
+# --- 8.1 실행 로그·작업 로그 (서버 절대경로 포함, 실패 run 포함) ---
+logs/
+joblogs/
+*.log
+phase2/state/copy_log.txt
+
+# --- 8.2 개별 run 원자료 (집계 JSON/MD/그림은 유지) ---
+aecrl/algos/X6_offline/runs/
+phase2/reward/runs/
+phase2/reward/_server_copy/
+phase2/state/local_replication/runs/
+phase2/state/local_replication/*.py
+
+# --- 8.3 서버 절대경로가 든 job 목록·서비스 launcher·데이터 사본 ---
+phase2/reward/jobs_*.txt
+phase2/sequential/jobs*.txt
+phase2/seqenv/judge_phase.sh
+phase2/seqenv/launch_auk.sh
+phase2/seqenv/launch_judge.sh
+phase2/seqenv/launch_perc.sh
+phase2/seqenv/run_worker.sh
+phase2/seqenv/score_rounds.sh
+phase2/seqenv/stop_edit_services.sh
+phase2/toolrl/scripts/chain*.sh
+phase2/toolrl/scripts/run_env.sh
+aecrl/algos/linucb_lints/stopq.sh
+phase2/state/results/b4_edited_audio_check.txt
+phase2/toolrl/pilot/seqenv_ref_nodes.json
+phase3/active/sources/
+
+# --- 8.4 clip별 원자료·파생 점수 (공개 여부 사용자 결정; REPORT §4) ---
+# SeqEditEnv clip별 judge 값 + 서버 checkpoint 경로
+phase2/seqenv/analysis/results/tree_d*.json
+phase2/seqenv/analysis/results/rl_d*.json
+phase2/seqenv/analysis/results/UNITTEST_rl_synthetic.json
+presentation/figure_data/server_copies/seqenv_analysis_results/tree_d*.json
+presentation/figure_data/server_copies/seqenv_analysis_results/rl_d*.json
+# CascadeEnv clip별 J_mu (E15·identity 등 9개 이상 정책, RL-dev 1,347 clip)
+phase2/sequential/results/*_clip.npz
+# Active Editing 템플릿 정책 전수 결과 (74 MB, 재생성에 서버 캐시 필요)
+phase3/active/results/templates/
+
+# --- 8.5 중복·대체된 보고서, 내부 메모, AI 지시·작업 기록 ---
+aecrl/docs/
+/INITIAL_AUDIT.md
+/RL_WORKFLOW.md
+/RESOURCES_AND_LIT.md
+/CONFERENCE_PAPER_RESEARCH_PLAN.md
+phase4_residual/
+phase2/seqenv/AUTONOMOUS_PROGRESS.md
+phase2/seqenv/FOUR_HOUR_SUMMARY.md
+phase2/seqenv/SCHEMA.md
+phase2/seqenv/analysis/ANALYSIS_PROGRESS.md
+phase2/seqenv/analysis/SUMMARY_SECTIONS.auto.md
+phase2/seqenv/analysis/notes/
+phase2/seqenv/analysis/unittest/
+phase3/active/LECTURE_STUDY_MAP.md
+phase3/active/EXPERIMENT_SELECTION.md
+
+# --- 8.6 발표 폴더: 옛 덱·백업·렌더·내부 점검 문서·node 빌드 도구 ---
+presentation/backup_*/
+presentation/render_*/
+presentation/Reinforcement_Learning_Project.pptx
+presentation/Reinforcement_Learning_Project.pdf
+presentation/Reinforcement_Learning_Project_Compact.pptx
+presentation/Reinforcement_Learning_Project_Compact.pdf
+presentation/DECK_OUTLINE.md
+presentation/DECK_SPEC.md
+presentation/REVISION_SPEC.md
+presentation/REVISION_LOG.md
+presentation/QA_LOG.md
+presentation/PRESENTATION_AUDIT.md
+presentation/PRESENTATION_AUDIT_FINAL.md
+presentation/PUBLICATION_SCAN.md
+presentation/SLIDE_EVIDENCE_MAP_DRAFT.md
+presentation/STUDENT_VERIFICATION_CHECKLIST.md
+presentation/SUBMISSION_CHECKLIST.md
+presentation/HANDOUT_COMPLIANCE.md
+presentation/HANDOUT_REQUIREMENTS.md
+presentation/package.json
+presentation/package-lock.json
+presentation/scripts/*.js
+presentation/scripts/*.ps1
+presentation/figure_data/abbr_first_use.json

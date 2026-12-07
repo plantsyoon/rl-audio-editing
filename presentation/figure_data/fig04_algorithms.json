@@ -1,0 +1,437 @@
+{
+ "setting_mu05": "RL-dev outer 5-fold OOF, n=1,347, official sample macro (majority judge) x100, B=3, K=3 (E15/E12/E13), mu=0.5mu*",
+ "setting_mu0": "RL-dev outer 5-fold OOF, n=1,347, official sample macro (majority judge) x100, B=3, K=3, mu=0",
+ "mu05": [
+  {
+   "policy": "REINFORCE",
+   "kind": "RL",
+   "J": 63.35810513112284,
+   "J_ci": [
+    63.02020153135231,
+    63.69600873089337
+   ],
+   "J_mu": 62.693883991601446,
+   "J_mu_ci": [
+    62.35242857048999,
+    63.0353394127129
+   ],
+   "IF": 37.17057359039542,
+   "CR": 89.54563667185025,
+   "EMR": 6.6815144766147,
+   "cost": 0.13042213879304412,
+   "identity": 0.46087602078693396,
+   "prestop": 0.4095025983667409,
+   "vsE15": [
+    1.3312418535465274,
+    0.6829647976271441,
+    1.9926109845268039
+   ],
+   "src": "figure_data/server_copies/reinforce_results/main.json (= server ~/aecrl/algos/reinforce/results/main.json) mu0.50.summary",
+   "seeds": 5
+  },
+  {
+   "policy": "PPO",
+   "kind": "RL",
+   "J": 62.82293258850988,
+   "J_ci": [
+    62.64038174046695,
+    63.0077481308774
+   ],
+   "J_mu": 62.28996358739219,
+   "J_mu_ci": [
+    62.138612828606135,
+    62.44131434617824
+   ],
+   "IF": 35.88398139845801,
+   "CR": 89.76188377856175,
+   "EMR": 6.3400148478099485,
+   "cost": 0.10487266368113055,
+   "identity": 0.5440237564959169,
+   "prestop": 0.5060133630289533,
+   "vsE15": [
+    0.9273214493372699,
+    0.21268965731541364,
+    1.6693574418116206
+   ],
+   "src": "aecrl/algos/ppo/results_summary.json per_setting.P1 (J_mu, CIs); IF/CR/EMR/cost/rates = fold-size-weighted test_best of 25 server runs (figure_data/curves_raw.json), equal to PPO RESULT.md",
+   "seeds": 5
+  },
+  {
+   "policy": "CQL α=0.1 (selected)",
+   "kind": "offline RL",
+   "J": 63.24186139855264,
+   "J_ci": [
+    63.146308453422876,
+    63.33741434368241
+   ],
+   "J_mu": 61.76875645804305,
+   "J_mu_ci": [
+    61.67282217742515,
+    61.864690738660954
+   ],
+   "IF": 39.01903969164548,
+   "CR": 87.46468310545981,
+   "EMR": 7.453600593912396,
+   "cost": 0.289249296019541,
+   "identity": 0.325909428359317,
+   "prestop": 0.013956853485566799,
+   "vsE15": [
+    0.40611431998813236,
+    -0.08023625577384688,
+    0.9141721328453468
+   ],
+   "src": "aecrl/algos/X6_offline/summary.json tables['wide|cql_a0.1'] + selection['wide|CQL α|sim_inner_val'] (all 5 folds chose cql_a0.1)",
+   "seeds": 5
+  },
+  {
+   "policy": "BC",
+   "kind": "imitation",
+   "J": 63.043452295576756,
+   "J_ci": [
+    62.9842574561873,
+    63.10264713496621
+   ],
+   "J_mu": 61.71779333850479,
+   "J_mu_ci": [
+    61.68292232750915,
+    61.752664349500435
+   ],
+   "IF": 39.22346382480013,
+   "CR": 86.86344076635339,
+   "EMR": 7.4832962138084635,
+   "cost": 0.26029776260367393,
+   "identity": 0.30393466963622867,
+   "prestop": 0.006238768980376927,
+   "vsE15": [
+    0.35515120044987397,
+    -0.11832192892224123,
+    0.833075900369104
+   ],
+   "src": "aecrl/algos/X6_offline/summary.json tables['wide|bc']",
+   "seeds": 5
+  },
+  {
+   "policy": "offline DQN (naive)",
+   "kind": "offline RL",
+   "J": 62.41201461746037,
+   "J_ci": [
+    62.18210616920877,
+    62.64192306571197
+   ],
+   "J_mu": 60.157120627596626,
+   "J_mu_ci": [
+    59.848655264745375,
+    60.46558599044788
+   ],
+   "IF": 36.85254764207994,
+   "CR": 87.97148159284082,
+   "EMR": 6.726057906458797,
+   "cost": 0.44275630420542633,
+   "identity": 0.3526354862657758,
+   "prestop": 0.15646286946103846,
+   "vsE15": [
+    -1.205521510458287,
+    -1.8928804477951742,
+    -0.4898609366633894
+   ],
+   "src": "aecrl/algos/X6_offline/summary.json tables['wide|dqn_max']",
+   "seeds": 5
+  },
+  {
+   "policy": "Double DQN",
+   "kind": "RL",
+   "J": 62.006749350344606,
+   "J_ci": [
+    61.7732894503423,
+    62.240209250346915
+   ],
+   "J_mu": 60.57295647693677,
+   "J_mu_ci": [
+    60.30206201129222,
+    60.84385094258131
+   ],
+   "IF": 35.721445015431655,
+   "CR": 88.29205368525757,
+   "EMR": 6.7854491462509285,
+   "cost": 0.28153023444995584,
+   "identity": 0.43236822568671124,
+   "prestop": 0.30690423162583513,
+   "vsE15": [
+    -0.7896856611181524,
+    -1.495424663772277,
+    -0.07526953745584516
+   ],
+   "src": "aecrl/algos/ddqn/results.json main_B3_mu0.50",
+   "seeds": 5
+  },
+  {
+   "policy": "rule_cascade",
+   "kind": "non-RL",
+   "J": 63.08496928688509,
+   "J_ci": null,
+   "J_mu": 61.81114211841643,
+   "J_mu_ci": null,
+   "IF": 39.40609831478427,
+   "CR": 86.76384025898591,
+   "EMR": 7.498144023756496,
+   "cost": 0.2501204100250092,
+   "identity": 0.30066815144766146,
+   "prestop": 0.0,
+   "vsE15": null,
+   "src": "aecrl/runs/baselines/oof_baselines.json B3_mu0.50['rule_cascade(사후 게이트)']",
+   "seeds": 1
+  },
+  {
+   "policy": "prestop_x+E15",
+   "kind": "non-RL",
+   "J": 62.77811589304767,
+   "J_ci": null,
+   "J_mu": 61.73913023948987,
+   "J_mu_ci": null,
+   "IF": 39.68434477343164,
+   "CR": 85.8718870126637,
+   "EMR": 7.57238307349666,
+   "cost": 0.20400845900498768,
+   "identity": 0.1633259094283593,
+   "prestop": 0.1633259094283593,
+   "vsE15": null,
+   "src": "aecrl/runs/baselines/oof_baselines.json B3_mu0.50['prestop_x+E15']",
+   "seeds": 1
+  },
+  {
+   "policy": "DP plug-in (FQI)",
+   "kind": "non-RL",
+   "J": 63.165259024152576,
+   "J_ci": null,
+   "J_mu": 61.56790577041035,
+   "J_mu_ci": null,
+   "IF": 38.22310227098646,
+   "CR": 88.10741577731869,
+   "EMR": 6.978470675575353,
+   "cost": 0.3136458859337133,
+   "identity": 0.3489235337787676,
+   "prestop": 0.19673348181143283,
+   "vsE15": null,
+   "src": "aecrl/runs/baselines/oof_baselines.json B3_mu0.50['dp_plugin(Track B, FQI)']",
+   "seeds": 1
+  },
+  {
+   "policy": "E15 (LLM agent)",
+   "kind": "non-RL",
+   "J": 62.63646930652358,
+   "J_ci": null,
+   "J_mu": 61.362642138054916,
+   "J_mu_ci": null,
+   "IF": 41.64464134397319,
+   "CR": 83.62829726907397,
+   "EMR": 7.646622123236822,
+   "cost": 0.2501204100250092,
+   "identity": 0.0,
+   "prestop": 0.0,
+   "vsE15": null,
+   "src": "aecrl/runs/baselines/oof_baselines.json B3_mu0.50['E15 (기존 LLM agent)']",
+   "seeds": 1
+  },
+  {
+   "policy": "identity",
+   "kind": "non-RL",
+   "J": 60.08881496778009,
+   "J_ci": null,
+   "J_mu": 60.08881496778009,
+   "J_mu_ci": null,
+   "IF": 26.352342493767882,
+   "CR": 93.8252874417923,
+   "EMR": 3.4892353377876764,
+   "cost": 0.0,
+   "identity": 1.0,
+   "prestop": 1.0,
+   "vsE15": null,
+   "src": "aecrl/runs/baselines/oof_baselines.json B3_mu0.50['identity']",
+   "seeds": 1
+  },
+  {
+   "policy": "random (20 seeds)",
+   "kind": "non-RL",
+   "J": 60.63937339015047,
+   "J_ci": null,
+   "J_mu": 58.810406178470416,
+   "J_mu_ci": null,
+   "IF": 32.122467784216106,
+   "CR": 89.15627899608482,
+   "EMR": 5.085374907201188,
+   "cost": 0.3591240948783102,
+   "identity": 0.5507052709725315,
+   "prestop": 0.24825538233110617,
+   "vsE15": null,
+   "src": "aecrl/runs/baselines/oof_baselines.json B3_mu0.50['random(20 seeds 평균)']",
+   "seeds": 20
+  }
+ ],
+ "mu0": [
+  {
+   "policy": "PPO",
+   "kind": "RL",
+   "J": 63.11990132467677,
+   "J_ci": [
+    62.88256611677931,
+    63.35723653257423
+   ],
+   "vsE15": [
+    0.48343201815318904,
+    0.001079545064019521,
+    0.9744959967539268
+   ],
+   "IF": 38.79620256012238,
+   "CR": 87.44308836144594,
+   "EMR": 7.052709725315516,
+   "cost": 0.24944975894212768,
+   "src": "results_summary.json per_setting.P2"
+  },
+  {
+   "policy": "REINFORCE",
+   "kind": "RL",
+   "J": 62.864704010356704,
+   "J_ci": [
+    62.52102659905623,
+    63.20838142165718
+   ],
+   "vsE15": [
+    0.2282347038331207,
+    -0.22120274991988342,
+    0.6787412690079347
+   ],
+   "IF": 38.7621940049557,
+   "CR": 86.96721401575769,
+   "EMR": 6.829992576095026,
+   "cost": 0.28505215590464333,
+   "src": "figure_data/server_copies/reinforce_results/main.json (= server ~/aecrl/algos/reinforce/results/main.json) mu0.00.summary"
+  },
+  {
+   "policy": "LinUCB/LinTS-full",
+   "kind": "RL (bandit)",
+   "J": 62.69005548276637,
+   "J_ci": [
+    62.36839922880759,
+    63.01171173672515
+   ],
+   "vsE15": null,
+   "IF": 37.940254705288105,
+   "CR": 87.43985626024462,
+   "EMR": 7.0378619153674835,
+   "cost": 0.8848848307633851,
+   "src": "aecrl/algos/linucb_lints/summary.json fam['LinUCB-full|spec']",
+   "note": "runs all 3 arms (cost 0.885 min) — Track A, μ>0 not comparable"
+  },
+  {
+   "policy": "LinTS-bandit",
+   "kind": "RL (bandit)",
+   "J": 62.39623058324812,
+   "J_ci": [
+    61.687429492025004,
+    63.105031674471235
+   ],
+   "vsE15": null,
+   "IF": 37.97400561988535,
+   "CR": 86.81845554661089,
+   "EMR": 7.082405345211581,
+   "cost": 0.8848848307633851,
+   "src": "aecrl/algos/linucb_lints/summary.json fam['LinTS-bandit|spec']",
+   "note": "runs all 3 arms (cost 0.885 min) — Track A, μ>0 not comparable"
+  },
+  {
+   "policy": "LinUCB-bandit",
+   "kind": "RL (bandit)",
+   "J": 62.08229116169091,
+   "J_ci": [
+    61.805533094308046,
+    62.359049229073776
+   ],
+   "vsE15": null,
+   "IF": 37.435356856292266,
+   "CR": 86.72922546708955,
+   "EMR": 6.592427616926504,
+   "cost": 0.8848848307633851,
+   "src": "aecrl/algos/linucb_lints/summary.json fam['LinUCB-bandit|spec']",
+   "note": "runs all 3 arms (cost 0.885 min) — Track A, μ>0 not comparable"
+  },
+  {
+   "policy": "Double DQN",
+   "kind": "RL",
+   "J": 62.101801306922724,
+   "J_ci": [
+    61.821111577665185,
+    62.38249103618026
+   ],
+   "vsE15": [
+    -0.5346679996008605,
+    -1.2475975764898568,
+    0.19280266169875146
+   ],
+   "IF": 36.48938263748954,
+   "CR": 87.71421997635589,
+   "EMR": 6.755753526354863,
+   "cost": 0.5050478405846697,
+   "src": "ddqn/results.json main_B3_mu0.00"
+  },
+  {
+   "policy": "rule_cascade",
+   "kind": "non-RL",
+   "J": 63.08496928688509,
+   "J_ci": null,
+   "vsE15": null,
+   "IF": 39.40609831478427,
+   "CR": 86.76384025898591,
+   "EMR": 7.498144023756496,
+   "cost": 0.2501204100250092,
+   "src": "oof_baselines.json B3_mu0.00['rule_cascade(사후 게이트)']"
+  },
+  {
+   "policy": "prestop_x+E15",
+   "kind": "non-RL",
+   "J": 62.97346331356647,
+   "J_ci": null,
+   "vsE15": null,
+   "IF": 40.75554034351362,
+   "CR": 85.19138628361931,
+   "EMR": 7.646622123236822,
+   "cost": 0.22155306355664042,
+   "src": "oof_baselines.json B3_mu0.00['prestop_x+E15']"
+  },
+  {
+   "policy": "E15 (LLM agent)",
+   "kind": "non-RL",
+   "J": 62.63646930652358,
+   "J_ci": null,
+   "vsE15": null,
+   "IF": 41.64464134397319,
+   "CR": 83.62829726907397,
+   "EMR": 7.646622123236822,
+   "cost": 0.2501204100250092,
+   "src": "oof_baselines.json B3_mu0.00['E15 (기존 LLM agent)']"
+  },
+  {
+   "policy": "DP plug-in (FQI)",
+   "kind": "non-RL",
+   "J": 62.49684241302617,
+   "J_ci": null,
+   "vsE15": null,
+   "IF": 37.82062056560943,
+   "CR": 87.17306426044291,
+   "EMR": 6.829992576095026,
+   "cost": 0.6984611135280366,
+   "src": "oof_baselines.json B3_mu0.00['dp_plugin(Track B, FQI)']"
+  },
+  {
+   "policy": "identity",
+   "kind": "non-RL",
+   "J": 60.08881496778009,
+   "J_ci": null,
+   "vsE15": null,
+   "IF": 26.352342493767882,
+   "CR": 93.8252874417923,
+   "EMR": 3.4892353377876764,
+   "cost": 0.0,
+   "src": "oof_baselines.json B3_mu0.00['identity']"
+  }
+ ]
+}

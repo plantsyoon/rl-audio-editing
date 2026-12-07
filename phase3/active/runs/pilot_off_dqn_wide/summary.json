@@ -1,0 +1,21 @@
+{
+ "tag": "pilot_off_dqn_wide",
+ "mode": "offline",
+ "kind": "q",
+ "best_val_J": -4.502403699864057,
+ "best_at": 5000,
+ "reload_ok": true,
+ "train_sec": 135.8,
+ "expert_queries": 0,
+ "env_steps": 0,
+ "logged_transitions": 7488,
+ "data": "wide",
+ "algo": "dqn",
+ "last_diag": {
+  "step": 100000,
+  "loss": 126359496.0,
+  "val_J": -7.2497051226341815,
+  "maxQ_s0": 386643136.0,
+  "true_J": -7.2497051226341815
+ }
+}

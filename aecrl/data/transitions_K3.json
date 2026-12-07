@@ -1,0 +1,26 @@
+{
+ "n_transitions": 52704,
+ "per_clip": 32,
+ "clips": 1647,
+ "dev": 1347,
+ "test": 300,
+ "logged": 9882,
+ "fields": [
+  "row",
+  "split",
+  "S",
+  "a",
+  "S2",
+  "done",
+  "arm_col",
+  "cost_tool",
+  "cost_wall",
+  "IF",
+  "CR",
+  "EM",
+  "IF_soft",
+  "CR_soft",
+  "logged"
+ ],
+ "split_codes": "k=0..4 RL-dev outer fold (outer_test), -1 RL-test (sealed)"
+}

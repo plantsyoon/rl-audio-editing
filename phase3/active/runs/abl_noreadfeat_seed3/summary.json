@@ -1,0 +1,10 @@
+{
+ "tag": "abl_noreadfeat_seed3",
+ "best_val_J": 1.5102427565526773,
+ "best_step": 140090,
+ "reload_val_J": 1.5102427565526773,
+ "reload_ok": true,
+ "val_read_rate": 0.0,
+ "train_sec": 80.9,
+ "env_steps": 300000
+}

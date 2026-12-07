@@ -1,0 +1,939 @@
+{
+ "C1": {
+  "rows": [
+   {
+    "exp": "m-3",
+    "family": "strength_music",
+    "R": 3.71,
+    "Rx": 0.0,
+    "clap": 0.0096
+   },
+   {
+    "exp": "m-6",
+    "family": "strength_music",
+    "R": 7.33,
+    "Rx": 0.0,
+    "clap": 0.0285
+   },
+   {
+    "exp": "m-10",
+    "family": "strength_music",
+    "R": 12.17,
+    "Rx": 0.0,
+    "clap": 0.0024
+   },
+   {
+    "exp": "m-15",
+    "family": "strength_music",
+    "R": 12.11,
+    "Rx": 0.0,
+    "clap": 0.0019
+   },
+   {
+    "exp": "m-20",
+    "family": "strength_music",
+    "R": 12.06,
+    "Rx": 0.0,
+    "clap": 0.0126
+   },
+   {
+    "exp": "m-30",
+    "family": "strength_music",
+    "R": 12.02,
+    "Rx": 0.0,
+    "clap": -0.0091
+   },
+   {
+    "exp": "m_res",
+    "family": "strength_music",
+    "R": 11.99,
+    "Rx": 0.0,
+    "clap": -0.0144
+   },
+   {
+    "exp": "m_res_dnr",
+    "family": "tool_music",
+    "R": 8.22,
+    "Rx": 0.0,
+    "clap": 0.0231
+   },
+   {
+    "exp": "m-15_dnr",
+    "family": "tool_music",
+    "R": 8.71,
+    "Rx": 0.0,
+    "clap": 0.0032
+   },
+   {
+    "exp": "vol-6",
+    "family": "tool_music",
+    "R": 0.0,
+    "Rx": 0.0,
+    "clap": 0.0009
+   },
+   {
+    "exp": "eq_bass_cut",
+    "family": "tool_music",
+    "R": 0.99,
+    "Rx": 0.0,
+    "clap": 0.026
+   },
+   {
+    "exp": "v+3",
+    "family": "strength_voice",
+    "R": 3.72,
+    "Rx": 0.0,
+    "clap": 0.0121
+   },
+   {
+    "exp": "v+6",
+    "family": "strength_voice",
+    "R": 7.18,
+    "Rx": -0.09,
+    "clap": 0.0434
+   },
+   {
+    "exp": "v+10",
+    "family": "strength_voice",
+    "R": 11.04,
+    "Rx": -1.07,
+    "clap": 0.0373
+   },
+   {
+    "exp": "v+15",
+    "family": "strength_voice",
+    "R": 7.4,
+    "Rx": -8.28,
+    "clap": 0.0405
+   },
+   {
+    "exp": "eq_bright",
+    "family": "tool_voice",
+    "R": -0.37,
+    "Rx": 0.0,
+    "clap": 0.02
+   },
+   {
+    "exp": "m-6>v+3",
+    "family": "order",
+    "R": 10.86,
+    "Rx": 0.0,
+    "clap": 0.0178
+   },
+   {
+    "exp": "v+3>m-6",
+    "family": "order",
+    "R": 10.96,
+    "Rx": 0.0,
+    "clap": 0.0092
+   },
+   {
+    "exp": "m-6>v+6",
+    "family": "order",
+    "R": 14.5,
+    "Rx": -0.08,
+    "clap": 0.0048
+   },
+   {
+    "exp": "v+6>m-6",
+    "family": "order",
+    "R": 14.63,
+    "Rx": -0.05,
+    "clap": 0.0247
+   },
+   {
+    "exp": "m-6>v+10",
+    "family": "order",
+    "R": 18.07,
+    "Rx": -1.05,
+    "clap": 0.0172
+   },
+   {
+    "exp": "v+10>m-6",
+    "family": "order",
+    "R": 18.41,
+    "Rx": -0.68,
+    "clap": 0.0242
+   },
+   {
+    "exp": "m-6>v+15",
+    "family": "order",
+    "R": 13.45,
+    "Rx": -8.55,
+    "clap": 0.0625
+   },
+   {
+    "exp": "v+15>m-6",
+    "family": "order",
+    "R": 17.22,
+    "Rx": -5.66,
+    "clap": 0.0153
+   },
+   {
+    "exp": "m-15>v+3",
+    "family": "order",
+    "R": 15.11,
+    "Rx": 0.0,
+    "clap": -0.0049
+   },
+   {
+    "exp": "v+3>m-15",
+    "family": "order",
+    "R": 15.24,
+    "Rx": 0.0,
+    "clap": -0.0023
+   },
+   {
+    "exp": "m-15>v+6",
+    "family": "order",
+    "R": 18.02,
+    "Rx": -0.07,
+    "clap": 0.0118
+   },
+   {
+    "exp": "v+6>m-15",
+    "family": "order",
+    "R": 18.17,
+    "Rx": -0.04,
+    "clap": -0.0028
+   },
+   {
+    "exp": "m-15>v+10",
+    "family": "order",
+    "R": 20.89,
+    "Rx": -1.0,
+    "clap": 0.0251
+   },
+   {
+    "exp": "v+10>m-15",
+    "family": "order",
+    "R": 21.32,
+    "Rx": -0.62,
+    "clap": 0.0346
+   },
+   {
+    "exp": "m-15>v+15",
+    "family": "order",
+    "R": 15.88,
+    "Rx": -8.12,
+    "clap": 0.0737
+   },
+   {
+    "exp": "v+15>m-15",
+    "family": "order",
+    "R": 18.93,
+    "Rx": -5.07,
+    "clap": 0.0426
+   },
+   {
+    "exp": "V40L_like",
+    "family": "replay",
+    "R": -59.56,
+    "Rx": -68.18,
+    "clap": 0.0444
+   },
+   {
+    "exp": "S1_V40L(SAM)",
+    "family": "reference",
+    "R": 6.91,
+    "Rx": 0.0,
+    "clap": 0.023
+   }
+  ],
+  "rho_eval": -0.4151560050365378,
+  "rho_clap": -0.038044308632543926,
+  "pairs": [
+   {
+    "a": "m-6>v+3",
+    "b": "v+3>m-6",
+    "R_a": 10.86,
+    "R_b": 10.96,
+    "dR": -0.1,
+    "wave_diff_db": -36.0
+   },
+   {
+    "a": "m-6>v+6",
+    "b": "v+6>m-6",
+    "R_a": 14.5,
+    "R_b": 14.63,
+    "dR": -0.13,
+    "wave_diff_db": -45.5
+   },
+   {
+    "a": "m-6>v+10",
+    "b": "v+10>m-6",
+    "R_a": 18.07,
+    "R_b": 18.41,
+    "dR": -0.34,
+    "wave_diff_db": -30.3
+   },
+   {
+    "a": "m-6>v+15",
+    "b": "v+15>m-6",
+    "R_a": 13.45,
+    "R_b": 17.22,
+    "dR": -3.77,
+    "wave_diff_db": -24.2
+   },
+   {
+    "a": "m-15>v+3",
+    "b": "v+3>m-15",
+    "R_a": 15.11,
+    "R_b": 15.24,
+    "dR": -0.13,
+    "wave_diff_db": -25.5
+   },
+   {
+    "a": "m-15>v+6",
+    "b": "v+6>m-15",
+    "R_a": 18.02,
+    "R_b": 18.17,
+    "dR": -0.15,
+    "wave_diff_db": -25.3
+   },
+   {
+    "a": "m-15>v+10",
+    "b": "v+10>m-15",
+    "R_a": 20.89,
+    "R_b": 21.32,
+    "dR": -0.43,
+    "wave_diff_db": -28.7
+   },
+   {
+    "a": "m-15>v+15",
+    "b": "v+15>m-15",
+    "R_a": 15.88,
+    "R_b": 18.93,
+    "dR": -3.05,
+    "wave_diff_db": -32.0
+   }
+  ],
+  "greedy": {
+   "first": {
+    "m-6": 7.33,
+    "m-15": 12.11,
+    "v+3": 3.72,
+    "v+6": 7.18,
+    "v+10": 11.04,
+    "v+15": 7.4
+   },
+   "g1": "m-15",
+   "greedy_final": 20.89,
+   "lookahead": 21.32,
+   "lookahead_seq": "v+10>m-15"
+  }
+ },
+ "C2": {
+  "rows": [
+   {
+    "exp": "res_dnr",
+    "family": "tool_music",
+    "R": 20.0,
+    "Rx": 19.62,
+    "clap": -0.0102
+   },
+   {
+    "exp": "res_htd",
+    "family": "tool_music",
+    "R": 19.95,
+    "Rx": 19.99,
+    "clap": 0.0172
+   },
+   {
+    "exp": "m-6_dnr",
+    "family": "strength_music",
+    "R": 6.01,
+    "Rx": 5.8,
+    "clap": 0.0389
+   },
+   {
+    "exp": "m-15_dnr",
+    "family": "strength_music",
+    "R": 15.14,
+    "Rx": 14.62,
+    "clap": 0.0503
+   },
+   {
+    "exp": "m-30_dnr",
+    "family": "strength_music",
+    "R": 19.99,
+    "Rx": 19.63,
+    "clap": 0.0087
+   },
+   {
+    "exp": "eq_bright",
+    "family": "tool_voice",
+    "R": -0.07,
+    "Rx": -0.08,
+    "clap": -0.0185
+   },
+   {
+    "exp": "eq_treble_boost",
+    "family": "tool_voice",
+    "R": -0.08,
+    "Rx": -0.1,
+    "clap": -0.0001
+   },
+   {
+    "exp": "eq_2k5k+6",
+    "family": "tool_voice",
+    "R": 0.01,
+    "Rx": -0.25,
+    "clap": 0.0351
+   },
+   {
+    "exp": "sp+6_dnr",
+    "family": "tool_voice",
+    "R": -5.98,
+    "Rx": -5.77,
+    "clap": 0.0243
+   },
+   {
+    "exp": "res>eq_bright",
+    "family": "order",
+    "R": 19.97,
+    "Rx": 19.64,
+    "clap": -0.0188
+   },
+   {
+    "exp": "eq_bright>res",
+    "family": "order",
+    "R": 19.99,
+    "Rx": 19.63,
+    "clap": -0.0165
+   },
+   {
+    "exp": "res>eq_treble_boost",
+    "family": "order",
+    "R": 19.99,
+    "Rx": 19.63,
+    "clap": -0.0054
+   },
+   {
+    "exp": "eq_treble_boost>res",
+    "family": "order",
+    "R": 19.98,
+    "Rx": 19.64,
+    "clap": 0.0082
+   },
+   {
+    "exp": "res>sp+6",
+    "family": "order",
+    "R": 14.0,
+    "Rx": 14.38,
+    "clap": -0.0478
+   },
+   {
+    "exp": "sp+6>res",
+    "family": "order",
+    "R": 13.88,
+    "Rx": 14.26,
+    "clap": -0.0045
+   },
+   {
+    "exp": "S1_V40L(SAM)",
+    "family": "reference",
+    "R": 19.35,
+    "Rx": 19.9,
+    "clap": 0.0163
+   }
+  ],
+  "rho_eval": 0.7594376617802001,
+  "rho_clap": -0.2979363995137862,
+  "pairs": [
+   {
+    "a": "eq_bright>res",
+    "b": "res>eq_bright",
+    "R_a": 19.99,
+    "R_b": 19.97,
+    "dR": 0.02,
+    "wave_diff_db": -28.5
+   },
+   {
+    "a": "eq_treble_boost>res",
+    "b": "res>eq_treble_boost",
+    "R_a": 19.98,
+    "R_b": 19.99,
+    "dR": -0.01,
+    "wave_diff_db": -26.9
+   },
+   {
+    "a": "res>sp+6",
+    "b": "sp+6>res",
+    "R_a": 14.0,
+    "R_b": 13.88,
+    "dR": 0.12,
+    "wave_diff_db": -21.5
+   }
+  ]
+ },
+ "C3": {
+  "rows": [
+   {
+    "exp": "res_dnr",
+    "family": "tool_music",
+    "R": 29.91,
+    "Rx": 4.75,
+    "clap": -0.0972
+   },
+   {
+    "exp": "m-6_dnr",
+    "family": "strength_music",
+    "R": 7.04,
+    "Rx": 3.05,
+    "clap": -0.012
+   },
+   {
+    "exp": "m-10_dnr",
+    "family": "strength_music",
+    "R": 12.18,
+    "Rx": 4.11,
+    "clap": 0.0085
+   },
+   {
+    "exp": "m-15_dnr",
+    "family": "strength_music",
+    "R": 19.1,
+    "Rx": 4.93,
+    "clap": -0.02
+   },
+   {
+    "exp": "m-20_dnr",
+    "family": "strength_music",
+    "R": 26.2,
+    "Rx": 4.94,
+    "clap": -0.0432
+   },
+   {
+    "exp": "m-30_dnr",
+    "family": "strength_music",
+    "R": 29.91,
+    "Rx": 4.79,
+    "clap": -0.0499
+   },
+   {
+    "exp": "res_htd",
+    "family": "tool_music",
+    "R": 2.33,
+    "Rx": 19.46,
+    "clap": -0.0394
+   },
+   {
+    "exp": "m-6_htd",
+    "family": "strength_music",
+    "R": 1.56,
+    "Rx": 7.0,
+    "clap": 0.009
+   },
+   {
+    "exp": "m-10_htd",
+    "family": "strength_music",
+    "R": 3.11,
+    "Rx": 11.97,
+    "clap": 0.0253
+   },
+   {
+    "exp": "m-15_htd",
+    "family": "strength_music",
+    "R": 2.71,
+    "Rx": 16.83,
+    "clap": -0.0299
+   },
+   {
+    "exp": "m-20_htd",
+    "family": "strength_music",
+    "R": 2.75,
+    "Rx": 18.9,
+    "clap": 0.0092
+   },
+   {
+    "exp": "m-30_htd",
+    "family": "strength_music",
+    "R": 2.53,
+    "Rx": 19.44,
+    "clap": -0.0118
+   },
+   {
+    "exp": "res_dnr>res_dnr",
+    "family": "repeat",
+    "R": 29.91,
+    "Rx": 4.75,
+    "clap": -0.0915
+   },
+   {
+    "exp": "S1_V40L(SAM)",
+    "family": "reference",
+    "R": -2.09,
+    "Rx": 0.45,
+    "clap": -0.0159
+   }
+  ],
+  "rho_eval": -0.36022297366726863,
+  "rho_clap": -0.5805796098849382,
+  "pairs": []
+ },
+ "C4": {
+  "rows": [
+   {
+    "exp": "b4.3",
+    "family": "span",
+    "R": 5.01,
+    "Rx": 14.89,
+    "clap": 0.0083
+   },
+   {
+    "exp": "b4.8",
+    "family": "span",
+    "R": 2.79,
+    "Rx": 15.28,
+    "clap": 0.0186
+   },
+   {
+    "exp": "b5.3",
+    "family": "span",
+    "R": 9.62,
+    "Rx": 16.69,
+    "clap": 0.026
+   },
+   {
+    "exp": "global",
+    "family": "span",
+    "R": -9.52,
+    "Rx": 6.25,
+    "clap": 0.0132
+   },
+   {
+    "exp": "sent_spans",
+    "family": "span",
+    "R": 3.83,
+    "Rx": 15.13,
+    "clap": 0.0141
+   },
+   {
+    "exp": "rev_order",
+    "family": "order",
+    "R": 2.21,
+    "Rx": 15.17,
+    "clap": 0.0202
+   },
+   {
+    "exp": "A_only_s+10",
+    "family": "order",
+    "R": -2.39,
+    "Rx": 8.22,
+    "clap": 0.0107
+   },
+   {
+    "exp": "B_only_m-10",
+    "family": "order",
+    "R": -1.12,
+    "Rx": 7.09,
+    "clap": 0.0175
+   },
+   {
+    "exp": "b4.8_s+3",
+    "family": "strength",
+    "R": 3.35,
+    "Rx": 9.69,
+    "clap": 0.0212
+   },
+   {
+    "exp": "b4.8_s+6",
+    "family": "strength",
+    "R": 4.87,
+    "Rx": 12.25,
+    "clap": 0.0179
+   },
+   {
+    "exp": "b4.8_s+15",
+    "family": "strength",
+    "R": 9.29,
+    "Rx": 15.74,
+    "clap": 0.0163
+   },
+   {
+    "exp": "b4.8_vol",
+    "family": "tool",
+    "R": -3.93,
+    "Rx": 0.9,
+    "clap": -0.0007
+   },
+   {
+    "exp": "cut>gs",
+    "family": "order_len",
+    "R": -9.41,
+    "Rx": 5.49,
+    "clap": 0.0457
+   },
+   {
+    "exp": "gs>cut",
+    "family": "order_len",
+    "R": -2.48,
+    "Rx": 5.56,
+    "clap": 0.0517
+   },
+   {
+    "exp": "S1_V40L(SAM)",
+    "family": "reference",
+    "R": -0.81,
+    "Rx": 1.91,
+    "clap": -0.0069
+   }
+  ],
+  "rho_eval": 0.8142857142857142,
+  "rho_clap": 0.06428571428571428,
+  "pairs": [
+   {
+    "a": "cut>gs",
+    "b": "gs>cut",
+    "R_a": -9.41,
+    "R_b": -2.48,
+    "dR": -6.93,
+    "wave_diff_db": -21.8
+   },
+   {
+    "a": "b4.8",
+    "b": "rev_order",
+    "R_a": 2.79,
+    "R_b": 2.21,
+    "dR": 0.58,
+    "wave_diff_db": -26.6,
+    "len_a": 376320,
+    "len_b": 376320
+   }
+  ]
+ },
+ "C5": {
+  "rows": [
+   {
+    "exp": "vol+3_pad0.0",
+    "family": "span_strength",
+    "R": 2.83,
+    "Rx": 2.83,
+    "clap": 0.0017
+   },
+   {
+    "exp": "vol+3_pad0.1",
+    "family": "span_strength",
+    "R": -1.22,
+    "Rx": -1.44,
+    "clap": 0.0137
+   },
+   {
+    "exp": "vol+3_pad0.3",
+    "family": "span_strength",
+    "R": -2.13,
+    "Rx": -2.34,
+    "clap": -0.0275
+   },
+   {
+    "exp": "vol+6_pad0.0",
+    "family": "span_strength",
+    "R": 5.51,
+    "Rx": 5.49,
+    "clap": -0.0271
+   },
+   {
+    "exp": "vol+6_pad0.1",
+    "family": "span_strength",
+    "R": 0.02,
+    "Rx": -0.47,
+    "clap": -0.0065
+   },
+   {
+    "exp": "vol+6_pad0.3",
+    "family": "span_strength",
+    "R": -1.46,
+    "Rx": -2.18,
+    "clap": 0.033
+   },
+   {
+    "exp": "vol+10_pad0.0",
+    "family": "span_strength",
+    "R": 8.48,
+    "Rx": 8.28,
+    "clap": -0.0044
+   },
+   {
+    "exp": "vol+10_pad0.1",
+    "family": "span_strength",
+    "R": 1.89,
+    "Rx": -0.86,
+    "clap": 0.0038
+   },
+   {
+    "exp": "vol+10_pad0.3",
+    "family": "span_strength",
+    "R": -1.77,
+    "Rx": -4.05,
+    "clap": 0.0252
+   },
+   {
+    "exp": "vol+15_pad0.0",
+    "family": "span_strength",
+    "R": 8.03,
+    "Rx": 9.48,
+    "clap": 0.0035
+   },
+   {
+    "exp": "vol+15_pad0.1",
+    "family": "span_strength",
+    "R": -8.5,
+    "Rx": -4.36,
+    "clap": 0.0288
+   },
+   {
+    "exp": "vol+15_pad0.3",
+    "family": "span_strength",
+    "R": -5.82,
+    "Rx": -9.15,
+    "clap": 0.0341
+   },
+   {
+    "exp": "vol+6_global",
+    "family": "span",
+    "R": -9.91,
+    "Rx": -12.29,
+    "clap": -0.0287
+   },
+   {
+    "exp": "vol+6_first_only",
+    "family": "span",
+    "R": 3.58,
+    "Rx": 3.54,
+    "clap": 0.0299
+   },
+   {
+    "exp": "gs_sp+6",
+    "family": "tool",
+    "R": 5.45,
+    "Rx": 5.49,
+    "clap": 0.0151
+   },
+   {
+    "exp": "eq_bright",
+    "family": "tool",
+    "R": -0.07,
+    "Rx": -0.05,
+    "clap": 0.0139
+   },
+   {
+    "exp": "S1_V40L(SAM)",
+    "family": "reference",
+    "R": 8.0,
+    "Rx": 9.48,
+    "clap": 0.0463
+   }
+  ],
+  "rho_eval": 0.9766878517732841,
+  "rho_clap": -0.03431372549019608,
+  "pairs": []
+ },
+ "C6": {
+  "rows": [
+   {
+    "exp": "m+3_htd",
+    "family": "strength_music",
+    "R": 2.93,
+    "Rx": 3.13,
+    "clap": 0.0247
+   },
+   {
+    "exp": "m+6_htd",
+    "family": "strength_music",
+    "R": 6.02,
+    "Rx": 6.16,
+    "clap": 0.0453
+   },
+   {
+    "exp": "m+10_htd",
+    "family": "strength_music",
+    "R": 10.15,
+    "Rx": 10.03,
+    "clap": 0.0706
+   },
+   {
+    "exp": "m+15_htd",
+    "family": "strength_music",
+    "R": 10.14,
+    "Rx": 10.78,
+    "clap": 0.1141
+   },
+   {
+    "exp": "m+3_dnr",
+    "family": "strength_music",
+    "R": 3.1,
+    "Rx": 3.02,
+    "clap": 0.0317
+   },
+   {
+    "exp": "m+6_dnr",
+    "family": "strength_music",
+    "R": 6.27,
+    "Rx": 6.05,
+    "clap": 0.0587
+   },
+   {
+    "exp": "m+10_dnr",
+    "family": "strength_music",
+    "R": 10.35,
+    "Rx": 10.06,
+    "clap": 0.0901
+   },
+   {
+    "exp": "m+15_dnr",
+    "family": "strength_music",
+    "R": 11.12,
+    "Rx": 11.21,
+    "clap": 0.1181
+   },
+   {
+    "exp": "vol+6",
+    "family": "tool_music",
+    "R": -0.13,
+    "Rx": -0.04,
+    "clap": -0.0148
+   },
+   {
+    "exp": "vol-6",
+    "family": "order",
+    "R": -12.05,
+    "Rx": -12.0,
+    "clap": 0.0123
+   },
+   {
+    "exp": "vol-6>m+10",
+    "family": "order",
+    "R": -1.81,
+    "Rx": -1.97,
+    "clap": 0.0858
+   },
+   {
+    "exp": "m+10>vol-6",
+    "family": "order",
+    "R": -1.82,
+    "Rx": -1.97,
+    "clap": 0.086
+   },
+   {
+    "exp": "S1_V40L(SAM)",
+    "family": "reference",
+    "R": 11.73,
+    "Rx": 11.68,
+    "clap": 0.0521
+   }
+  ],
+  "rho_eval": 0.9711150865094875,
+  "rho_clap": 0.48901098901098894,
+  "pairs": [
+   {
+    "a": "m+10>vol-6",
+    "b": "vol-6>m+10",
+    "R_a": -1.82,
+    "R_b": -1.81,
+    "dR": -0.01,
+    "wave_diff_db": -64.3
+   }
+  ]
+ }
+}

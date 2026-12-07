@@ -1,0 +1,17 @@
+{
+ "algo": "reinforce",
+ "seed": 4,
+ "lr": 0.0003,
+ "eps_decay": 50000,
+ "ent": 0.0,
+ "H": 1,
+ "lam": 1.0,
+ "allow_read": 1,
+ "read_feat": 1,
+ "budget_feat": 1,
+ "shuffle_reward": 0,
+ "steps": 300000,
+ "eval_every": 10000,
+ "tag": "hsweep_H1_seed4",
+ "dataset": "main"
+}

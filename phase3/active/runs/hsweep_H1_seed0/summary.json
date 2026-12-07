@@ -1,0 +1,10 @@
+{
+ "tag": "hsweep_H1_seed0",
+ "best_val_J": 1.2798509244315543,
+ "best_step": 140000,
+ "reload_val_J": 1.2798509244315543,
+ "reload_ok": true,
+ "val_read_rate": 0.0,
+ "train_sec": 95.4,
+ "env_steps": 300000
+}

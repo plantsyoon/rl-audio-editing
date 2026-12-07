@@ -1,0 +1,79 @@
+{
+ "collections": [
+  "smoke"
+ ],
+ "n_clips": 15,
+ "n_nodes": 135,
+ "n_edges": 120,
+ "F1_route_success": 1.0,
+ "F2_start_hash_match": 1.0,
+ "finalize_ok": 1.0,
+ "by_action": {
+  "INITIAL_EDIT": {
+   "n": 15,
+   "changed": 0.9333333333333333,
+   "noop": 0.06666666666666667,
+   "edge_wall_s_mean": 46.78698072433472,
+   "edge_wall_s_median": 30.729743480682373,
+   "time_split_mean": {
+    "llm": 3.0009421348571776,
+    "listen": 0.5292397499084472,
+    "tool": 43.062257353464766,
+    "other": 0.19454148610432942
+   },
+   "verify_n_no_mean": null,
+   "failed_tool_calls_mean": 0.4
+  },
+  "INITIAL_RETRY": {
+   "n": 15,
+   "changed": 0.8666666666666667,
+   "noop": 0.13333333333333333,
+   "edge_wall_s_mean": 47.65377791722616,
+   "edge_wall_s_median": 24.775065660476685,
+   "time_split_mean": {
+    "llm": 2.8054633776346845,
+    "listen": 0.5042048454284668,
+    "tool": 44.121469561258955,
+    "other": 0.22264013290405274
+   },
+   "verify_n_no_mean": null,
+   "failed_tool_calls_mean": 0.4666666666666667
+  },
+  "REROUTE": {
+   "n": 45,
+   "changed": 0.9333333333333333,
+   "noop": 0.06666666666666667,
+   "edge_wall_s_mean": 55.72128980424669,
+   "edge_wall_s_median": 45.598159313201904,
+   "time_split_mean": {
+    "llm": 2.9378019597795273,
+    "listen": 0.4488520834181044,
+    "tool": 52.15719645288255,
+    "other": 0.1774393081665039
+   },
+   "verify_n_no_mean": null,
+   "failed_tool_calls_mean": 0.28888888888888886
+  },
+  "REPAIR_VERIFY": {
+   "n": 45,
+   "changed": 0.28888888888888886,
+   "noop": 0.7111111111111111,
+   "edge_wall_s_mean": 29.620829492145113,
+   "edge_wall_s_median": 1.4085493087768555,
+   "time_split_mean": {
+    "llm": 1.5959871504041883,
+    "listen": 0.6535099188486735,
+    "tool": 27.290664688746133,
+    "other": 0.08066773414611816
+   },
+   "verify_n_no_mean": 0.4666666666666667,
+   "failed_tool_calls_mean": 0.022222222222222223
+  }
+ },
+ "branch_points_with_2_actions": 45,
+ "branch_points_where_STOP_outputs_differ": 41,
+ "clips_with_2_followup_decisions": 15,
+ "rerun_S1_vs_S1r_same_final": 0.26666666666666666,
+ "S1_unchanged_frac": 0.06666666666666667,
+ "F3_new_files_in_aec_work": []
+}

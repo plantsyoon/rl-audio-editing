@@ -1,0 +1,82 @@
+{
+ "source": "phase2/seqenv/analysis/SUMMARY_SECTIONS.md appendix (make_reports.py from rl_d1/rl_d2.json; fold seed 0, 3 seeds)",
+ "status": "doc (auto-generated from raw)",
+ "d1": {
+  "REINFORCE (S1 start) - P4": [
+   0.14,
+   -1.37,
+   1.7
+  ],
+  "PPO (S1 start) - P4": [
+   -1.14,
+   -3.06,
+   0.84
+  ],
+  "REINFORCE (S0 start) - P4": [
+   1.3,
+   -0.68,
+   3.34
+  ],
+  "PPO (S0 start) - P4": [
+   -0.18,
+   -2.37,
+   1.98
+  ]
+ },
+ "d2": {
+  "REINFORCE (S1 start) - P4": [
+   -0.51,
+   -3.46,
+   2.12
+  ],
+  "PPO (S1 start) - P4": [
+   -1.23,
+   -4.45,
+   1.67
+  ],
+  "REINFORCE B2 (S0 start) - P4": [
+   1.98,
+   -1.21,
+   5.1
+  ],
+  "PPO B2 (S0 start) - P4": [
+   0.65,
+   -2.33,
+   3.52
+  ]
+ },
+ "raw_U_check": {
+  "d1": {
+   "reinforce|R0|S4|B1|real": 62.658421673564796,
+   "reinforce|R0|S4|B1|real|startS1": 61.50714479805671,
+   "reinforce|R1|S4|B1|real": 61.8829004569284,
+   "reinforce|R2|S4|B1|real": 61.893158483352344,
+   "ppo|R0|S4|B1|real": 61.186226972621746,
+   "ppo|R0|S4|B1|real|startS1": 60.22630507455353,
+   "ppo|R1|S4|B1|real": 61.81988865909323,
+   "ppo|R2|S4|B1|real": 61.469892693281345,
+   "reinforce|R0|S0|B1|real": 60.893290963712424,
+   "reinforce|R0|S1|B1|real": 62.60519792179932,
+   "reinforce|R0|S3|B1|real": 62.72400433444961,
+   "reinforce|R0|S4-cur|B1|real": 61.63611397926765,
+   "reinforce|R0|S4|B1|shuf": 59.79721153120373
+  },
+  "d2": {
+   "reinforce|R0|S4|B2|real": 61.45030194277104,
+   "reinforce|R0|S4|B2|real|startS1": 58.958985954533624,
+   "reinforce|R1|S4|B2|real": 61.67103917389984,
+   "reinforce|R2|S4|B2|real": 61.035977172318745,
+   "ppo|R0|S4|B2|real": 60.1237717688712,
+   "ppo|R0|S4|B2|real|startS1": 58.243652698878165,
+   "ppo|R1|S4|B2|real": 59.64261677759292,
+   "ppo|R2|S4|B2|real": 59.87292359245314,
+   "reinforce|R0|S0|B2|real": 61.74239417989418,
+   "reinforce|R0|S1|B2|real": 61.50829921384078,
+   "reinforce|R0|S3|B2|real": 61.631064612065764,
+   "reinforce|R0|S4-cur|B2|real": 61.714600014400766,
+   "reinforce|R0|S4|B2|shuf": 61.35891810855345,
+   "reinforce|R0|S4|B1|real": 60.597184592521025
+  },
+  "P0_d1": 61.31958061706969
+ }
+}

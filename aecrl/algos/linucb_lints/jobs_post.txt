@@ -1,0 +1,260 @@
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --arms DEP2
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_bandit_v1_l0.1_f1_s0
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 3 --arms DEP2
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 4 --shuffle 1
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 0 --shuffle 1
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f2_s0
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --shuffle 1
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 4 --shuffle 1
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 3 --shuffle 1
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 2 --shuffle 1
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 0 --arms DEP2
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --arms DEP2
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --arms DEP2
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 3 --arms DEP2
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_bandit_v0.1_l10_f4_s2
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 1 --arms DEP2
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --arms DEP2
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 0 --shuffle 1
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 3 --shuffle 1
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_bandit_v1_l10_f3_s0
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --shuffle 1
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f3_s0
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 2 --shuffle 1
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 1 --arms DEP2
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 1 --arms DEP2
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --shuffle 1
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 3 --arms DEP2
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 2 --arms DEP2
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 1 --shuffle 1
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 2 --shuffle 1
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --shuffle 1
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 4 --shuffle 1
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 3 --shuffle 1
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 2 --shuffle 1
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_bandit_v1_l0.1_f0_s0
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 4 --shuffle 1
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 3 --arms DEP2
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 4 --arms DEP2
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 1 --shuffle 1
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f0_s0
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 3 --shuffle 1
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 1 --shuffle 1
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_bandit_v1_l0.1_f1_s2
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 2 --arms DEP2
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 1 --arms DEP2
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 2 --arms DEP2
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 0 --shuffle 1
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 3 --arms DEP2
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_bandit_v1_l10_f3_s1
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f1_s0
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 4 --shuffle 1
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --shuffle 1
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 2 --shuffle 1
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --shuffle 1
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f2_s2
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 2 --shuffle 1
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 4 --arms DEP2
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 1 --shuffle 1
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_bandit_v1_l0.1_f0_s2
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 4 --shuffle 1
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f0_s1
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --arms DEP2
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_bandit_v0.5_l1_f2_s1
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 4 --arms DEP2
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l1_f4_s0
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 3 --arms DEP2
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 0 --arms DEP2
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 1 --shuffle 1
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 4 --arms DEP2
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --shuffle 1
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 3 --arms DEP2
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 3 --shuffle 1
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_bandit_v0.1_l10_f4_s1
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 0 --shuffle 1
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --shuffle 1
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 1 --arms DEP2
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --shuffle 1
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f1_s2
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 0 --shuffle 1
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 2 --arms DEP2
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f0_s2
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --arms DEP2
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --arms DEP2
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 3 --shuffle 1
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 0 --arms DEP2
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --shuffle 1
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --shuffle 1
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 0 --shuffle 1
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 4 --arms DEP2
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_bandit_v0.5_l1_f2_s2
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 4 --arms DEP2
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 4 --arms DEP2
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 3 --shuffle 1
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 4 --arms DEP2
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --shuffle 1
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_bandit_v0.1_l10_f4_s0
+--fold 0 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_bandit_v1_l0.1_f0_s1
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f3_s1
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l1_f4_s1
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 2 --arms DEP2
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --arms DEP2
+--fold 4 --mode ts --feedback bandit --v 0.1 --lam 10 --seed 3 --arms DEP2
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f2_s1
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l1_f4_s2
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 0 --save_ckpt 1 --tag ck_DEP_ts_bandit_v0.5_l1_f2_s0
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 4 --shuffle 1
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --arms DEP2
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 4 --shuffle 1
+--fold 2 --mode ts --feedback bandit --v 0.5 --lam 1 --seed 0 --arms DEP2
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 0 --arms DEP2
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 3 --arms DEP2
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 3 --shuffle 1
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 4 --shuffle 1
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 2 --arms DEP2
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 4 --shuffle 1
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 3 --shuffle 1
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f1_s1
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 1 --arms DEP2
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 4 --arms DEP2
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 3 --arms DEP2
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 1 --shuffle 1
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_bandit_v1_l10_f3_s2
+--fold 1 --mode ts --feedback full --v 0.5 --lam 10 --seed 3 --shuffle 1
+--fold 2 --mode ts --feedback full --v 0.5 --lam 10 --seed 4 --arms DEP2
+--fold 1 --mode ts --feedback bandit --v 1 --lam 0.1 --seed 1 --save_ckpt 1 --tag ck_DEP_ts_bandit_v1_l0.1_f1_s1
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ts_full_v0.5_l10_f3_s2
+--fold 3 --mode ts --feedback bandit --v 1 --lam 10 --seed 0 --arms DEP2
+--fold 3 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --arms DEP2
+--fold 0 --mode ts --feedback full --v 0.5 --lam 10 --seed 1 --arms DEP2
+--fold 4 --mode ts --feedback full --v 0.5 --lam 1 --seed 0 --arms DEP2
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 3 --shuffle 1
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 4 --arms DEP2
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 2 --shuffle 1
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a0.5_l10_f4_s2
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 4 --arms DEP2
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 2 --arms DEP2
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --shuffle 1
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f0_s0
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 3 --shuffle 1
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 2 --shuffle 1
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --shuffle 1
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 3 --shuffle 1
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 2 --shuffle 1
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 0 --shuffle 1
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f3_s0
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --arms DEP2
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 3 --arms DEP2
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 4 --shuffle 1
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --shuffle 1
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --arms DEP2
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 3 --shuffle 1
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 1 --arms DEP2
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 1 --shuffle 1
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a1_l1_f3_s1
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a2_l10_f0_s2
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 4 --shuffle 1
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a0.5_l1_f2_s0
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 0 --arms DEP2
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 0 --shuffle 1
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 0 --arms DEP2
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --arms DEP2
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a1_l0.1_f1_s1
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --shuffle 1
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 3 --shuffle 1
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 2 --arms DEP2
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 2 --shuffle 1
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 3 --arms DEP2
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 0 --shuffle 1
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 4 --arms DEP2
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 4 --shuffle 1
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --arms DEP2
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 1 --arms DEP2
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 2 --arms DEP2
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 4 --arms DEP2
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 2 --arms DEP2
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 0 --arms DEP2
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 4 --shuffle 1
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --arms DEP2
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --shuffle 1
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l1_f4_s0
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f1_s1
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a0.5_l1_f2_s2
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f3_s2
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 4 --arms DEP2
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 3 --arms DEP2
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 4 --shuffle 1
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 4 --arms DEP2
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 3 --arms DEP2
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l1_f4_s2
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 3 --shuffle 1
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --arms DEP2
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f1_s2
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 2 --arms DEP2
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 4 --shuffle 1
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --shuffle 1
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a1_l1_f3_s0
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 1 --shuffle 1
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a1_l1_f3_s2
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --shuffle 1
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 4 --arms DEP2
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a0.5_l10_f4_s0
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 4 --shuffle 1
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 1 --shuffle 1
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f2_s0
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 3 --shuffle 1
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f2_s2
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --arms DEP2
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 3 --arms DEP2
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f2_s1
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --arms DEP2
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a1_l0.1_f1_s0
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 1 --shuffle 1
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --shuffle 1
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f0_s2
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 4 --shuffle 1
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 1 --arms DEP2
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --arms DEP2
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 3 --arms DEP2
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --arms DEP2
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 0 --arms DEP2
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 4 --arms DEP2
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l1_f4_s1
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 3 --shuffle 1
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 3 --arms DEP2
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 2 --shuffle 1
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --arms DEP2
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 4 --shuffle 1
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 3 --arms DEP2
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a2_l10_f0_s0
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f0_s1
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 3 --arms DEP2
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 2 --shuffle 1
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 4 --arms DEP2
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 0 --arms DEP2
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 4 --shuffle 1
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 0 --shuffle 1
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 3 --shuffle 1
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a2_l10_f0_s1
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 0 --arms DEP2
+--fold 0 --mode ucb --feedback full --alpha 1 --lam 10 --seed 4 --arms DEP2
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --shuffle 1
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 0 --shuffle 1
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 2 --arms DEP2
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --arms DEP2
+--fold 1 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f1_s0
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 3 --arms DEP2
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 1 --arms DEP2
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 2 --shuffle 1
+--fold 0 --mode ucb --feedback bandit --alpha 2 --lam 10 --seed 1 --shuffle 1
+--fold 2 --mode ucb --feedback bandit --alpha 0.5 --lam 1 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a0.5_l1_f2_s1
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_full_a1_l10_f3_s1
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 0 --shuffle 1
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 2 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a1_l0.1_f1_s2
+--fold 2 --mode ucb --feedback full --alpha 1 --lam 10 --seed 1 --shuffle 1
+--fold 1 --mode ucb --feedback bandit --alpha 1 --lam 0.1 --seed 3 --shuffle 1
+--fold 3 --mode ucb --feedback full --alpha 1 --lam 10 --seed 0 --shuffle 1
+--fold 4 --mode ucb --feedback full --alpha 1 --lam 1 --seed 1 --shuffle 1
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 1 --arms DEP2
+--fold 3 --mode ucb --feedback bandit --alpha 1 --lam 1 --seed 1 --arms DEP2
+--fold 4 --mode ucb --feedback bandit --alpha 0.5 --lam 10 --seed 1 --save_ckpt 1 --tag ck_DEP_ucb_bandit_a0.5_l10_f4_s1

@@ -1,0 +1,13 @@
+{
+ "tag": "explo_dagger_b4_seed1",
+ "mode": "dagger",
+ "kind": "pi",
+ "best_val_J": 0.44794014101001284,
+ "best_at": 3,
+ "reload_ok": true,
+ "train_sec": 25.6,
+ "expert_queries": 12192,
+ "env_steps": 12192,
+ "expert": "b4",
+ "expert_val_J": 0.5859348902583376
+}

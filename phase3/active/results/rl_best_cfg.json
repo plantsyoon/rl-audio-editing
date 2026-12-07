@@ -1,0 +1,19 @@
+{
+ "reinforce": {
+  "val": 1.6763673519218925,
+  "cfg": "main_reinforce_lr0.0003_x0.0"
+ },
+ "ddqn": {
+  "val": -0.405336870329076,
+  "cfg": "main_ddqn_lr0.0003_x150000"
+ },
+ "ppo": {
+  "val": 1.3992114193843506,
+  "cfg": "main_ppo_lr0.0003_x0.01"
+ },
+ "dqn": {
+  "val": -0.9928830031081458,
+  "cfg": "main_dqn_lr0.0003_x50000"
+ },
+ "top_algo": "reinforce"
+}

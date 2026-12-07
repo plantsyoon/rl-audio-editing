@@ -1,0 +1,23 @@
+{
+ "rule": "Pick ONE real false-prestop example (no fabrication), by a fixed rule, from REINFORCE seed-0 OOF decisions.\nInput (read-only copy of server result.json test_best, fold 0-4, seed 0): figure_data/server_copies/reinforce_s0_oof/test_best_s0.json\nClassification = phase2/reward/a4_identity.py (C2b: identity submitted with no arm executed, and the best logged\nedit arm beats identity in majority per-clip J contribution).\nRule: among C2b clips, take the one whose IF gain (IF of the best-J edit arm - IF of identity) is closest to the median\nIF gain over all C2b clips; ties -> smallest table row. Output: figure_data/prestop_example.json",
+ "n_false_prestop_seed0": 291,
+ "median_if_gain": 0.3333333333333333,
+ "example": {
+  "fold": 0,
+  "row": 1,
+  "id": "69e897fbf1844435bec75ece",
+  "arm": "E15",
+  "IF_id": 0.3333333333333333,
+  "CR_id": 1.0,
+  "IF_edit": 0.6666666666666666,
+  "CR_edit": 1.0,
+  "EM_edit": 0.0,
+  "if_gain": 0.3333333333333333,
+  "instruction": "Move the final sound effect to precede the entire speech segment",
+  "complexity": "single",
+  "modality": "sound-speech",
+  "n_IF_rub": 3,
+  "n_CR_rub": 8,
+  "text_source": "aecrl/data/table.npz texts (MMAE public benchmark instruction)"
+ }
+}

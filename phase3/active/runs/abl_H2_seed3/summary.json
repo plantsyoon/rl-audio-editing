@@ -1,0 +1,10 @@
+{
+ "tag": "abl_H2_seed3",
+ "best_val_J": 1.3277841344215213,
+ "best_step": 220058,
+ "reload_val_J": 1.3277841344215213,
+ "reload_ok": true,
+ "val_read_rate": 0.0,
+ "train_sec": 90.7,
+ "env_steps": 300000
+}

@@ -1,0 +1,563 @@
+{
+ "cats": {},
+ "rates": {
+  "reinforce": {
+   "C1_correct_abstention": [
+    21.573867854491464,
+    1.9716024365751876
+   ],
+   "C2b_false_prestop": [
+    19.37639198218263,
+    2.50494919358619
+   ],
+   "C2a_false_identity_after_exec": [
+    1.7817371937639197,
+    0.6844502195466138
+   ],
+   "C3_reasonable_fallback": [
+    2.613214550853749,
+    0.8189882922358788
+   ],
+   "C3b_fallback_but_unexecuted_better": [
+    0.7423904974016333,
+    0.2922794311066002
+   ],
+   "C5_correct_edit": [
+    32.75426874536006,
+    1.9068022087308674
+   ],
+   "C5b_edit_ok_but_unexecuted_better": [
+    9.740163325909426,
+    0.6689758174354151
+   ],
+   "C4a_wrong_edit_identity_better": [
+    11.417965850037119,
+    1.593461263558908
+   ],
+   "C4b_wrong_edit_other_executed_better": [
+    0.0,
+    0.0
+   ],
+   "identity_rate": [
+    46.08760207869339,
+    3.929553620929937
+   ],
+   "prestop_rate": [
+    40.950259836674086,
+    4.416630755092285
+   ],
+   "false_prestop_rate|prestop": [
+    47.2316425544677,
+    1.2979133108942071
+   ],
+   "false_identity_rate|identity_after_exec": [
+    34.30071689058958,
+    3.626106192511639
+   ],
+   "missed_opportunity_rate(all)": [
+    21.900519673348178,
+    2.099797420004596
+   ],
+   "identity_better_than_all_edits(clip prior)": [
+    47.512991833704525,
+    0.0
+   ],
+   "identity_better_than_E15(clip prior)": [
+    26.354862657757984,
+    0.0
+   ],
+   "tie_identity_E15(clip prior)": [
+    36.97104677060133,
+    0.0
+   ]
+  },
+  "ppo": {
+   "C1_correct_abstention": [
+    25.953971789161095,
+    1.1412065748338445
+   ],
+   "C2b_false_prestop": [
+    24.647364513734225,
+    2.096513919293681
+   ],
+   "C2a_false_identity_after_exec": [
+    1.2620638455827766,
+    0.5702409612374616
+   ],
+   "C3_reasonable_fallback": [
+    1.9005196733481813,
+    0.6290637019841089
+   ],
+   "C3b_fallback_but_unexecuted_better": [
+    0.6384558277654045,
+    0.23825993371761267
+   ],
+   "C5_correct_edit": [
+    27.379361544172234,
+    1.1276029451932938
+   ],
+   "C5b_edit_ok_but_unexecuted_better": [
+    8.58203414996288,
+    0.3218928491266343
+   ],
+   "C4a_wrong_edit_identity_better": [
+    9.547141796585004,
+    0.728526825558848
+   ],
+   "C4b_wrong_edit_other_executed_better": [
+    0.08908685968819599,
+    0.16094642456331698
+   ],
+   "identity_rate": [
+    54.40237564959168,
+    1.967264780028256
+   ],
+   "prestop_rate": [
+    50.60133630289532,
+    3.1925381017525987
+   ],
+   "false_prestop_rate|prestop": [
+    48.66016812229229,
+    1.0785398838880873
+   ],
+   "false_identity_rate|identity_after_exec": [
+    32.247833807112364,
+    5.464758437926178
+   ],
+   "missed_opportunity_rate(all)": [
+    26.547884187082406,
+    1.4101511590893856
+   ],
+   "identity_better_than_all_edits(clip prior)": [
+    47.512991833704525,
+    0.0
+   ],
+   "identity_better_than_E15(clip prior)": [
+    26.354862657757984,
+    0.0
+   ],
+   "tie_identity_E15(clip prior)": [
+    36.97104677060133,
+    0.0
+   ]
+  }
+ },
+ "meta": {
+  "reinforce": {
+   "meta_modality|music|n": 295.0,
+   "meta_modality|music|id": 37.55932203389831,
+   "meta_modality|music|pre": 33.08474576271186,
+   "meta_modality|music|idbest": 45.76271186440678,
+   "meta_modality|music|C2": 18.10169491525424,
+   "meta_modality|music-speech|n": 110.0,
+   "meta_modality|music-speech|id": 41.45454545454545,
+   "meta_modality|music-speech|pre": 36.54545454545455,
+   "meta_modality|music-speech|idbest": 45.45454545454545,
+   "meta_modality|music-speech|C2": 19.090909090909093,
+   "meta_modality|sound|n": 299.0,
+   "meta_modality|sound|id": 55.11705685618729,
+   "meta_modality|sound|pre": 49.03010033444816,
+   "meta_modality|sound|idbest": 51.83946488294314,
+   "meta_modality|sound|C2": 24.682274247491637,
+   "meta_modality|sound-music|n": 111.0,
+   "meta_modality|sound-music|id": 54.5945945945946,
+   "meta_modality|sound-music|pre": 49.54954954954955,
+   "meta_modality|sound-music|idbest": 52.25225225225224,
+   "meta_modality|sound-music|C2": 19.45945945945946,
+   "meta_modality|sound-music-speech|n": 110.0,
+   "meta_modality|sound-music-speech|id": 59.090909090909086,
+   "meta_modality|sound-music-speech|pre": 50.54545454545454,
+   "meta_modality|sound-music-speech|idbest": 40.0,
+   "meta_modality|sound-music-speech|C2": 31.45454545454545,
+   "meta_modality|sound-speech|n": 121.0,
+   "meta_modality|sound-speech|id": 55.86776859504132,
+   "meta_modality|sound-speech|pre": 51.73553719008264,
+   "meta_modality|sound-speech|idbest": 42.97520661157025,
+   "meta_modality|sound-speech|C2": 28.429752066115704,
+   "meta_modality|speech|n": 301.0,
+   "meta_modality|speech|id": 35.348837209302324,
+   "meta_modality|speech|pre": 31.229235880398665,
+   "meta_modality|speech|idbest": 48.50498338870432,
+   "meta_modality|speech|C2": 15.348837209302326,
+   "meta_complexity|multi-audio|n": 108.0,
+   "meta_complexity|multi-audio|id": 76.48148148148148,
+   "meta_complexity|multi-audio|pre": 71.48148148148148,
+   "meta_complexity|multi-audio|idbest": 52.777777777777786,
+   "meta_complexity|multi-audio|C2": 34.44444444444444,
+   "meta_complexity|multi-hop|n": 128.0,
+   "meta_complexity|multi-hop|id": 49.53125,
+   "meta_complexity|multi-hop|pre": 41.5625,
+   "meta_complexity|multi-hop|idbest": 53.90625,
+   "meta_complexity|multi-hop|C2": 20.15625,
+   "meta_complexity|multi-instruction|n": 154.0,
+   "meta_complexity|multi-instruction|id": 48.96103896103896,
+   "meta_complexity|multi-instruction|pre": 40.38961038961039,
+   "meta_complexity|multi-instruction|idbest": 40.909090909090914,
+   "meta_complexity|multi-instruction|C2": 26.753246753246753,
+   "meta_complexity|multi-part|n": 128.0,
+   "meta_complexity|multi-part|id": 49.375,
+   "meta_complexity|multi-part|pre": 41.09375,
+   "meta_complexity|multi-part|idbest": 55.46875,
+   "meta_complexity|multi-part|C2": 21.25,
+   "meta_complexity|multi-round|n": 119.0,
+   "meta_complexity|multi-round|id": 85.71428571428571,
+   "meta_complexity|multi-round|pre": 84.03361344537817,
+   "meta_complexity|multi-round|idbest": 54.621848739495796,
+   "meta_complexity|multi-round|C2": 37.81512605042017,
+   "meta_complexity|single|n": 710.0,
+   "meta_complexity|single|id": 32.98591549295775,
+   "meta_complexity|single|pre": 29.07042253521127,
+   "meta_complexity|single|idbest": 44.36619718309859,
+   "meta_complexity|single|C2": 15.295774647887322,
+   "op|addition|n": 194.0,
+   "op|addition|id": 84.3298969072165,
+   "op|addition|pre": 80.0,
+   "op|addition|idbest": 53.09278350515465,
+   "op|addition|C2": 38.76288659793814,
+   "op|alteration|n": 409.0,
+   "op|alteration|id": 36.52811735941321,
+   "op|alteration|pre": 31.44254278728606,
+   "op|alteration|idbest": 46.454767726161364,
+   "op|alteration|C2": 17.65281173594132,
+   "op|background change|n": 207.0,
+   "op|background change|id": 53.236714975845416,
+   "op|background change|pre": 46.666666666666664,
+   "op|background change|idbest": 44.927536231884055,
+   "op|background change|C2": 25.99033816425121,
+   "op|extraction|n": 220.0,
+   "op|extraction|id": 51.27272727272727,
+   "op|extraction|pre": 47.27272727272727,
+   "op|extraction|idbest": 40.45454545454545,
+   "op|extraction|C2": 26.727272727272727,
+   "op|foreground change|n": 194.0,
+   "op|foreground change|id": 43.29896907216495,
+   "op|foreground change|pre": 38.04123711340206,
+   "op|foreground change|idbest": 56.70103092783505,
+   "op|foreground change|C2": 14.226804123711341,
+   "op|removal|n": 204.0,
+   "op|removal|id": 34.01960784313726,
+   "op|removal|pre": 28.03921568627451,
+   "op|removal|idbest": 43.13725490196079,
+   "op|removal|C2": 18.235294117647058,
+   "op|replacement|n": 194.0,
+   "op|replacement|id": 56.70103092783505,
+   "op|replacement|pre": 48.865979381443296,
+   "op|replacement|idbest": 47.42268041237113,
+   "op|replacement|C2": 26.804123711340207
+  },
+  "ppo": {
+   "meta_modality|music|n": 295.0,
+   "meta_modality|music|id": 43.728813559322035,
+   "meta_modality|music|pre": 40.0,
+   "meta_modality|music|idbest": 45.76271186440678,
+   "meta_modality|music|C2": 20.88135593220339,
+   "meta_modality|music-speech|n": 110.0,
+   "meta_modality|music-speech|id": 51.636363636363626,
+   "meta_modality|music-speech|pre": 47.09090909090909,
+   "meta_modality|music-speech|idbest": 45.45454545454545,
+   "meta_modality|music-speech|C2": 24.0,
+   "meta_modality|sound|n": 299.0,
+   "meta_modality|sound|id": 63.01003344481605,
+   "meta_modality|sound|pre": 58.929765886287626,
+   "meta_modality|sound|idbest": 51.83946488294314,
+   "meta_modality|sound|C2": 29.36454849498328,
+   "meta_modality|sound-music|n": 111.0,
+   "meta_modality|sound-music|id": 63.06306306306307,
+   "meta_modality|sound-music|pre": 60.9009009009009,
+   "meta_modality|sound-music|idbest": 52.25225225225224,
+   "meta_modality|sound-music|C2": 25.045045045045047,
+   "meta_modality|sound-music-speech|n": 110.0,
+   "meta_modality|sound-music-speech|id": 67.81818181818183,
+   "meta_modality|sound-music-speech|pre": 63.27272727272727,
+   "meta_modality|sound-music-speech|idbest": 40.0,
+   "meta_modality|sound-music-speech|C2": 36.909090909090914,
+   "meta_modality|sound-speech|n": 121.0,
+   "meta_modality|sound-speech|id": 63.14049586776859,
+   "meta_modality|sound-speech|pre": 59.17355371900827,
+   "meta_modality|sound-speech|idbest": 42.97520661157025,
+   "meta_modality|sound-speech|C2": 33.22314049586777,
+   "meta_modality|speech|n": 301.0,
+   "meta_modality|speech|id": 45.71428571428571,
+   "meta_modality|speech|pre": 42.12624584717608,
+   "meta_modality|speech|idbest": 48.50498338870432,
+   "meta_modality|speech|C2": 21.461794019933556,
+   "meta_complexity|multi-audio|n": 108.0,
+   "meta_complexity|multi-audio|id": 81.11111111111111,
+   "meta_complexity|multi-audio|pre": 77.40740740740742,
+   "meta_complexity|multi-audio|idbest": 52.777777777777786,
+   "meta_complexity|multi-audio|C2": 37.592592592592595,
+   "meta_complexity|multi-hop|n": 128.0,
+   "meta_complexity|multi-hop|id": 60.9375,
+   "meta_complexity|multi-hop|pre": 54.0625,
+   "meta_complexity|multi-hop|idbest": 53.90625,
+   "meta_complexity|multi-hop|C2": 25.625,
+   "meta_complexity|multi-instruction|n": 154.0,
+   "meta_complexity|multi-instruction|id": 58.05194805194806,
+   "meta_complexity|multi-instruction|pre": 53.506493506493506,
+   "meta_complexity|multi-instruction|idbest": 40.909090909090914,
+   "meta_complexity|multi-instruction|C2": 32.2077922077922,
+   "meta_complexity|multi-part|n": 128.0,
+   "meta_complexity|multi-part|id": 56.40625,
+   "meta_complexity|multi-part|pre": 50.3125,
+   "meta_complexity|multi-part|idbest": 55.46875,
+   "meta_complexity|multi-part|C2": 25.15625,
+   "meta_complexity|multi-round|n": 119.0,
+   "meta_complexity|multi-round|id": 93.27731092436974,
+   "meta_complexity|multi-round|pre": 92.10084033613445,
+   "meta_complexity|multi-round|idbest": 54.621848739495796,
+   "meta_complexity|multi-round|C2": 40.840336134453786,
+   "meta_complexity|single|n": 710.0,
+   "meta_complexity|single|id": 41.49295774647887,
+   "meta_complexity|single|pre": 38.36619718309859,
+   "meta_complexity|single|idbest": 44.36619718309859,
+   "meta_complexity|single|C2": 20.450704225352116,
+   "op|addition|n": 194.0,
+   "op|addition|id": 93.19587628865979,
+   "op|addition|pre": 90.61855670103094,
+   "op|addition|idbest": 53.09278350515465,
+   "op|addition|C2": 43.91752577319588,
+   "op|alteration|n": 409.0,
+   "op|alteration|id": 46.60146699266503,
+   "op|alteration|pre": 42.00488997555012,
+   "op|alteration|idbest": 46.454767726161364,
+   "op|alteration|C2": 22.396088019559905,
+   "op|background change|n": 207.0,
+   "op|background change|id": 61.545893719806756,
+   "op|background change|pre": 57.77777777777777,
+   "op|background change|idbest": 44.927536231884055,
+   "op|background change|C2": 30.917874396135268,
+   "op|extraction|n": 220.0,
+   "op|extraction|id": 60.45454545454546,
+   "op|extraction|pre": 57.36363636363636,
+   "op|extraction|idbest": 40.45454545454545,
+   "op|extraction|C2": 33.27272727272727,
+   "op|foreground change|n": 194.0,
+   "op|foreground change|id": 51.44329896907217,
+   "op|foreground change|pre": 47.42268041237113,
+   "op|foreground change|idbest": 56.70103092783505,
+   "op|foreground change|C2": 17.938144329896907,
+   "op|removal|n": 204.0,
+   "op|removal|id": 39.50980392156862,
+   "op|removal|pre": 35.88235294117647,
+   "op|removal|idbest": 43.13725490196079,
+   "op|removal|C2": 21.666666666666668,
+   "op|replacement|n": 194.0,
+   "op|replacement|id": 64.02061855670104,
+   "op|replacement|pre": 59.27835051546392,
+   "op|replacement|idbest": 47.42268041237113,
+   "op|replacement|C2": 31.958762886597935
+  }
+ },
+ "attrib": {
+  "reinforce": {
+   "dIF_identity_prestop": [
+    -3.7151679055910685,
+    0.6990013032691593
+   ],
+   "dCR_identity_prestop": [
+    5.139804639804641,
+    0.45549512568820544
+   ],
+   "dEMR_identity_prestop": [
+    -0.7869339272457313,
+    0.3261452507273763
+   ],
+   "dIF_identity_after_exec": [
+    -0.7667126241736486,
+    0.3450332373440186
+   ],
+   "dCR_identity_after_exec": [
+    0.7770013158362674,
+    0.24325492068003887
+   ],
+   "dEMR_identity_after_exec": [
+    -0.1633259094283593,
+    0.062112845325469616
+   ],
+   "dIF_E15": [
+    0.0,
+    0.0
+   ],
+   "dCR_E15": [
+    0.0,
+    0.0
+   ],
+   "dEMR_E15": [
+    0.0,
+    0.0
+   ],
+   "dIF_E12/E13": [
+    0.007812776186940994,
+    0.010720148067508916
+   ],
+   "dCR_E12/E13": [
+    0.0005334471353888818,
+    0.005705016973276284
+   ],
+   "dEMR_E12/E13": [
+    -0.014847809948032665,
+    0.033200712360798655
+   ],
+   "dIF_total": [
+    -4.47406775357777,
+    0.552824712477444
+   ],
+   "dCR_total": [
+    5.917339402776295,
+    0.5281042594649283
+   ],
+   "dEMR_total": [
+    -0.965107646622123,
+    0.2571716121111917
+   ],
+   "fix_C2_dIF": [
+    8.747212821823066,
+    0.92563285891601
+   ],
+   "fix_C2_dCR": [
+    -0.05656317792239918,
+    0.16195866977264017
+   ],
+   "fix_C2_dEMR": [
+    3.652561247216036,
+    0.5389366418079146
+   ],
+   "fix_C2_dJ": [
+    4.345324821950332,
+    0.5195699042815455
+   ],
+   "idToE15_dIF": [
+    4.481880529764716,
+    0.5494134394710577
+   ],
+   "idToE15_dCR": [
+    -5.916805955640908,
+    0.5240548353424204
+   ],
+   "idToE15_dEMR": [
+    0.9502598366740905,
+    0.2747847887649851
+   ],
+   "idToE15_dJ": [
+    -0.7174627129380966,
+    0.2732218631735083
+   ]
+  },
+  "ppo": {
+   "dIF_identity_prestop": [
+    -5.106378237781356,
+    0.6033543693771625
+   ],
+   "dCR_identity_prestop": [
+    5.533079649584503,
+    0.38522059327999353
+   ],
+   "dEMR_identity_prestop": [
+    -1.1878247958426134,
+    0.23476448850544757
+   ],
+   "dIF_identity_after_exec": [
+    -0.5750933880109828,
+    0.2921396553450542
+   ],
+   "dCR_identity_after_exec": [
+    0.5656614151759782,
+    0.14572026964484477
+   ],
+   "dEMR_identity_after_exec": [
+    -0.08908685968819599,
+    0.09679587832520638
+   ],
+   "dIF_E15": [
+    0.0,
+    0.0
+   ],
+   "dCR_E15": [
+    0.0,
+    0.0
+   ],
+   "dEMR_E15": [
+    0.0,
+    0.0
+   ],
+   "dIF_E12/E13": [
+    -0.07918831972284088,
+    0.09856303728926909
+   ],
+   "dCR_E12/E13": [
+    0.03711013905188663,
+    0.05139541605575194
+   ],
+   "dEMR_E12/E13": [
+    -0.02969561989606533,
+    0.040662402190435494
+   ],
+   "dIF_total": [
+    -5.760659945515173,
+    0.4884732682679858
+   ],
+   "dCR_total": [
+    6.135851203812367,
+    0.26898958411944723
+   ],
+   "dEMR_total": [
+    -1.3066072754268743,
+    0.1863385359764087
+   ],
+   "fix_C2_dIF": [
+    10.780190279076692,
+    0.7257959641678713
+   ],
+   "fix_C2_dCR": [
+    0.14219922472350674,
+    0.16397993403576494
+   ],
+   "fix_C2_dEMR": [
+    4.617668893838158,
+    0.4373177869346145
+   ],
+   "fix_C2_dJ": [
+    5.461194751900099,
+    0.41070150605431405
+   ],
+   "idToE15_dIF": [
+    5.681471625792332,
+    0.47230884496928743
+   ],
+   "idToE15_dCR": [
+    -6.098741064760477,
+    0.2703633368200627
+   ],
+   "idToE15_dEMR": [
+    1.276911655530809,
+    0.2060050026059625
+   ],
+   "idToE15_dJ": [
+    -0.20863471948407267,
+    0.1391444787337795
+   ]
+  }
+ },
+ "noise": {
+  "reinforce": {
+   "robust_share_of_C2(soft agrees)": [
+    91.97047722306294,
+    0.4642888213921198
+   ],
+   "C1_soft_agrees": [
+    65.90343180420862,
+    2.35676226407258
+   ]
+  },
+  "ppo": {
+   "robust_share_of_C2(soft agrees)": [
+    93.1804716983567,
+    0.5351028953118137
+   ],
+   "C1_soft_agrees": [
+    65.97935743607225,
+    1.159483221445032
+   ]
+  }
+ }
+}

@@ -1,0 +1,581 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1044.942578pt" height="424.765125pt" viewBox="0 0 1044.942578 424.765125" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T15:15:20.256727</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.765125 
+L 1044.942578 424.765125 
+L 1044.942578 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 98.44 212.658325 
+L 1025.35 212.658325 
+L 1025.35 28.573125 
+L 98.44 28.573125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 98.44 212.658325 
+L 98.44 28.573125 
+" clip-path="url(#p3bbf1e2bd9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m3331902ce3" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3331902ce3" x="98.44" y="212.658325" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="98.44" y="231.046606" transform="rotate(-0 98.44 231.046606)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 283.822 212.658325 
+L 283.822 28.573125 
+" clip-path="url(#p3bbf1e2bd9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m3331902ce3" x="283.822" y="212.658325" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="283.822" y="231.046606" transform="rotate(-0 283.822 231.046606)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 469.204 212.658325 
+L 469.204 28.573125 
+" clip-path="url(#p3bbf1e2bd9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m3331902ce3" x="469.204" y="212.658325" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="469.204" y="231.046606" transform="rotate(-0 469.204 231.046606)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 654.586 212.658325 
+L 654.586 28.573125 
+" clip-path="url(#p3bbf1e2bd9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m3331902ce3" x="654.586" y="212.658325" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="654.586" y="231.046606" transform="rotate(-0 654.586 231.046606)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 839.968 212.658325 
+L 839.968 28.573125 
+" clip-path="url(#p3bbf1e2bd9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m3331902ce3" x="839.968" y="212.658325" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="839.968" y="231.046606" transform="rotate(-0 839.968 231.046606)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 1025.35 212.658325 
+L 1025.35 28.573125 
+" clip-path="url(#p3bbf1e2bd9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m3331902ce3" x="1025.35" y="212.658325" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="1025.35" y="231.046606" transform="rotate(-0 1025.35 231.046606)">100</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="561.895" y="252.2577" transform="rotate(-0 561.895 252.2577)">전체 clip 대비 % (5 seed 평균)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <defs>
+       <path id="m8fca8c4d35" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m8fca8c4d35" x="98.44" y="68.318793" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end" x="91.44" y="74.012934" transform="rotate(-0 91.44 74.012934)">REINFORCE</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m8fca8c4d35" x="98.44" y="172.912657" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end" x="91.44" y="178.606797" transform="rotate(-0 91.44 178.606797)">PPO</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 98.44 36.940634 
+L 298.410339 36.940634 
+L 298.410339 99.696952 
+L 98.44 99.696952 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #1a9e8f; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 298.410339 36.940634 
+L 478.012053 36.940634 
+L 478.012053 99.696952 
+L 298.410339 99.696952 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #c0504d; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 478.012053 36.940634 
+L 494.527154 36.940634 
+L 494.527154 99.696952 
+L 478.012053 99.696952 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: url(#h8876c62faf); stroke: #c0504d; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 494.527154 36.940634 
+L 518.749301 36.940634 
+L 518.749301 99.696952 
+L 494.527154 99.696952 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #8c8c8c; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 518.749301 36.940634 
+L 525.630592 36.940634 
+L 525.630592 99.696952 
+L 518.749301 99.696952 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: url(#ha3b54e9691); stroke: #8c8c8c; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 525.630592 36.940634 
+L 829.233185 36.940634 
+L 829.233185 99.696952 
+L 525.630592 99.696952 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #2e6fbf; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 829.233185 36.940634 
+L 919.515733 36.940634 
+L 919.515733 99.696952 
+L 829.233185 99.696952 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: url(#he4d9e7006e); stroke: #2e6fbf; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 919.515733 36.940634 
+L 1025.35 36.940634 
+L 1025.35 99.696952 
+L 919.515733 99.696952 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #e0a030; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 98.44 141.534498 
+L 339.00996 141.534498 
+L 339.00996 204.290816 
+L 98.44 204.290816 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #1a9e8f; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 339.00996 141.534498 
+L 567.468846 141.534498 
+L 567.468846 204.290816 
+L 339.00996 204.290816 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #c0504d; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 567.468846 141.534498 
+L 579.167042 141.534498 
+L 579.167042 204.290816 
+L 567.468846 204.290816 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: url(#h8876c62faf); stroke: #c0504d; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 579.167042 141.534498 
+L 596.783149 141.534498 
+L 596.783149 204.290816 
+L 579.167042 204.290816 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #8c8c8c; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 596.783149 141.534498 
+L 602.70106 141.534498 
+L 602.70106 204.290816 
+L 596.783149 204.290816 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: url(#ha3b54e9691); stroke: #8c8c8c; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 602.70106 141.534498 
+L 856.4831 141.534498 
+L 856.4831 204.290816 
+L 602.70106 204.290816 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #2e6fbf; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 856.4831 141.534498 
+L 936.030833 141.534498 
+L 936.030833 204.290816 
+L 856.4831 204.290816 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: url(#he4d9e7006e); stroke: #2e6fbf; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 936.030833 141.534498 
+L 1024.524245 141.534498 
+L 1024.524245 204.290816 
+L 936.030833 204.290816 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: #e0a030; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 1024.524245 141.534498 
+L 1025.35 141.534498 
+L 1025.35 204.290816 
+L 1024.524245 204.290816 
+z
+" clip-path="url(#p3bbf1e2bd9)" style="fill: url(#h157a7bdb99); stroke: #e0a030; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 98.44 212.658325 
+L 98.44 28.573125 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 98.44 212.658325 
+L 1025.35 212.658325 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="198.425169" y="71.978481" transform="rotate(-0 198.425169 71.978481)">21.6</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="388.211196" y="71.978481" transform="rotate(-0 388.211196 71.978481)">19.4</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="677.431889" y="71.978481" transform="rotate(-0 677.431889 71.978481)">32.8</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="874.374459" y="71.978481" transform="rotate(-0 874.374459 71.978481)">9.7</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="972.432866" y="71.978481" transform="rotate(-0 972.432866 71.978481)">11.4</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="218.72498" y="176.572344" transform="rotate(-0 218.72498 176.572344)">26.0</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="453.239403" y="176.572344" transform="rotate(-0 453.239403 176.572344)">24.6</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="729.59208" y="176.572344" transform="rotate(-0 729.59208 176.572344)">27.4</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="896.256967" y="176.572344" transform="rotate(-0 896.256967 176.572344)">8.6</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="980.277539" y="176.572344" transform="rotate(-0 980.277539 176.572344)">9.5</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #1f3a5f" x="98.44" y="22.573125" transform="rotate(-0 98.44 22.573125)">결정 분해: 사전 정지의 절반가량이 틀렸다 (false-prestop | prestop = 47.2% / 48.7%)</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_22">
+     <path d="M 110.14 271.325521 
+L 136.14 271.325521 
+L 136.14 262.225521 
+L 110.14 262.225521 
+z
+" style="fill: #1a9e8f; stroke: #1a9e8f; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="146.54" y="271.325521" transform="rotate(-0 146.54 271.325521)">올바른 기권</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 110.14 300.000271 
+L 136.14 300.000271 
+L 136.14 290.900271 
+L 110.14 290.900271 
+z
+" style="fill: #c0504d; stroke: #c0504d; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'" transform="translate(146.54 290.768646)">잘못된 사전 정지</text>
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'" transform="translate(146.54 306.158615)">(더 나은 편집을 놓침)</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 110.14 325.60174 
+L 136.14 325.60174 
+L 136.14 316.50174 
+L 110.14 316.50174 
+z
+" style="fill: url(#h8876c62faf); stroke: #c0504d; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="146.54" y="325.60174" transform="rotate(-0 146.54 325.60174)">실행 후 잘못 되돌림</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 298.172813 271.325521 
+L 324.172813 271.325521 
+L 324.172813 262.225521 
+L 298.172813 262.225521 
+z
+" style="fill: #8c8c8c; stroke: #8c8c8c; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="334.572812" y="271.325521" transform="rotate(-0 334.572812 271.325521)">합리적 fallback</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 298.172813 291.048959 
+L 324.172813 291.048959 
+L 324.172813 281.948959 
+L 298.172813 281.948959 
+z
+" style="fill: url(#ha3b54e9691); stroke: #8c8c8c; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="334.572812" y="291.048959" transform="rotate(-0 334.572812 291.048959)">fallback(미실행 arm이 더 나음)</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 540.350625 271.325521 
+L 566.350625 271.325521 
+L 566.350625 262.225521 
+L 540.350625 262.225521 
+z
+" style="fill: #2e6fbf; stroke: #2e6fbf; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="576.750625" y="271.325521" transform="rotate(-0 576.750625 271.325521)">올바른 편집</text>
+    </g>
+    <g id="patch_28">
+     <path d="M 540.350625 291.048959 
+L 566.350625 291.048959 
+L 566.350625 281.948959 
+L 540.350625 281.948959 
+z
+" style="fill: url(#he4d9e7006e); stroke: #2e6fbf; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="576.750625" y="291.048959" transform="rotate(-0 576.750625 291.048959)">편집(미실행 arm이 더 나음)</text>
+    </g>
+    <g id="patch_29">
+     <path d="M 764.145625 271.325521 
+L 790.145625 271.325521 
+L 790.145625 262.225521 
+L 764.145625 262.225521 
+z
+" style="fill: #e0a030; stroke: #e0a030; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="800.545625" y="271.325521" transform="rotate(-0 800.545625 271.325521)">잘못된 편집(원본이 더 나음)</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 764.145625 291.048959 
+L 790.145625 291.048959 
+L 790.145625 281.948959 
+L 764.145625 281.948959 
+z
+" style="fill: url(#h157a7bdb99); stroke: #e0a030; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 13px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="800.545625" y="291.048959" transform="rotate(-0 800.545625 291.048959)">잘못된 편집(다른 실행 arm)</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 400.894875)">OOF n = 1,347, μ = 0.5μ*, B = 3, phase-1 선택 정책(best.pt 재평가, 저장 선택과 50/50 일치). '더 좋다' = 공식 다수결 0.5·IF+0.5·CR 기여, 동점은 원본 쪽. 4% 미만 칸은 숫자 생략.</text>
+   <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 414.6645)">phase2/reward/results/a4_identity.json.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3bbf1e2bd9">
+   <rect x="98.44" y="28.573125" width="926.91" height="184.0852"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h8876c62faf" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -30 42 
+L 42 -30 
+M -24 48 
+L 48 -24 
+M -18 54 
+L 54 -18 
+M -12 60 
+L 60 -12 
+M -6 66 
+L 66 -6 
+M 0 72 
+L 72 0 
+M 6 78 
+L 78 6 
+M 12 84 
+L 84 12 
+M 18 90 
+L 90 18 
+M 24 96 
+L 96 24 
+M 30 102 
+L 102 30 
+M 36 108 
+L 108 36 
+" style="fill: #c0504d; stroke: #c0504d; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+  <pattern id="ha3b54e9691" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -30 42 
+L 42 -30 
+M -24 48 
+L 48 -24 
+M -18 54 
+L 54 -18 
+M -12 60 
+L 60 -12 
+M -6 66 
+L 66 -6 
+M 0 72 
+L 72 0 
+M 6 78 
+L 78 6 
+M 12 84 
+L 84 12 
+M 18 90 
+L 90 18 
+M 24 96 
+L 96 24 
+M 30 102 
+L 102 30 
+M 36 108 
+L 108 36 
+" style="fill: #8c8c8c; stroke: #8c8c8c; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+  <pattern id="he4d9e7006e" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -30 42 
+L 42 -30 
+M -24 48 
+L 48 -24 
+M -18 54 
+L 54 -18 
+M -12 60 
+L 60 -12 
+M -6 66 
+L 66 -6 
+M 0 72 
+L 72 0 
+M 6 78 
+L 78 6 
+M 12 84 
+L 84 12 
+M 18 90 
+L 90 18 
+M 24 96 
+L 96 24 
+M 30 102 
+L 102 30 
+M 36 108 
+L 108 36 
+" style="fill: #2e6fbf; stroke: #2e6fbf; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+  <pattern id="h157a7bdb99" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -30 42 
+L 42 -30 
+M -24 48 
+L 48 -24 
+M -18 54 
+L 54 -18 
+M -12 60 
+L 60 -12 
+M -6 66 
+L 66 -6 
+M 0 72 
+L 72 0 
+M 6 78 
+L 78 6 
+M 12 84 
+L 84 12 
+M 18 90 
+L 90 18 
+M 24 96 
+L 96 24 
+M 30 102 
+L 102 30 
+M 36 108 
+L 108 36 
+" style="fill: #e0a030; stroke: #e0a030; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

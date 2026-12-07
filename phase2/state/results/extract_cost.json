@@ -1,0 +1,54 @@
+{
+ "bge": {
+  "dim": 384,
+  "sec_per_clip": 0.0003368221002399992,
+  "device": "cuda",
+  "model": "BAAI/bge-small-en-v1.5",
+  "nan": 0
+ },
+ "e5": {
+  "dim": 384,
+  "sec_per_clip": 0.00033308800712033383,
+  "device": "cuda",
+  "model": "intfloat/e5-small-v2",
+  "nan": 0
+ },
+ "clap_text": {
+  "dim": 512,
+  "sec_per_clip": 0.0014285079666445405,
+  "device": "cuda",
+  "model": "laion/clap-htsat-unfused",
+  "nan": 0
+ },
+ "clap_audio": {
+  "dim": 512,
+  "sec_per_clip": 0.08072529568790965,
+  "device": "cuda",
+  "model": "laion/clap-htsat-unfused",
+  "nan": 0
+ },
+ "clap_zs": {
+  "dim": 10,
+  "sec_per_clip": 0.08072529568790965,
+  "device": "cuda",
+  "model": "laion/clap-htsat-unfused",
+  "nan": 0,
+  "note": "computed in the same CLAP audio forward pass as clap_audio (shared cost)"
+ },
+ "dsp": {
+  "dim": 13,
+  "sec_per_clip": 0.027770828663383654,
+  "device": "cuda",
+  "model": "librosa",
+  "nan": 0
+ },
+ "_hardware": "local RTX 5070 Laptop 8GB (CUDA) for encoders; librosa dsp on CPU 1 proc; total wall for audio pass 185 s / 1686 clips incl. disk read",
+ "svd_tfidf": {
+  "dim": 32,
+  "sec_per_clip": "<0.001 (sklearn, CPU)"
+ },
+ "cls_E15": {
+  "dim": 19,
+  "note": "gpt-oss-20b zero-shot call per clip (existing; cost not re-measured here)"
+ }
+}

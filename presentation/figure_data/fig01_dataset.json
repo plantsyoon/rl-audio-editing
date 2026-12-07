@@ -1,0 +1,36 @@
+{
+ "n": 1347,
+ "split": "RL-dev",
+ "complexity": {
+  "single": 710,
+  "multi-instruction": 154,
+  "multi-hop": 128,
+  "multi-part": 128,
+  "multi-round": 119,
+  "multi-audio": 108
+ },
+ "modality": {
+  "speech": 301,
+  "sound": 299,
+  "music": 295,
+  "sound-speech": 121,
+  "sound-music": 111,
+  "music-speech": 110,
+  "sound-music-speech": 110
+ },
+ "granularity": {
+  "local": 774,
+  "global": 452,
+  "global+local": 121
+ },
+ "operations": {
+  "extraction": 220,
+  "foreground change": 194,
+  "alteration": 421,
+  "background change": 207,
+  "addition": 194,
+  "removal": 204,
+  "replacement": 194
+ },
+ "source": "aecrl/data/table.npz meta_* + splits.json; granularity from server dataset metadata"
+}

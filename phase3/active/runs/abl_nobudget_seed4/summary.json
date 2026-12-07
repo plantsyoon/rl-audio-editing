@@ -1,0 +1,10 @@
+{
+ "tag": "abl_nobudget_seed4",
+ "best_val_J": 1.2800497690228774,
+ "best_step": 180127,
+ "reload_val_J": 1.2800497690228774,
+ "reload_ok": true,
+ "val_read_rate": 0.0,
+ "train_sec": 77.4,
+ "env_steps": 300000
+}

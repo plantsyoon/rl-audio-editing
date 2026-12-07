@@ -1,0 +1,13 @@
+{
+ "tag": "pilot_bc_oracle",
+ "mode": "bc",
+ "kind": "pi",
+ "best_val_J": -1.7211418751921308,
+ "best_at": 0,
+ "reload_ok": true,
+ "train_sec": 1029.7,
+ "expert_queries": 2272,
+ "env_steps": 2272,
+ "expert": "oracle",
+ "expert_val_J": 5.836570166478174
+}

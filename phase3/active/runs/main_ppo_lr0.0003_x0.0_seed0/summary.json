@@ -1,0 +1,10 @@
+{
+ "tag": "main_ppo_lr0.0003_x0.0_seed0",
+ "best_val_J": 0.9209241496851402,
+ "best_step": 100409,
+ "reload_val_J": 0.9209241496851402,
+ "reload_ok": true,
+ "val_read_rate": 0.0,
+ "train_sec": 80.6,
+ "env_steps": 300000
+}

@@ -1,0 +1,13 @@
+{
+ "tag": "pilot_bcppo_b4",
+ "mode": "bcppo",
+ "kind": "pi",
+ "best_val_J": 0.4751540355362248,
+ "best_at": 20488,
+ "reload_ok": true,
+ "train_sec": 22.3,
+ "expert_queries": 2080,
+ "env_steps": 62080,
+ "expert": "b4",
+ "expert_val_J": 0.5859348902583376
+}

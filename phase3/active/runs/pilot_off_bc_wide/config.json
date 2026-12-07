@@ -1,0 +1,17 @@
+{
+ "mode": "offline",
+ "expert": "b5",
+ "seed": 0,
+ "tag": "pilot_off_bc_wide",
+ "iters": 5,
+ "steps": 300000,
+ "lr": 0.0003,
+ "behavior": "narrow",
+ "episodes": 5000,
+ "data": "wide",
+ "algo": "bc",
+ "cql_alpha": 1.0,
+ "H": 4,
+ "lam": 1.0,
+ "n_per": 4
+}

@@ -1,0 +1,19 @@
+{
+ "tag": "pilot_off_bc_medium",
+ "mode": "offline",
+ "kind": "pi",
+ "best_val_J": -4.113233831305317,
+ "best_at": 10000,
+ "reload_ok": true,
+ "train_sec": 102.2,
+ "expert_queries": 0,
+ "env_steps": 0,
+ "logged_transitions": 5881,
+ "data": "medium",
+ "algo": "bc",
+ "last_diag": {
+  "step": 100000,
+  "loss": 0.6710081696510315,
+  "val_J": -5.150709704027495
+ }
+}

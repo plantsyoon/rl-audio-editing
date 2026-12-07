@@ -1,0 +1,17 @@
+{
+ "algo": "ppo",
+ "seed": 1,
+ "lr": 0.0003,
+ "eps_decay": 50000,
+ "ent": 0.01,
+ "H": 4,
+ "lam": 1.0,
+ "allow_read": 1,
+ "read_feat": 1,
+ "budget_feat": 1,
+ "shuffle_reward": 0,
+ "steps": 300000,
+ "eval_every": 10000,
+ "tag": "main_ppo_lr0.0003_x0.01_seed1",
+ "dataset": "main"
+}

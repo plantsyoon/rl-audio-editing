@@ -1,0 +1,81 @@
+{
+ "collections": [
+  "smoke",
+  "p105",
+  "L2x"
+ ],
+ "n_clips": 120,
+ "n_nodes": 735,
+ "n_edges": 615,
+ "F1_route_success": 1.0,
+ "F2_start_hash_match": 1.0,
+ "finalize_ok": 1.0,
+ "by_action": {
+  "INITIAL_EDIT": {
+   "n": 120,
+   "changed": 0.925,
+   "noop": 0.08333333333333333,
+   "edge_wall_s_mean": 51.136441723505655,
+   "edge_wall_s_median": 39.92596387863159,
+   "time_split_mean": {
+    "llm": 3.500174379348755,
+    "listen": 0.4783199508984884,
+    "tool": 46.975564656654996,
+    "other": 0.182382736603419
+   },
+   "verify_n_no_mean": null,
+   "failed_tool_calls_mean": 0.475
+  },
+  "INITIAL_RETRY": {
+   "n": 15,
+   "changed": 0.8666666666666667,
+   "noop": 0.13333333333333333,
+   "edge_wall_s_mean": 47.65377791722616,
+   "edge_wall_s_median": 24.775065660476685,
+   "time_split_mean": {
+    "llm": 2.8054633776346845,
+    "listen": 0.5042048454284668,
+    "tool": 44.121469561258955,
+    "other": 0.22264013290405274
+   },
+   "verify_n_no_mean": null,
+   "failed_tool_calls_mean": 0.4666666666666667
+  },
+  "REROUTE": {
+   "n": 240,
+   "changed": 0.9083333333333333,
+   "noop": 0.1,
+   "edge_wall_s_mean": 39.167378237843515,
+   "edge_wall_s_median": 20.031856536865234,
+   "time_split_mean": {
+    "llm": 3.5072290609280268,
+    "listen": 0.4525703916947047,
+    "tool": 35.01406123737494,
+    "other": 0.19351754784584047
+   },
+   "verify_n_no_mean": null,
+   "failed_tool_calls_mean": 0.5416666666666666
+  },
+  "REPAIR_VERIFY": {
+   "n": 240,
+   "changed": 0.31666666666666665,
+   "noop": 0.6833333333333333,
+   "edge_wall_s_mean": 21.559228790799775,
+   "edge_wall_s_median": 1.5777171850204468,
+   "time_split_mean": {
+    "llm": 2.074741577108701,
+    "listen": 0.6886308858791987,
+    "tool": 18.691271925965946,
+    "other": 0.10458440184593201
+   },
+   "verify_n_no_mean": 0.55,
+   "failed_tool_calls_mean": 0.22083333333333333
+  }
+ },
+ "branch_points_with_2_actions": 240,
+ "branch_points_where_STOP_outputs_differ": 218,
+ "clips_with_2_followup_decisions": 60,
+ "rerun_S1_vs_S1r_same_final": 0.26666666666666666,
+ "S1_unchanged_frac": 0.075,
+ "F3_new_files_in_aec_work": []
+}

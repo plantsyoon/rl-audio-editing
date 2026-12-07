@@ -1,0 +1,9 @@
+# 선택: phase2/sequential/nonseq.py(C1 비순차 기준선)에서만 사용
+lightgbm
+ndex-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.11.0
+pandas==2.3.3

@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864.719654pt" height="414.7625pt" viewBox="0 0 864.719654 414.7625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T15:15:17.945449</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 414.7625 
+L 864.719654 414.7625 
+L 864.719654 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 273.76 306.5625 
+L 845.28 306.5625 
+L 845.28 29.18375 
+L 273.76 29.18375 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 302.820339 306.5625 
+L 302.820339 29.18375 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m82484a985b" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m82484a985b" x="302.820339" y="306.5625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="302.820339" y="324.950781" transform="rotate(-0 302.820339 324.950781)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 399.688136 306.5625 
+L 399.688136 29.18375 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m82484a985b" x="399.688136" y="306.5625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="399.688136" y="324.950781" transform="rotate(-0 399.688136 324.950781)">1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 496.555932 306.5625 
+L 496.555932 29.18375 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m82484a985b" x="496.555932" y="306.5625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="496.555932" y="324.950781" transform="rotate(-0 496.555932 324.950781)">2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 593.423729 306.5625 
+L 593.423729 29.18375 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m82484a985b" x="593.423729" y="306.5625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="593.423729" y="324.950781" transform="rotate(-0 593.423729 324.950781)">3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 690.291525 306.5625 
+L 690.291525 29.18375 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m82484a985b" x="690.291525" y="306.5625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="690.291525" y="324.950781" transform="rotate(-0 690.291525 324.950781)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 787.159322 306.5625 
+L 787.159322 29.18375 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m82484a985b" x="787.159322" y="306.5625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="787.159322" y="324.950781" transform="rotate(-0 787.159322 324.950781)">5</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 16px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle" x="559.52" y="344.644375" transform="rotate(-0 559.52 344.644375)">ΔJ_μ (×100)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <defs>
+       <path id="m3c746167a0" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3c746167a0" x="273.76" y="41.791875" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end" x="266.76" y="47.486016" transform="rotate(-0 266.76 47.486016)">REINFORCE: 학습 후 − 학습 전</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m3c746167a0" x="273.76" y="85.268168" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end" x="266.76" y="90.962309" transform="rotate(-0 266.76 90.962309)">REINFORCE: 정상 보상 − 보상 셔플</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m3c746167a0" x="273.76" y="146.134978" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end" x="266.76" y="151.829119" transform="rotate(-0 266.76 151.829119)">PPO: 학습 후 − 학습 전</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m3c746167a0" x="273.76" y="189.611272" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end" x="266.76" y="195.305412" transform="rotate(-0 266.76 195.305412)">PPO: 정상 보상 − 보상 셔플</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m3c746167a0" x="273.76" y="250.478082" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end" x="266.76" y="256.172223" transform="rotate(-0 266.76 256.172223)">Double DQN: 학습 후 − 학습 전</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m3c746167a0" x="273.76" y="293.954375" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: end" x="266.76" y="299.648516" transform="rotate(-0 266.76 299.648516)">Double DQN: 정상 보상 − 보상 셔플</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 599.235797 41.791875 
+L 720.320542 41.791875 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #1a9e8f; stroke-width: 3.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_20">
+    <defs>
+     <path id="m4dd22e0b7b" d="M 0 5.5 
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087 
+C 4.920485 2.857689 5.5 1.458617 5.5 0 
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087 
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5 
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087 
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0 
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087 
+C -2.857689 4.920485 -1.458617 5.5 0 5.5 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p967dd857f9)">
+     <use xlink:href="#m4dd22e0b7b" x="659.293831" y="41.791875" style="fill: #1a9e8f; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <path d="M 455.871458 85.268168 
+L 555.645288 85.268168 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #1a9e8f; stroke-width: 3.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p967dd857f9)">
+     <use xlink:href="#m4dd22e0b7b" x="505.274034" y="85.268168" style="fill: #1a9e8f; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <path d="M 547.97556 146.134978 
+L 652.442622 146.134978 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #1a9e8f; stroke-width: 3.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_24">
+    <g clip-path="url(#p967dd857f9)">
+     <use xlink:href="#m4dd22e0b7b" x="599.3226" y="146.134978" style="fill: #1a9e8f; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 423.910271 189.611272 
+L 518.855683 189.611272 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #1a9e8f; stroke-width: 3.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_26">
+    <g clip-path="url(#p967dd857f9)">
+     <use xlink:href="#m4dd22e0b7b" x="470.699641" y="189.611272" style="fill: #1a9e8f; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <path d="M 372.070139 250.478082 
+L 467.20233 250.478082 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #1a9e8f; stroke-width: 3.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_28">
+    <g clip-path="url(#p967dd857f9)">
+     <use xlink:href="#m4dd22e0b7b" x="419.507948" y="250.478082" style="fill: #1a9e8f; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_29">
+    <defs>
+     <path id="mdbba3219be" d="M 0 5.5 
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087 
+C 4.920485 2.857689 5.5 1.458617 5.5 0 
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087 
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5 
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087 
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0 
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087 
+C -2.857689 4.920485 -1.458617 5.5 0 5.5 
+z
+" style="stroke: #e0a030; stroke-width: 2.5"/>
+    </defs>
+    <g clip-path="url(#p967dd857f9)">
+     <use xlink:href="#mdbba3219be" x="403.363599" y="293.954375" style="fill: #ffffff; stroke: #e0a030; stroke-width: 2.5"/>
+    </g>
+   </g>
+   <g id="line2d_30">
+    <path d="M 302.820339 306.5625 
+L 302.820339 29.18375 
+" clip-path="url(#p967dd857f9)" style="fill: none; stroke: #333333; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 273.76 306.5625 
+L 273.76 29.18375 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 273.76 306.5625 
+L 845.28 306.5625 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="728.069966" y="45.451562" transform="rotate(-0 728.069966 45.451562)">+3.68 [+3.06, +4.31]</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="563.394712" y="88.927856" transform="rotate(-0 563.394712 88.927856)">+2.09 [+1.58, +2.61]</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="660.192046" y="149.794666" transform="rotate(-0 660.192046 149.794666)">+3.06 [+2.53, +3.61]</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="526.605106" y="193.270959" transform="rotate(-0 526.605106 193.270959)">+1.73 [+1.25, +2.23]</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start" x="474.951754" y="254.137769" transform="rotate(-0 474.951754 254.137769)">+1.20 [+0.71, +1.70]</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #333333" x="411.113023" y="297.871094" transform="rotate(-0 411.113023 297.871094)">+1.04 (점추정만, CI 미저장)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #1f3a5f" x="273.76" y="23.18375" transform="rotate(-0 273.76 23.18375)">학습이 실제로 일어났는가 (μ = 0.5μ*)</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 361.4585)">OOF n = 1,347, B = 3, seed 5개. 95% clip 층화 paired bootstrap. 정의: REINFORCE 셔플 = 같은 fold별 선택 설정을 셔플 보상으로 학습; PPO 셔플 = 고정</text>
+   <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 375.538625)">HP(ε 0.2, c2 0.01) 정상 62.39 vs 셔플 60.66 (선택된 PPO 62.29와 다른 기준);</text>
+   <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 390.89225)">DDQN 셔플 = seed 평균 점추정 60.57 − 59.54. 학습 전 = 같은 망 초기값(greedy). REINFORCE CI는 RESULT_TABLES.md(aggregate.py 출력)에서, 점추정은 원</text>
+   <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 404.725625)">run에서 재계산.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p967dd857f9">
+   <rect x="273.76" y="29.18375" width="571.52" height="277.37875"/>
+  </clipPath>
+ </defs>
+</svg>

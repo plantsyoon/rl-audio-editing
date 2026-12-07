@@ -1,0 +1,18 @@
+{
+ "mode": "bc",
+ "expert": "b4",
+ "seed": 2,
+ "tag": "explo_bc_b4_seed2",
+ "iters": 5,
+ "steps": 300000,
+ "lr": 0.0003,
+ "behavior": "narrow",
+ "episodes": 5000,
+ "data": "narrow",
+ "algo": "cql",
+ "cql_alpha": 1.0,
+ "H": 4,
+ "lam": 1.0,
+ "n_per": 4,
+ "ent": 0.01
+}

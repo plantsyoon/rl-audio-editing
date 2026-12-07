@@ -1,0 +1,130 @@
+{
+ "false_prestop_by_state": {
+  "full": 19.37639198218263,
+  "TSC": 21.529324424647363,
+  "init": 19.83667409057164,
+  "TA_all": 21.276911655530807,
+  "TA_nophi": 23.014105419450633,
+  "A_only": 27.364513734224204,
+  "S1_bge": 21.796585003711954,
+  "S2_bge": 21.11358574610245,
+  "TA_clap": 18.975501113585743,
+  "TA_dsp": 20.742390497401637
+ },
+ "false_prestop_by_state_src": "phase2/state/results/prestop_state.json (C2b_false_prestop, % of all clips, mu=0.5mu*)",
+ "REINFORCE_minus_PPO": [
+  0.4,
+  0.15,
+  0.66,
+  0.0014
+ ],
+ "REINFORCE_minus_PPO_src": "phase2/sequential/results/c1_main.md (mu=0.5mu*, B=3, exploratory, unadjusted)",
+ "pareto_vs_DP": [
+  {
+   "mu_mult": 0.1,
+   "E15_Jmu": 62.38,
+   "vsE15": [
+    0.27,
+    -0.19,
+    0.73
+   ],
+   "DP_Jmu": 62.33,
+   "vsDP": [
+    0.32,
+    -0.21,
+    0.84
+   ]
+  },
+  {
+   "mu_mult": 0.25,
+   "E15_Jmu": 62.0,
+   "vsE15": [
+    0.56,
+    -0.04,
+    1.15
+   ],
+   "DP_Jmu": 61.57,
+   "vsDP": [
+    0.98,
+    0.46,
+    1.51
+   ]
+  },
+  {
+   "mu_mult": 0.75,
+   "E15_Jmu": 60.73,
+   "vsE15": [
+    1.49,
+    0.8,
+    2.2
+   ],
+   "DP_Jmu": 61.63,
+   "vsDP": [
+    0.58,
+    0.13,
+    1.02
+   ]
+  },
+  {
+   "mu_mult": 1.0,
+   "E15_Jmu": 60.09,
+   "vsE15": [
+    1.8,
+    1.02,
+    2.58
+   ],
+   "DP_Jmu": 61.65,
+   "vsDP": [
+    0.25,
+    -0.2,
+    0.7
+   ]
+  },
+  {
+   "mu_mult": 1.5,
+   "E15_Jmu": 58.81,
+   "vsE15": [
+    2.07,
+    1.21,
+    2.95
+   ],
+   "DP_Jmu": 61.25,
+   "vsDP": [
+    -0.37,
+    -0.79,
+    0.06
+   ]
+  }
+ ],
+ "pareto_vs_DP_src": "aecrl/algos/reinforce/RESULT_TABLES.md (Pareto table; mu=0.5 row is the main result: vs DP +1.13 [+0.67,+1.58])",
+ "ddqn_vs_identity": [
+  0.48414150915667464,
+  -0.17129272319817193,
+  1.1294687455869594
+ ],
+ "ddqn_best_vs_final": {
+  "mean": -0.4993155431444675,
+  "lo": -0.7979819443950569,
+  "hi": -0.20773656404825105,
+  "p_two": 0.0006
+ },
+ "ddqn_final_Jmu": {
+  "mean": 61.07227202008123,
+  "lo": 60.8031945834866,
+  "hi": 61.34134945667586
+ },
+ "ddqn_inner_val_sel": 61.63026595468347,
+ "plugin_ridge_mu0_J": 62.881844748127975,
+ "naive_dqn_vs_pibeta": {
+  "wide": [
+   0.047541502493820983,
+   -0.4284247805293555,
+   0.5302322081324614
+  ],
+  "narrow": [
+   -1.3032666924535317,
+   -1.913959358888901,
+   -0.6991706948294664
+  ]
+ }
+}

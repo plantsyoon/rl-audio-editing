@@ -1,0 +1,21 @@
+{
+ "tag": "pilot_off_cql_wide",
+ "mode": "offline",
+ "kind": "q",
+ "best_val_J": -4.527117024616884,
+ "best_at": 80000,
+ "reload_ok": true,
+ "train_sec": 171.4,
+ "expert_queries": 0,
+ "env_steps": 0,
+ "logged_transitions": 7488,
+ "data": "wide",
+ "algo": "cql",
+ "last_diag": {
+  "step": 100000,
+  "loss": 1.2099933624267578,
+  "val_J": -4.661090906376787,
+  "maxQ_s0": 2.0530037879943848,
+  "true_J": -4.661090906376787
+ }
+}

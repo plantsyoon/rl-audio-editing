@@ -1,0 +1,151 @@
+{
+ "arms": [
+  "identity",
+  "E15",
+  "E12",
+  "E13",
+  "E10",
+  "E10b",
+  "E5b",
+  "E5bR",
+  "E5bR2"
+ ],
+ "dep": [
+  "E15",
+  "E12",
+  "E13"
+ ],
+ "ext": [
+  "E10",
+  "E10b",
+  "E5b",
+  "E5bR",
+  "E5bR2"
+ ],
+ "units": [
+  "read",
+  "sam",
+  "auk",
+  "tta",
+  "dsp",
+  "other",
+  "llm"
+ ],
+ "phi_names": [
+  "n_tool",
+  "n_read",
+  "n_sep",
+  "n_auk",
+  "n_llm_rounds",
+  "fallback_used",
+  "budget_hit",
+  "error",
+  "n_failure_kinds",
+  "n_alternates",
+  "gate_block",
+  "n_no_tool_call",
+  "n_llm_loop_error",
+  "n_llm_text_stop",
+  "n_edit_tools",
+  "n_step_errors",
+  "first_gen",
+  "first_sam",
+  "first_dsp",
+  "first_tta",
+  "first_none",
+  "last_gen",
+  "last_sam",
+  "last_dsp",
+  "last_tta",
+  "last_none",
+  "span_total_sec",
+  "n_spans",
+  "preserve_applied",
+  "length_changed"
+ ],
+ "x_cls_names": [
+  "cls_op_addition",
+  "cls_op_removal",
+  "cls_op_replacement",
+  "cls_op_extraction",
+  "cls_op_alteration",
+  "cls_op_reordering",
+  "cls_op_foreground_change",
+  "cls_op_background_change",
+  "cls_mod_sound",
+  "cls_mod_music",
+  "cls_mod_speech",
+  "cls_needs_span",
+  "cls_needs_ref",
+  "cls_read_none",
+  "cls_read_transcribe",
+  "cls_read_detect_events",
+  "cls_read_diarize",
+  "cls_read_analyze_music",
+  "cls_read_describe"
+ ],
+ "x_struct_names": [
+  "instr_len_words",
+  "n_input_audios",
+  "n_turns"
+ ],
+ "sources": {
+  "identity": [
+   "~/aec/outputs/identity_baseline/per_sample.json",
+   "~/aec/outputs/identity_baseline/results.jsonl"
+  ],
+  "E15": [
+   "~/aec-agent-v2/outputs/E15_1686/scores/per_sample.json",
+   "~/aec-agent-v2/outputs/E15_1686/scores/results.jsonl"
+  ],
+  "E12": [
+   "~/aec-agent-v2/outputs/E12_1686/scores/per_sample.json",
+   "~/aec-agent-v2/outputs/E12_1686/scores/results.jsonl"
+  ],
+  "E13": [
+   "~/aec-agent-v2/outputs/E13_1686/scores/per_sample.json",
+   "~/aec-agent-v2/outputs/E13_1686/scores/results.jsonl"
+  ],
+  "E10": [
+   "~/aec-agent-v2/outputs/E10_1686/scores/per_sample.json",
+   "~/aec-agent-v2/outputs/E10_1686/scores/results.jsonl"
+  ],
+  "E10b": [
+   "~/aec-agent-v2/outputs/E10b_1686/scores/per_sample.json",
+   "~/aec-agent-v2/outputs/E10b_1686/scores/results.jsonl"
+  ],
+  "E5b": [
+   "~/aec-agent-v2/outputs/E5b_1686/scores/per_sample.json",
+   "~/aec-agent-v2/outputs/E5b_1686/scores/results.jsonl"
+  ],
+  "E5bR": [
+   "~/aec-agent-v2/outputs/E5bR_1686/scores/per_sample.json",
+   "~/aec-agent-v2/outputs/E5bR_1686/scores/results.jsonl"
+  ],
+  "E5bR2": [
+   "~/aec-agent-v2/outputs/E5bR2_1686/scores/per_sample.json",
+   "~/aec-agent-v2/outputs/E5bR2_1686/scores/results.jsonl"
+  ]
+ },
+ "N": 1686,
+ "N_IF": 1685,
+ "N_CR": 1678,
+ "official": {
+  "E15": [
+   40.56325655880552,
+   83.56021693179024,
+   7.236061684460261
+  ],
+  "identity": [
+   26.087374379659245,
+   93.96810992609562,
+   3.6180308422301306
+  ],
+  "identity_2000_overall": {
+   "samples": 2000,
+   "instruction_following": 0.2680034642140695,
+   "consistency": 0.9376175523559829,
+   "exact_match": 0.0375
+  }
+ }
+}

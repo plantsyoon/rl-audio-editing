@@ -1,0 +1,1 @@
+removed 1075 mid/final checkpoints (382 MB) outside the selected HP; best.pt kept for every run

@@ -1,0 +1,13 @@
+{
+ "tag": "explo_bcppo_b4_seed3",
+ "mode": "bcppo",
+ "kind": "pi",
+ "best_val_J": 0.46898440868845,
+ "best_at": 0,
+ "reload_ok": true,
+ "train_sec": 82.9,
+ "expert_queries": 4160,
+ "env_steps": 304160,
+ "expert": "b4",
+ "expert_val_J": 0.5859348902583376
+}

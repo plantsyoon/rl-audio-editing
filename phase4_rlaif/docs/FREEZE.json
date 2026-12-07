@@ -1,0 +1,239 @@
+{
+ "c11": {
+  "comparators": [
+   {
+    "name": "RM0 확인기 argmax",
+    "role": "기존 확인기",
+    "rm": "rm0",
+    "kw": {},
+    "fs": 0,
+    "policy": "M2"
+   },
+   {
+    "name": "RM6 직접 회귀 J",
+    "role": "직접 지도학습",
+    "rm": "reg",
+    "kw": {
+     "C": 0.1,
+     "util_key": "J"
+    },
+    "fs": 0,
+    "policy": "M2"
+   },
+   {
+    "name": "BT 선호 RM",
+    "role": "선호 학습",
+    "rm": "bt",
+    "kw": {
+     "C": 1.0,
+     "pdef": "P5",
+     "margin": 0.05
+    },
+    "fs": 0,
+    "policy": "M2"
+   },
+   {
+    "name": "주: 고른 RM + 고른 정책",
+    "role": "확증 (주)",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 2,
+    "policy": "M3",
+    "tau": 0.5
+   },
+   {
+    "name": "고른 RM argmax",
+    "role": "보상 모델만",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 2,
+    "policy": "M2"
+   },
+   {
+    "name": "M4 β0.3",
+    "role": "정확한 KL 해",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 2,
+    "policy": "M4",
+    "beta": 0.3,
+    "eps": 0.1
+   },
+   {
+    "name": "M5 β0.3",
+    "role": "REINFORCE-KL",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 2,
+    "policy": "M5",
+    "beta": 0.3,
+    "eps": 0.1
+   },
+   {
+    "name": "M6 β0.3",
+    "role": "PPO-KL",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 2,
+    "policy": "M6",
+    "beta": 0.3,
+    "eps": 0.1
+   },
+   {
+    "name": "M7 β0.3",
+    "role": "DPO",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 2,
+    "policy": "M7",
+    "beta": 0.3,
+    "eps": 0.1
+   },
+   {
+    "name": "M5GT β3",
+    "role": "심사기 보상 REINFORCE (보상 모델 없음)",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 2,
+    "policy": "M5GT",
+    "beta": 3.0,
+    "eps": 0.1
+   }
+  ]
+ },
+ "gb1": {
+  "comparators": [
+   {
+    "name": "RM0 확인기 argmax",
+    "role": "기존 확인기",
+    "rm": "rm0",
+    "kw": {},
+    "fs": 0,
+    "policy": "M2"
+   },
+   {
+    "name": "RM6 직접 회귀 J",
+    "role": "직접 지도학습",
+    "rm": "reg",
+    "kw": {
+     "C": 0.1,
+     "util_key": "J"
+    },
+    "fs": 0,
+    "policy": "M3",
+    "tau": 0.5
+   },
+   {
+    "name": "BT 선호 RM",
+    "role": "선호 학습",
+    "rm": "bt",
+    "kw": {
+     "C": 0.1,
+     "pdef": "P2",
+     "margin": 0.05
+    },
+    "fs": 0,
+    "policy": "M3",
+    "tau": 0.5
+   },
+   {
+    "name": "주: 고른 RM + 고른 정책",
+    "role": "확증 (주)",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 0,
+    "policy": "M2"
+   },
+   {
+    "name": "고른 RM argmax",
+    "role": "보상 모델만",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 0,
+    "policy": "M2"
+   },
+   {
+    "name": "M4 β0.3",
+    "role": "정확한 KL 해",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 0,
+    "policy": "M4",
+    "beta": 0.3,
+    "eps": 0.1
+   },
+   {
+    "name": "M5 β0.3",
+    "role": "REINFORCE-KL",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 0,
+    "policy": "M5",
+    "beta": 0.3,
+    "eps": 0.1
+   },
+   {
+    "name": "M6 β0.3",
+    "role": "PPO-KL",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 0,
+    "policy": "M6",
+    "beta": 0.3,
+    "eps": 0.1
+   },
+   {
+    "name": "M7 β0.3",
+    "role": "DPO",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 0,
+    "policy": "M7",
+    "beta": 0.3,
+    "eps": 0.1
+   },
+   {
+    "name": "M5GT β0.3",
+    "role": "심사기 보상 REINFORCE (보상 모델 없음)",
+    "rm": "emp",
+    "kw": {
+     "C": 1.0
+    },
+    "fs": 0,
+    "policy": "M5GT",
+    "beta": 0.3,
+    "eps": 0.1
+   }
+  ]
+ },
+ "primary_metric": "J = (IF + CR)/2 의 기준 정책 대비 차. 보조: EM, IF, CR",
+ "stats": "원본 묶음 부트스트랩 5000, seed 0, 95% 구간. 정책 학습은 seed 0–4 정책 분포 평균",
+ "pi_ref": "기준 행동 0.9 + 균등 0.1 (eps 0.1)",
+ "sealed": "c11 sealed 69 (split.json sha256 80cdaad3…), 한 번만. 이후 튜닝 없음"
+}

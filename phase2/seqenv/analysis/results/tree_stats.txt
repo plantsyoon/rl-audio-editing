@@ -1,0 +1,13 @@
+collections ['L2x', 'p105', 'smoke'] edges 615
+start-hash check (child input md5 == parent state): 615 / 615
+| action | depth | n | ok% | no-op% (state unchanged) | = original% | failed tool calls/edge | wall s (mean) | LSD vs parent (changed only) | CLAP cos vs parent |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| INITIAL_EDIT | 1 | 120 | 100 | 8 | 8 | 0.47 | 51.1 | 17.06 | 0.693 |
+| INITIAL_RETRY | 1 | 15 | 100 | 13 | 13 | 0.47 | 47.7 | 25.36 | 0.545 |
+| RR | 2 | 120 | 100 | 10 | 8 | 0.57 | 33.2 | 11.24 | 0.838 |
+| RR | 3 | 120 | 100 | 10 | 8 | 0.51 | 45.2 | 10.20 | 0.869 |
+| RV | 2 | 120 | 100 | 70 | 8 | 0.19 | 17.5 | 10.94 | 0.789 |
+| RV | 3 | 120 | 100 | 67 | 8 | 0.25 | 25.6 | 12.20 | 0.822 |
+RV verify 'no' count distribution: {0: 146, 1: 60, 2: 30, 3: 4}
+S1 siblings: both no-op 9, at least one changed 111
+tools per action: {'RR:residual': 121, 'RR:generate_sound': 89, 'INITIAL_EDIT:residual': 57, 'RR:gain_stem': 51, 'INITIAL_EDIT:generate_sound': 49, 'RR:generative_edit': 48, 'RR:separate': 38, 'INITIAL_EDIT:generative_edit': 27, 'RV:residual': 27, 'INITIAL_EDIT:gain_stem': 24, 'INITIAL_EDIT:separate': 23, 'RR:volume': 17, 'RV:generate_sound': 15, 'RV:separate': 14, 'RR:swap': 12, 'RV:volume': 11, 'RV:gain_stem': 10, 'RV:generative_edit': 10, 'INITIAL_RETRY:residual': 9, 'RR:cut': 7, 'RV:eq': 7, 'INITIAL_EDIT:volume': 6, 'RR:eq': 6, 'INITIAL_EDIT:swap': 5, 'INITIAL_EDIT:eq': 5}

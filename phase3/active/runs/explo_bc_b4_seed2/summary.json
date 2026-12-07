@@ -1,0 +1,13 @@
+{
+ "tag": "explo_bc_b4_seed2",
+ "mode": "bc",
+ "kind": "pi",
+ "best_val_J": 0.17624251055554568,
+ "best_at": 0,
+ "reload_ok": true,
+ "train_sec": 9.3,
+ "expert_queries": 4160,
+ "env_steps": 4160,
+ "expert": "b4",
+ "expert_val_J": 0.5859348902583376
+}

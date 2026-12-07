@@ -1,0 +1,912 @@
+{
+ "C4T": {
+  "n_states": 46,
+  "interaction": [
+   {
+    "pair": "eqB>s+10",
+    "key": "R",
+    "I": -0.19
+   },
+   {
+    "pair": "eqB>s+10",
+    "key": "G",
+    "I": 0.01
+   },
+   {
+    "pair": "eqB>s+10",
+    "key": "P",
+    "I": -0.2
+   },
+   {
+    "pair": "m-6>s+10",
+    "key": "R",
+    "I": -0.11
+   },
+   {
+    "pair": "m-6>s+10",
+    "key": "G",
+    "I": 0.06
+   },
+   {
+    "pair": "m-6>s+10",
+    "key": "P",
+    "I": -0.17
+   },
+   {
+    "pair": "s+10>eqB",
+    "key": "R",
+    "I": -0.07
+   },
+   {
+    "pair": "s+10>eqB",
+    "key": "G",
+    "I": -0.01
+   },
+   {
+    "pair": "s+10>eqB",
+    "key": "P",
+    "I": -0.06
+   },
+   {
+    "pair": "s+10>m-10",
+    "key": "R",
+    "I": -0.03
+   },
+   {
+    "pair": "s+10>m-10",
+    "key": "G",
+    "I": 0.23
+   },
+   {
+    "pair": "s+10>m-10",
+    "key": "P",
+    "I": -0.26
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "R",
+    "I": 0.01
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "G",
+    "I": -0.02
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "P",
+    "I": 0.03
+   },
+   {
+    "pair": "m-6>s+6",
+    "key": "R",
+    "I": -0.04
+   },
+   {
+    "pair": "m-6>s+6",
+    "key": "G",
+    "I": 0.04
+   },
+   {
+    "pair": "m-6>s+6",
+    "key": "P",
+    "I": -0.08
+   },
+   {
+    "pair": "s+6>eqB",
+    "key": "R",
+    "I": 0.03
+   },
+   {
+    "pair": "s+6>eqB",
+    "key": "G",
+    "I": -0.02
+   },
+   {
+    "pair": "s+6>eqB",
+    "key": "P",
+    "I": 0.05
+   },
+   {
+    "pair": "s+10>m-6",
+    "key": "R",
+    "I": -0.09
+   },
+   {
+    "pair": "s+10>m-6",
+    "key": "G",
+    "I": 0.08
+   },
+   {
+    "pair": "s+10>m-6",
+    "key": "P",
+    "I": -0.17
+   },
+   {
+    "pair": "eqB>m-10",
+    "key": "R",
+    "I": 0.27
+   },
+   {
+    "pair": "eqB>m-10",
+    "key": "G",
+    "I": 0.21
+   },
+   {
+    "pair": "eqB>m-10",
+    "key": "P",
+    "I": 0.06
+   },
+   {
+    "pair": "m-10>eqB",
+    "key": "R",
+    "I": 0.33
+   },
+   {
+    "pair": "m-10>eqB",
+    "key": "G",
+    "I": 0.21
+   },
+   {
+    "pair": "m-10>eqB",
+    "key": "P",
+    "I": 0.12
+   },
+   {
+    "pair": "m-10>s+10",
+    "key": "R",
+    "I": -0.14
+   },
+   {
+    "pair": "m-10>s+10",
+    "key": "G",
+    "I": 0.17
+   },
+   {
+    "pair": "m-10>s+10",
+    "key": "P",
+    "I": -0.31
+   },
+   {
+    "pair": "s+6>m-10",
+    "key": "R",
+    "I": -0.03
+   },
+   {
+    "pair": "s+6>m-10",
+    "key": "G",
+    "I": 0.18
+   },
+   {
+    "pair": "s+6>m-10",
+    "key": "P",
+    "I": -0.21
+   },
+   {
+    "pair": "eqB>m-6",
+    "key": "R",
+    "I": 0.07
+   },
+   {
+    "pair": "eqB>m-6",
+    "key": "G",
+    "I": 0.07
+   },
+   {
+    "pair": "eqB>m-6",
+    "key": "P",
+    "I": 0.0
+   },
+   {
+    "pair": "m-6>eqB",
+    "key": "R",
+    "I": 0.07
+   },
+   {
+    "pair": "m-6>eqB",
+    "key": "G",
+    "I": 0.06
+   },
+   {
+    "pair": "m-6>eqB",
+    "key": "P",
+    "I": 0.01
+   },
+   {
+    "pair": "m-10>s+6",
+    "key": "R",
+    "I": -0.11
+   },
+   {
+    "pair": "m-10>s+6",
+    "key": "G",
+    "I": 0.14
+   },
+   {
+    "pair": "m-10>s+6",
+    "key": "P",
+    "I": -0.25
+   },
+   {
+    "pair": "s+6>m-6",
+    "key": "R",
+    "I": 0.0
+   },
+   {
+    "pair": "s+6>m-6",
+    "key": "G",
+    "I": 0.06
+   },
+   {
+    "pair": "s+6>m-6",
+    "key": "P",
+    "I": -0.06
+   }
+  ],
+  "commute": [
+   {
+    "pair": "eqB>s+10",
+    "key": "R",
+    "d": -0.12
+   },
+   {
+    "pair": "eqB>s+10",
+    "key": "G",
+    "d": 0.02
+   },
+   {
+    "pair": "eqB>s+10",
+    "key": "P",
+    "d": -0.14
+   },
+   {
+    "pair": "m-6>s+10",
+    "key": "R",
+    "d": -0.02
+   },
+   {
+    "pair": "m-6>s+10",
+    "key": "G",
+    "d": -0.02
+   },
+   {
+    "pair": "m-6>s+10",
+    "key": "P",
+    "d": 0.0
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "R",
+    "d": -0.02
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "G",
+    "d": 0.0
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "P",
+    "d": -0.02
+   },
+   {
+    "pair": "m-6>s+6",
+    "key": "R",
+    "d": -0.04
+   },
+   {
+    "pair": "m-6>s+6",
+    "key": "G",
+    "d": -0.02
+   },
+   {
+    "pair": "m-6>s+6",
+    "key": "P",
+    "d": -0.02
+   },
+   {
+    "pair": "eqB>m-10",
+    "key": "R",
+    "d": -0.06
+   },
+   {
+    "pair": "eqB>m-10",
+    "key": "G",
+    "d": 0.0
+   },
+   {
+    "pair": "eqB>m-10",
+    "key": "P",
+    "d": -0.06
+   },
+   {
+    "pair": "m-10>s+10",
+    "key": "R",
+    "d": -0.11
+   },
+   {
+    "pair": "m-10>s+10",
+    "key": "G",
+    "d": -0.06
+   },
+   {
+    "pair": "m-10>s+10",
+    "key": "P",
+    "d": -0.05
+   },
+   {
+    "pair": "eqB>m-6",
+    "key": "R",
+    "d": 0.0
+   },
+   {
+    "pair": "eqB>m-6",
+    "key": "G",
+    "d": 0.01
+   },
+   {
+    "pair": "eqB>m-6",
+    "key": "P",
+    "d": -0.01
+   },
+   {
+    "pair": "m-10>s+6",
+    "key": "R",
+    "d": -0.08
+   },
+   {
+    "pair": "m-10>s+6",
+    "key": "G",
+    "d": -0.04
+   },
+   {
+    "pair": "m-10>s+6",
+    "key": "P",
+    "d": -0.04
+   }
+  ],
+  "perm_spread": [
+   {
+    "set": "eqB>m-10>s+10",
+    "n": 6,
+    "spread": 0.24
+   },
+   {
+    "set": "eqB>m-10>s+6",
+    "n": 6,
+    "spread": 0.13
+   },
+   {
+    "set": "eqB>m-6>s+10",
+    "n": 6,
+    "spread": 0.16
+   },
+   {
+    "set": "eqB>m-6>s+6",
+    "n": 6,
+    "spread": 0.09
+   }
+  ],
+  "lam0.0": {
+   "dp": [
+    15.55,
+    "s+10>eqB>m-10"
+   ],
+   "greedy": [
+    15.5,
+    "s+10>m-10>eqB"
+   ],
+   "rule": [
+    15.28,
+    "s+10>m-10"
+   ],
+   "best_single": [
+    8.22,
+    "s+10"
+   ],
+   "n_internal": 22,
+   "frac_greedy_suboptimal": 0.091,
+   "mean_gap": 0.0,
+   "max_gap": 0.05
+  },
+  "lam0.5": {
+   "dp": [
+    14.28,
+    "s+10>m-10"
+   ],
+   "greedy": [
+    14.28,
+    "s+10>m-10"
+   ],
+   "rule": [
+    14.28,
+    "s+10>m-10"
+   ],
+   "best_single": [
+    7.72,
+    "s+10"
+   ],
+   "n_internal": 22,
+   "frac_greedy_suboptimal": 0.0,
+   "mean_gap": 0.0,
+   "max_gap": 0.0
+  },
+  "lam2.0": {
+   "dp": [
+    11.28,
+    "s+10>m-10"
+   ],
+   "greedy": [
+    11.28,
+    "s+10>m-10"
+   ],
+   "rule": [
+    11.28,
+    "s+10>m-10"
+   ],
+   "best_single": [
+    6.22,
+    "s+10"
+   ],
+   "n_internal": 22,
+   "frac_greedy_suboptimal": 0.0,
+   "mean_gap": 0.0,
+   "max_gap": 0.0
+  }
+ },
+ "C2T": {
+  "n_states": 46,
+  "interaction": [
+   {
+    "pair": "eqB>s+6",
+    "key": "R",
+    "I": 0.02
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "G",
+    "I": 0.0
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "P",
+    "I": 0.02
+   },
+   {
+    "pair": "res>eqT",
+    "key": "R",
+    "I": 0.11
+   },
+   {
+    "pair": "res>eqT",
+    "key": "G",
+    "I": 0.02
+   },
+   {
+    "pair": "res>eqT",
+    "key": "P",
+    "I": 0.09
+   },
+   {
+    "pair": "s+3>eqT",
+    "key": "R",
+    "I": 0.03
+   },
+   {
+    "pair": "s+3>eqT",
+    "key": "G",
+    "I": 0.0
+   },
+   {
+    "pair": "s+3>eqT",
+    "key": "P",
+    "I": 0.03
+   },
+   {
+    "pair": "s+6>res",
+    "key": "R",
+    "I": 0.41
+   },
+   {
+    "pair": "s+6>res",
+    "key": "G",
+    "I": -0.02
+   },
+   {
+    "pair": "s+6>res",
+    "key": "P",
+    "I": 0.43
+   },
+   {
+    "pair": "eqB>s+3",
+    "key": "R",
+    "I": 0.02
+   },
+   {
+    "pair": "eqB>s+3",
+    "key": "G",
+    "I": 0.0
+   },
+   {
+    "pair": "eqB>s+3",
+    "key": "P",
+    "I": 0.02
+   },
+   {
+    "pair": "res>eqB",
+    "key": "R",
+    "I": 0.1
+   },
+   {
+    "pair": "res>eqB",
+    "key": "G",
+    "I": 0.04
+   },
+   {
+    "pair": "res>eqB",
+    "key": "P",
+    "I": 0.06
+   },
+   {
+    "pair": "s+3>eqB",
+    "key": "R",
+    "I": 0.02
+   },
+   {
+    "pair": "s+3>eqB",
+    "key": "G",
+    "I": 0.01
+   },
+   {
+    "pair": "s+3>eqB",
+    "key": "P",
+    "I": 0.01
+   },
+   {
+    "pair": "s+3>res",
+    "key": "R",
+    "I": 0.49
+   },
+   {
+    "pair": "s+3>res",
+    "key": "G",
+    "I": -0.01
+   },
+   {
+    "pair": "s+3>res",
+    "key": "P",
+    "I": 0.5
+   },
+   {
+    "pair": "eqT>res",
+    "key": "R",
+    "I": 0.12
+   },
+   {
+    "pair": "eqT>res",
+    "key": "G",
+    "I": 0.02
+   },
+   {
+    "pair": "eqT>res",
+    "key": "P",
+    "I": 0.1
+   },
+   {
+    "pair": "eqT>s+6",
+    "key": "R",
+    "I": 0.04
+   },
+   {
+    "pair": "eqT>s+6",
+    "key": "G",
+    "I": 0.0
+   },
+   {
+    "pair": "eqT>s+6",
+    "key": "P",
+    "I": 0.04
+   },
+   {
+    "pair": "res>s+6",
+    "key": "R",
+    "I": 0.53
+   },
+   {
+    "pair": "res>s+6",
+    "key": "G",
+    "I": -0.02
+   },
+   {
+    "pair": "res>s+6",
+    "key": "P",
+    "I": 0.55
+   },
+   {
+    "pair": "s+6>eqT",
+    "key": "R",
+    "I": 0.04
+   },
+   {
+    "pair": "s+6>eqT",
+    "key": "G",
+    "I": 0.0
+   },
+   {
+    "pair": "s+6>eqT",
+    "key": "P",
+    "I": 0.04
+   },
+   {
+    "pair": "eqB>res",
+    "key": "R",
+    "I": 0.09
+   },
+   {
+    "pair": "eqB>res",
+    "key": "G",
+    "I": 0.04
+   },
+   {
+    "pair": "eqB>res",
+    "key": "P",
+    "I": 0.05
+   },
+   {
+    "pair": "eqT>s+3",
+    "key": "R",
+    "I": 0.03
+   },
+   {
+    "pair": "eqT>s+3",
+    "key": "G",
+    "I": 0.0
+   },
+   {
+    "pair": "eqT>s+3",
+    "key": "P",
+    "I": 0.03
+   },
+   {
+    "pair": "res>s+3",
+    "key": "R",
+    "I": 0.63
+   },
+   {
+    "pair": "res>s+3",
+    "key": "G",
+    "I": -0.01
+   },
+   {
+    "pair": "res>s+3",
+    "key": "P",
+    "I": 0.64
+   },
+   {
+    "pair": "s+6>eqB",
+    "key": "R",
+    "I": 0.02
+   },
+   {
+    "pair": "s+6>eqB",
+    "key": "G",
+    "I": 0.01
+   },
+   {
+    "pair": "s+6>eqB",
+    "key": "P",
+    "I": 0.01
+   }
+  ],
+  "commute": [
+   {
+    "pair": "eqB>s+6",
+    "key": "R",
+    "d": 0.0
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "G",
+    "d": -0.01
+   },
+   {
+    "pair": "eqB>s+6",
+    "key": "P",
+    "d": 0.01
+   },
+   {
+    "pair": "eqB>s+3",
+    "key": "R",
+    "d": 0.0
+   },
+   {
+    "pair": "eqB>s+3",
+    "key": "G",
+    "d": -0.01
+   },
+   {
+    "pair": "eqB>s+3",
+    "key": "P",
+    "d": 0.01
+   },
+   {
+    "pair": "eqT>res",
+    "key": "R",
+    "d": 0.01
+   },
+   {
+    "pair": "eqT>res",
+    "key": "G",
+    "d": 0.0
+   },
+   {
+    "pair": "eqT>res",
+    "key": "P",
+    "d": 0.01
+   },
+   {
+    "pair": "eqT>s+6",
+    "key": "R",
+    "d": 0.0
+   },
+   {
+    "pair": "eqT>s+6",
+    "key": "G",
+    "d": 0.0
+   },
+   {
+    "pair": "eqT>s+6",
+    "key": "P",
+    "d": 0.0
+   },
+   {
+    "pair": "res>s+6",
+    "key": "R",
+    "d": 0.12
+   },
+   {
+    "pair": "res>s+6",
+    "key": "G",
+    "d": 0.0
+   },
+   {
+    "pair": "res>s+6",
+    "key": "P",
+    "d": 0.12
+   },
+   {
+    "pair": "eqB>res",
+    "key": "R",
+    "d": -0.01
+   },
+   {
+    "pair": "eqB>res",
+    "key": "G",
+    "d": 0.0
+   },
+   {
+    "pair": "eqB>res",
+    "key": "P",
+    "d": -0.01
+   },
+   {
+    "pair": "eqT>s+3",
+    "key": "R",
+    "d": 0.0
+   },
+   {
+    "pair": "eqT>s+3",
+    "key": "G",
+    "d": 0.0
+   },
+   {
+    "pair": "eqT>s+3",
+    "key": "P",
+    "d": 0.0
+   },
+   {
+    "pair": "res>s+3",
+    "key": "R",
+    "d": 0.14
+   },
+   {
+    "pair": "res>s+3",
+    "key": "G",
+    "d": 0.0
+   },
+   {
+    "pair": "res>s+3",
+    "key": "P",
+    "d": 0.14
+   }
+  ],
+  "perm_spread": [
+   {
+    "set": "eqT>res>s+6",
+    "n": 6,
+    "spread": 0.13
+   },
+   {
+    "set": "eqT>res>s+3",
+    "n": 6,
+    "spread": 0.14
+   },
+   {
+    "set": "eqB>res>s+6",
+    "n": 6,
+    "spread": 0.13
+   },
+   {
+    "set": "eqB>res>s+3",
+    "n": 6,
+    "spread": 0.15
+   }
+  ],
+  "lam0.0": {
+   "dp": [
+    19.64,
+    "res>eqB"
+   ],
+   "greedy": [
+    19.64,
+    "res>eqB"
+   ],
+   "rule": [
+    14.38,
+    "res>s+6"
+   ],
+   "best_single": [
+    19.62,
+    "res"
+   ],
+   "n_internal": 22,
+   "frac_greedy_suboptimal": 0.0,
+   "mean_gap": 0.0,
+   "max_gap": 0.0
+  },
+  "lam0.5": {
+   "dp": [
+    19.12,
+    "res"
+   ],
+   "greedy": [
+    19.12,
+    "res"
+   ],
+   "rule": [
+    13.38,
+    "res>s+6"
+   ],
+   "best_single": [
+    19.12,
+    "res"
+   ],
+   "n_internal": 22,
+   "frac_greedy_suboptimal": 0.0,
+   "mean_gap": 0.0,
+   "max_gap": 0.0
+  },
+  "lam2.0": {
+   "dp": [
+    17.62,
+    "res"
+   ],
+   "greedy": [
+    17.62,
+    "res"
+   ],
+   "rule": [
+    10.38,
+    "res>s+6"
+   ],
+   "best_single": [
+    17.62,
+    "res"
+   ],
+   "n_internal": 22,
+   "frac_greedy_suboptimal": 0.0,
+   "mean_gap": 0.0,
+   "max_gap": 0.0
+  }
+ }
+}

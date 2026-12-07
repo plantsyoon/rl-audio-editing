@@ -1,0 +1,13 @@
+{
+ "tag": "pilot_dagger_b4",
+ "mode": "dagger",
+ "kind": "pi",
+ "best_val_J": 0.2688342043629627,
+ "best_at": 2,
+ "reload_ok": true,
+ "train_sec": 17.9,
+ "expert_queries": 8044,
+ "env_steps": 8044,
+ "expert": "b4",
+ "expert_val_J": 0.5859348902583376
+}

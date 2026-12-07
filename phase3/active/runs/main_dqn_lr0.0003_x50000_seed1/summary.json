@@ -1,0 +1,10 @@
+{
+ "tag": "main_dqn_lr0.0003_x50000_seed1",
+ "best_val_J": -0.8357585514189206,
+ "best_step": 140000,
+ "reload_val_J": -0.8357585514189206,
+ "reload_ok": true,
+ "val_read_rate": 0.06666666666666667,
+ "train_sec": 321.9,
+ "env_steps": 300000
+}

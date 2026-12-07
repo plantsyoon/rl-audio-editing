@@ -1,0 +1,18 @@
+{
+ "n": 60,
+ "dp_J": 1.5361943200454249,
+ "dp_first_action": 0,
+ "dp_sec": 3.5,
+ "runs": [
+  {
+   "seed": 1,
+   "q_J": 1.5361943200454249,
+   "gap": 0.0,
+   "n_states": 1360
+  }
+ ],
+ "sched": "count",
+ "eps_fixed": 0.3,
+ "episodes": 1000000,
+ "pass": true
+}

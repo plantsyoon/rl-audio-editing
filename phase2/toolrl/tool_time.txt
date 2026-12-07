@@ -1,0 +1,28 @@
+n runs 615 median wall 11.5  median tool-time 8.0
+  speed           n=  13  est 103.4 s/call
+  residual        n= 217  est 44.4 s/call
+  separate        n= 138  est 36.3 s/call
+  gain_stem       n=  88  est 16.3 s/call
+  normalize       n=   2  est 9.5 s/call
+  transcribe      n= 269  est 7.5 s/call
+  detect_events   n= 226  est 5.4 s/call
+  mix             n=   2  est 2.7 s/call
+  swap            n=  18  est 2.3 s/call
+  diarize         n=  60  est 2.1 s/call
+  generative_edit n= 114  est 1.7 s/call
+  analyze_music   n=  34  est 0.0 s/call
+  cut             n=  16  est 0.0 s/call
+  eq              n=  18  est 0.0 s/call
+  fade            n=   3  est 0.0 s/call
+  generate_sound  n= 155  est 0.0 s/call
+  insert          n=   4  est 0.0 s/call
+  mute            n=  10  est 0.0 s/call
+  pitch           n=  11  est 0.0 s/call
+  reverb          n=   4  est 0.0 s/call
+  reverse         n=   1  est 0.0 s/call
+  stretch_span    n=   7  est 0.0 s/call
+  volume          n=  35  est 0.0 s/call
+single-call-only runs: {'volume': (8, 0.01), 'generate_sound': (9, 3.5), 'residual': (8, 34.4), 'pitch': (1, 0.16), 'separate': (6, 15.41), 'speed': (1, 0.32), 'generative_edit': (6, 4.56), 'stretch_span': (1, 0.18), 'mute': (1, 0.01), 'gain_stem': (1, 15.41)}
+aec-agent-v2 SAM s/call separate   n=3548 median 1.97 p90 3.54
+aec-agent-v2 SAM s/call residual   n=6589 median 1.92 p90 3.46
+aec-agent-v2 SAM s/call gain_stem  n=1644 median 1.96 p90 3.15

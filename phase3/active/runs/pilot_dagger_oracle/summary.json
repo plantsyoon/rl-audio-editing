@@ -1,0 +1,13 @@
+{
+ "tag": "pilot_dagger_oracle",
+ "mode": "dagger",
+ "kind": "pi",
+ "best_val_J": -1.5138334180205173,
+ "best_at": 1,
+ "reload_ok": true,
+ "train_sec": 1004.3,
+ "expert_queries": 8788,
+ "env_steps": 8788,
+ "expert": "oracle",
+ "expert_val_J": 5.836570166478174
+}

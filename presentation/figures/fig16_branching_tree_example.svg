@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1231.54125pt" height="568.995pt" viewBox="0 0 1231.54125 568.995" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T15:15:23.428778</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 568.995 
+L 1231.54125 568.995 
+L 1231.54125 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 165.72 302.720069 
+L 281.04 302.720069 
+Q 292.2 302.720069 292.2 297.241293 
+L 292.2 227.843457 
+Q 292.2 222.364681 281.04 222.364681 
+L 165.72 222.364681 
+Q 154.56 222.364681 154.56 227.843457 
+L 154.56 297.241293 
+Q 154.56 302.720069 165.72 302.720069 
+z
+" clip-path="url(#p62192c2f8a)" style="fill: #ffffff; stroke: #1f3a5f; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 407.52 302.720069 
+L 522.84 302.720069 
+Q 534 302.720069 534 297.241293 
+L 534 227.843457 
+Q 534 222.364681 522.84 222.364681 
+L 407.52 222.364681 
+Q 396.36 222.364681 396.36 227.843457 
+L 396.36 297.241293 
+Q 396.36 302.720069 407.52 302.720069 
+z
+" clip-path="url(#p62192c2f8a)" style="fill: #ffffff; stroke: #1f3a5f; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 649.32 188.578893 
+L 764.64 188.578893 
+Q 775.8 188.578893 775.8 183.100116 
+L 775.8 113.702281 
+Q 775.8 108.223504 764.64 108.223504 
+L 649.32 108.223504 
+Q 638.16 108.223504 638.16 113.702281 
+L 638.16 183.100116 
+Q 638.16 188.578893 649.32 188.578893 
+z
+" clip-path="url(#p62192c2f8a)" style="fill: #ffffff; stroke: #c0504d; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 649.32 416.861246 
+L 764.64 416.861246 
+Q 775.8 416.861246 775.8 411.382469 
+L 775.8 341.984634 
+Q 775.8 336.505857 764.64 336.505857 
+L 649.32 336.505857 
+Q 638.16 336.505857 638.16 341.984634 
+L 638.16 411.382469 
+Q 638.16 416.861246 649.32 416.861246 
+z
+" clip-path="url(#p62192c2f8a)" style="fill: #ffffff; stroke: #1f3a5f; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 891.12 129.225481 
+L 1006.44 129.225481 
+Q 1017.6 129.225481 1017.6 123.746704 
+L 1017.6 54.348869 
+Q 1017.6 48.870093 1006.44 48.870093 
+L 891.12 48.870093 
+Q 879.96 48.870093 879.96 54.348869 
+L 879.96 123.746704 
+Q 879.96 129.225481 891.12 129.225481 
+z
+" clip-path="url(#p62192c2f8a)" style="fill: #ffffff; stroke: #1f3a5f; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 891.12 247.932304 
+L 1006.44 247.932304 
+Q 1017.6 247.932304 1017.6 242.453528 
+L 1017.6 173.055693 
+Q 1017.6 167.576916 1006.44 167.576916 
+L 891.12 167.576916 
+Q 879.96 167.576916 879.96 173.055693 
+L 879.96 242.453528 
+Q 879.96 247.932304 891.12 247.932304 
+z
+" clip-path="url(#p62192c2f8a)" style="fill: #ffffff; stroke: #1a9e8f; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 891.12 357.507834 
+L 1006.44 357.507834 
+Q 1017.6 357.507834 1017.6 352.029057 
+L 1017.6 282.631222 
+Q 1017.6 277.152446 1006.44 277.152446 
+L 891.12 277.152446 
+Q 879.96 277.152446 879.96 282.631222 
+L 879.96 352.029057 
+Q 879.96 357.507834 891.12 357.507834 
+z
+" clip-path="url(#p62192c2f8a)" style="fill: #ffffff; stroke: #1a9e8f; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 891.12 476.214657 
+L 1006.44 476.214657 
+Q 1017.6 476.214657 1017.6 470.735881 
+L 1017.6 401.338046 
+Q 1017.6 395.859269 1006.44 395.859269 
+L 891.12 395.859269 
+Q 879.96 395.859269 879.96 401.338046 
+L 879.96 470.735881 
+Q 879.96 476.214657 891.12 476.214657 
+z
+" clip-path="url(#p62192c2f8a)" style="fill: #ffffff; stroke: #1f3a5f; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 292.338387 262.542375 
+Q 344.279122 262.542375 394.207395 262.542375 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 387.807395 259.342375 
+L 394.207395 262.542375 
+L 387.807395 265.742375 
+z
+" style="fill: #8c8c8c; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_11">
+     <path d="M 310.981211 255.69734 
+L 377.578789 255.69734 
+L 377.578789 230.131762 
+L 310.981211 230.131762 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(311.441211 239.322777)">INITIAL_EDIT</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(329.405469 252.518668)">+10 s</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 533.512863 261.089834 
+Q 586.078984 205.472861 637.262761 151.318463 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 630.54102 153.771663 
+L 637.262761 151.318463 
+L 635.192276 158.167776 
+z
+" style="fill: #8c8c8c; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <g id="patch_13">
+     <path d="M 561.169023 198.626751 
+L 610.990977 198.626751 
+L 610.990977 173.061173 
+L 561.169023 173.061173 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(561.629023 182.252189)">REROUTE</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(571.205469 195.44808)">+10 s</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 533.512863 263.994916 
+Q 586.078984 319.611889 637.262761 373.766287 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 635.192276 366.916974 
+L 637.262761 373.766287 
+L 630.54102 371.313087 
+z
+" style="fill: #8c8c8c; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <g id="patch_15">
+     <path d="M 547.262109 365.219467 
+L 624.897891 365.219467 
+L 624.897891 326.457999 
+L 547.262109 326.457999 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(547.722109 335.649014)">REPAIR_VERIFY</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(566.550664 348.844905)">(no-op)</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(574.372461 362.040795)">+1 s</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 775.694762 147.435764 
+Q 827.881317 118.723768 878.304655 90.981859 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 871.154772 91.263236 
+L 878.304655 90.981859 
+L 874.239826 96.870592 
+z
+" style="fill: #8c8c8c; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <g id="patch_17">
+     <path d="M 802.969023 111.879457 
+L 852.790977 111.879457 
+L 852.790977 86.313879 
+L 802.969023 86.313879 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(803.429023 95.504895)">REROUTE</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(813.005469 108.700785)">+11 s</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 775.694762 149.366633 
+Q 827.881317 178.078629 878.304655 205.820538 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 874.239826 199.931805 
+L 878.304655 205.820538 
+L 871.154772 205.539161 
+z
+" style="fill: #8c8c8c; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <g id="patch_19">
+     <path d="M 789.062109 223.684408 
+L 866.697891 223.684408 
+L 866.697891 184.92294 
+L 789.062109 184.92294 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(789.522109 194.113955)">REPAIR_VERIFY</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(808.350664 207.309846)">(no-op)</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(816.172461 220.505737)">+2 s</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 775.694762 375.718117 
+Q 827.881317 347.006121 878.304655 319.264212 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 871.154772 319.545589 
+L 878.304655 319.264212 
+L 874.239826 325.152945 
+z
+" style="fill: #8c8c8c; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <g id="patch_21">
+     <path d="M 802.969023 340.16181 
+L 852.790977 340.16181 
+L 852.790977 314.596232 
+L 802.969023 314.596232 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(803.429023 323.787248)">REROUTE</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(816.172461 336.983138)">+3 s</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 775.694762 377.648986 
+Q 827.881317 406.360982 878.304655 434.102891 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 874.239826 428.214158 
+L 878.304655 434.102891 
+L 871.154772 433.821514 
+z
+" style="fill: #8c8c8c; stroke: #8c8c8c; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <g id="patch_23">
+     <path d="M 789.062109 451.966761 
+L 866.697891 451.966761 
+L 866.697891 413.205293 
+L 789.062109 413.205293 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(789.522109 422.396308)">REPAIR_VERIFY</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(808.350664 435.592199)">(no-op)</text>
+    <text style="font-size: 11.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(816.172461 448.78809)">+2 s</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #1f3a5f" x="223.38" y="240.627269" transform="rotate(-0 223.38 240.627269)">S0</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="223.38" y="264.368634" transform="rotate(-0 223.38 264.368634)">V 66.7</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="223.38" y="287.196869" transform="rotate(-0 223.38 287.196869)">IF 50 · CR 83</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #777777" x="223.38" y="315.503881" transform="rotate(-0 223.38 315.503881)">오디오 4610917a</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #1f3a5f" x="465.18" y="240.627269" transform="rotate(-0 465.18 240.627269)">S1</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="465.18" y="264.368634" transform="rotate(-0 465.18 264.368634)">V 66.7</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="465.18" y="287.196869" transform="rotate(-0 465.18 287.196869)">IF 50 · CR 83</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #777777" x="465.18" y="315.503881" transform="rotate(-0 465.18 315.503881)">오디오 50a007b3</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #c0504d" x="706.98" y="126.486093" transform="rotate(-0 706.98 126.486093)">S1.RR</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="706.98" y="150.227457" transform="rotate(-0 706.98 150.227457)">V 58.3</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="706.98" y="173.055693" transform="rotate(-0 706.98 173.055693)">IF 33 · CR 83</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #777777" x="706.98" y="201.362704" transform="rotate(-0 706.98 201.362704)">오디오 f900f4d7</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #1f3a5f" x="706.98" y="354.768446" transform="rotate(-0 706.98 354.768446)">S1.RV</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="706.98" y="378.50981" transform="rotate(-0 706.98 378.50981)">V 66.7</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="706.98" y="401.338046" transform="rotate(-0 706.98 401.338046)">IF 50 · CR 83</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #777777" x="706.98" y="429.645057" transform="rotate(-0 706.98 429.645057)">오디오 50a007b3</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #1f3a5f" x="948.78" y="67.132681" transform="rotate(-0 948.78 67.132681)">S1.RR.RR</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="948.78" y="90.874046" transform="rotate(-0 948.78 90.874046)">V 66.7</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="948.78" y="113.702281" transform="rotate(-0 948.78 113.702281)">IF 50 · CR 83</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #777777" x="948.78" y="142.009293" transform="rotate(-0 948.78 142.009293)">오디오 2143fd0a</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #1a9e8f" x="948.78" y="185.839504" transform="rotate(-0 948.78 185.839504)">S1.RR.RV</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="948.78" y="209.580869" transform="rotate(-0 948.78 209.580869)">V 75.0</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="948.78" y="232.409104" transform="rotate(-0 948.78 232.409104)">IF 67 · CR 83</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #777777" x="948.78" y="260.716116" transform="rotate(-0 948.78 260.716116)">오디오 f900f4d7</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #1a9e8f" x="948.78" y="295.415034" transform="rotate(-0 948.78 295.415034)">S1.RV.RR</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="948.78" y="319.156399" transform="rotate(-0 948.78 319.156399)">V 75.0</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="948.78" y="341.984634" transform="rotate(-0 948.78 341.984634)">IF 67 · CR 83</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 10.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #777777" x="948.78" y="370.291646" transform="rotate(-0 948.78 370.291646)">오디오 f900f4d7</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #1f3a5f" x="948.78" y="414.121857" transform="rotate(-0 948.78 414.121857)">S1.RV.RV</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="948.78" y="437.863222" transform="rotate(-0 948.78 437.863222)">V 66.7</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="948.78" y="460.691457" transform="rotate(-0 948.78 460.691457)">IF 50 · CR 83</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10.5px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: middle; fill: #777777" x="948.78" y="488.998469" transform="rotate(-0 948.78 488.998469)">오디오 50a007b3</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 14px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #1f3a5f" x="139.68" y="46.216897" transform="rotate(-0 139.68 46.216897)">실제 파일럿 clip 69e898013a… (multi-part): "Swap the order of the two human voices"</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Malgun Gothic', 'DejaVu Sans'; text-anchor: start; fill: #1f3a5f" x="139.68" y="23.694375" transform="rotate(-0 139.68 23.694375)">SeqEditEnv 실제 분기 트리 한 개 (모든 노드 = STOP 출력의 judge 점수)</text>
+   </g>
+  </g>
+  <g id="text_42">
+   <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 543.50625)">V = 100·(0.5·IF + 0.5·CR), 다수결 judge, 비용 미포함. 테두리: 초록 = S1보다 높음, 빨강 = 낮음. 같은 오디오(같은 해시)가 다른 채점 묶음(p105 / L2x)에서 다른 점수를 받은 경우가 있다(예: f900f4d7: 58.3 vs 75.0) → judge 잡음.</text>
+   <text style="font-size: 12px; font-family: 'Malgun Gothic', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 558.894375)">clip 선택 규칙(사전 고정, 결정적): depth-2 clip 60개 중 'S1−S0'와 '최선 후손−S1'이 둘 다 중앙값에 가장 가까운 clip(백분위 0.55, 0.47). 출처: phase2/seqenv/pilot/nodes_all.jsonl.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p62192c2f8a">
+   <rect x="139.68" y="29.694375" width="892.8" height="465.696"/>
+  </clipPath>
+ </defs>
+</svg>

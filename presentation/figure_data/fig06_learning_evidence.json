@@ -1,0 +1,127 @@
+{
+ "setting": "RL-dev outer 5-fold OOF, n=1,347, official sample macro (majority judge) x100, B=3, 5 seeds",
+ "rows": [
+  {
+   "algo": "REINFORCE",
+   "mu": 0.5,
+   "trained": 62.693883991601446,
+   "before": 59.0105874586317,
+   "d_before": [
+    3.68,
+    3.06,
+    4.31
+   ],
+   "shuffle": 60.601,
+   "d_shuffle": [
+    2.09,
+    1.58,
+    2.61
+   ],
+   "def_before": "selected REINFORCE − same network at init (greedy)",
+   "def_shuffle": "selected REINFORCE − reward-shuffle run of the same per-fold selected config",
+   "src": "figure_data/server_copies/reinforce_results/main.json (= server ~/aecrl/algos/reinforce/results/main.json) summary.init_greedy; aecrl/algos/reinforce/RESULT_TABLES.md (paired CIs printed by server aggregate.py; not stored in JSON); shuffle mean server runs ~/aecrl/algos/reinforce/runs/shuffle/*_shuffle1/f*_s*/result.json (25 runs, mean test_best J_mu recomputed 2026-11-28)"
+  },
+  {
+   "algo": "REINFORCE",
+   "mu": 0.0,
+   "trained": 62.864704010356704,
+   "before": 60.48686502306737,
+   "d_before": [
+    2.38,
+    1.73,
+    3.03
+   ],
+   "shuffle": 62.271,
+   "d_shuffle": [
+    0.59,
+    0.19,
+    1.01
+   ],
+   "def_before": "vs init greedy (INTEGRATED_RESULTS quotes +2.28 = vs init stochastic)",
+   "def_shuffle": "as above",
+   "src": "figure_data/server_copies/reinforce_results/main.json (= server ~/aecrl/algos/reinforce/results/main.json); aecrl/algos/reinforce/RESULT_TABLES.md (paired CIs printed by server aggregate.py; not stored in JSON)"
+  },
+  {
+   "algo": "PPO",
+   "mu": 0.5,
+   "trained": 62.28996358739219,
+   "before": 59.22906748430038,
+   "d_before": [
+    3.0608961030918027,
+    2.5308227231070357,
+    3.60927258843842
+   ],
+   "shuffle": 60.66162415832703,
+   "shuffle_ref": 62.3947006581415,
+   "d_shuffle": [
+    1.7330764998144905,
+    1.2500535406007893,
+    2.230208089532964
+   ],
+   "def_before": "selected PPO − update-0 policy (greedy)",
+   "def_shuffle": "PPO with FIXED HP eps0.2,c2 0.01 (normal reward, 62.39) − same HP with shuffled reward (NOT the selected PPO 62.29)",
+   "src": "aecrl/algos/ppo/results_summary.json per_setting.P1 (init_g, shuffle, default, comp)"
+  },
+  {
+   "algo": "PPO",
+   "mu": 0.0,
+   "trained": 63.11990132467677,
+   "before": 60.76398020280326,
+   "d_before": [
+    2.3559211218735086,
+    1.747965549256309,
+    2.961713115337
+   ],
+   "shuffle": 62.13084691220571,
+   "shuffle_ref": 63.16448310864705,
+   "d_shuffle": [
+    1.033636196441351,
+    0.5832159053739636,
+    1.502550274803339
+   ],
+   "def_before": "as above",
+   "def_shuffle": "fixed HP eps0.2,c2 0.01 normal − shuffled",
+   "src": "results_summary.json per_setting.P2"
+  },
+  {
+   "algo": "Double DQN",
+   "mu": 0.5,
+   "trained": 60.57295647693677,
+   "before": 59.3683496507678,
+   "d_before": [
+    1.2046068261689664,
+    0.714889798657848,
+    1.6969725460476008
+   ],
+   "shuffle": 59.53501338309949,
+   "d_shuffle": [
+    1.0379430938372778,
+    null,
+    null
+   ],
+   "def_before": "selected DDQN − initial Q-network (greedy)",
+   "def_shuffle": "point estimate only (no paired CI stored): main − ctl_shuffle seed means",
+   "src": "aecrl/algos/ddqn/results.json main_B3_mu0.50 / ctl_shuffle_mu0.50"
+  },
+  {
+   "algo": "Double DQN",
+   "mu": 0.0,
+   "trained": 62.101801306922724,
+   "before": 60.52145620080837,
+   "d_before": [
+    1.5803451061143456,
+    1.0782413346648605,
+    2.089821925103133
+   ],
+   "shuffle": 61.01517731685094,
+   "d_shuffle": [
+    1.0866239900717858,
+    null,
+    null
+   ],
+   "def_before": "selected DDQN − initial Q-network (greedy)",
+   "def_shuffle": "point estimate only (no paired CI stored): main − ctl_shuffle seed means",
+   "src": "aecrl/algos/ddqn/results.json main_B3_mu0.00 / ctl_shuffle_mu0.00"
+  }
+ ]
+}

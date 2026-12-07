@@ -1,0 +1,59 @@
+{
+ "_source": "server ~/aec-agent-v2/splits/MMAE-meta-*.json (operations[].granularity) x ~/aecrl/data/splits.json rl_dev",
+ "_note": "granularity is per operation; clip-level label = set of granularities of its operations",
+ "rl_dev": {
+  "n": 1347,
+  "missing_meta": 0,
+  "clip_granularity": {
+   "local": 774,
+   "global": 452,
+   "global+local": 121
+  },
+  "op_granularity": {
+   "local": 1015,
+   "global": 619
+  },
+  "operation_counts": {
+   "extraction": 220,
+   "foreground change": 194,
+   "alteration": 421,
+   "background change": 207,
+   "addition": 194,
+   "removal": 204,
+   "replacement": 194
+  },
+  "n_ops_per_clip": {
+   "1": 1099,
+   "3": 35,
+   "2": 211,
+   "4": 2
+  }
+ },
+ "rl_test": {
+  "n": 300,
+  "missing_meta": 0,
+  "clip_granularity": {
+   "local": 167,
+   "global": 104,
+   "global+local": 29
+  },
+  "op_granularity": {
+   "local": 222,
+   "global": 146
+  },
+  "operation_counts": {
+   "extraction": 32,
+   "alteration": 103,
+   "foreground change": 54,
+   "removal": 49,
+   "replacement": 51,
+   "addition": 43,
+   "background change": 36
+  },
+  "n_ops_per_clip": {
+   "1": 245,
+   "3": 13,
+   "2": 42
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "setting": "SeqEditEnv pilot, 120 RL-dev clips (G4: 60), mu=0.5mu*, v1->v23 crossfit, clip-stratified bootstrap 10k, Holm",
+ "gates": [
+  {
+   "gate": "G1",
+   "mean": 2.2338789682539684,
+   "lo": 0.40917658730158696,
+   "hi": 4.102269345238094,
+   "n": 120,
+   "p_holm": 0.09,
+   "threshold": 2.0,
+   "metric": "crossfit best repaired node - S1 (v23, no cost)",
+   "passed": false
+  },
+  {
+   "gate": "G2",
+   "mean": 1.5277603699245694,
+   "lo": -0.7696760722826824,
+   "hi": 3.883858209948152,
+   "n": 120,
+   "p_holm": 0.3772,
+   "threshold": 1.0,
+   "metric": "per-clip crossfit best S1 option - best fixed option (v23, cost incl.)",
+   "passed": false
+  },
+  {
+   "gate": "G3",
+   "mean": -2.5992585218342557,
+   "lo": -5.248621623555067,
+   "hi": -0.014000091130347024,
+   "n": 120,
+   "p_holm": 0.1728,
+   "threshold": 0.5,
+   "metric": "5-fold CV ridge policy on S1-observable features - best fixed option (v23, cost incl.)",
+   "passed": false
+  },
+  {
+   "gate": "G4",
+   "mean": 0.8713923225300143,
+   "lo": -0.8248384848991521,
+   "hi": 2.6875557428676,
+   "n": 60,
+   "p_holm": 0.3772,
+   "threshold": 0.5,
+   "metric": "tree lookahead - greedy (v1 select, v23 eval, cost incl.) [upper-bound analysis]",
+   "passed": false
+  },
+  {
+   "gate": "G5",
+   "mean": -2.5992585218342557,
+   "lo": -5.332286791275559,
+   "hi": -0.0746164675958723,
+   "n": 120,
+   "p_holm": 0.1728,
+   "threshold": 0.5,
+   "metric": "CV policy (G3) - initial-edit-only S1 STOP, cost incl. mu=0.5mu*",
+   "passed": false
+  }
+ ],
+ "exploratory_rescore": {
+  "G1prime": {
+   "mean": 1.875992063492063,
+   "lo": 0.30635333994708935,
+   "hi": 3.5502666170634916,
+   "p": 0.0202,
+   "n": 120
+  },
+  "G2prime": {
+   "mean": 2.5510755011060486,
+   "lo": 0.7980319055619184,
+   "hi": 4.438542269623667,
+   "p": 0.0036,
+   "n": 120,
+   "best_fixed": "STOP",
+   "mean_U_AB": {
+    "STOP": 61.57668156768958,
+    "UNDO": 56.94831957474422,
+    "REROUTE": 57.114754554365724,
+    "REPAIR_VERIFY": 59.6097996590803
+   },
+   "frac_pick_differs": 0.5333333333333333
+  }
+ },
+ "helper_alt": {
+  "G1_depth1_only": {
+   "metric": "crossfit repair-oracle V(v23) - V_S1(v23), no cost",
+   "mean": 0.8662367724867728,
+   "lo": -0.761939897486772,
+   "hi": 2.483641286375661,
+   "p_two": 0.2928,
+   "threshold": "mean>=2.0 & lo>0",
+   "pass_raw": false,
+   "p_holm": 1.0,
+   "pass": false
+  },
+  "G4_depth1_tree": {
+   "metric": "tree lookahead - greedy (true v1 select, v23 eval, with cost) [UPPER BOUND, not RL gain]",
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p_two": 1.0,
+   "frac_diff_S1_choice": 0.0,
+   "threshold": "mean>=0.5 & lo>0 & frac>=0.10",
+   "pass_raw": false,
+   "p_holm": 1.0,
+   "pass": false
+  },
+  "G4_depth2_subset": {
+   "metric": "tree lookahead - greedy (true v1 select, v23 eval, with cost) [UPPER BOUND, not RL gain]",
+   "mean": 0.8203451798544041,
+   "lo": -0.796186127507303,
+   "hi": 2.611683640772583,
+   "p_two": 0.3436,
+   "frac_diff_S1_choice": 0.35,
+   "threshold": "mean>=0.5 & lo>0 & frac>=0.10",
+   "pass_raw": false,
+   "p_holm": 1.0,
+   "pass": false
+  }
+ },
+ "source": "phase2/seqenv/results_gates_final.json; results_rescore_exploratory.json; server_copies/seqenv_analysis_results"
+}

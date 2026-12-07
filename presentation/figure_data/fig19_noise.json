@@ -1,0 +1,58 @@
+{
+ "setting": "SeqEditEnv pilot (V = 0.5 IF + 0.5 CR, x100)",
+ "items": [
+  {
+   "label": "행동 차이 |RV−RR|\n(S1, 다수결)",
+   "value": 13.229332010582008,
+   "n": 120,
+   "kind": "action",
+   "src": "results_headroom_final.json RQ2.abs_diff_mean"
+  },
+  {
+   "label": "같은 설정 재실행\n|S1r−S1| (다수결)",
+   "value": 8.583333333333334,
+   "n": 15,
+   "kind": "run",
+   "src": "results_headroom_final.json RQ2"
+  },
+  {
+   "label": "judge 재채점 |Δ|\n(다수결, smoke 43)",
+   "value": 9.793743078626798,
+   "n": 43,
+   "kind": "judge",
+   "src": "results_judge_retest.json maj"
+  },
+  {
+   "label": "행동 차이 |RV−RR|\n(soft, 단일 pass)",
+   "value": 10.573578042328043,
+   "n": 120,
+   "kind": "action",
+   "src": "results_rescore_exploratory.json",
+   "exploratory": true
+  },
+  {
+   "label": "행동 차이 |RV−RR|\n(soft, 3 pass 평균)",
+   "value": 9.226925338036448,
+   "n": 120,
+   "kind": "action",
+   "src": "results_rescore_exploratory.json",
+   "exploratory": true
+  },
+  {
+   "label": "judge 재채점 |Δ|\n원본 S0 (soft)",
+   "value": 5.105875220458555,
+   "n": 120,
+   "kind": "judge",
+   "src": "results_rescore_exploratory.json P0-A",
+   "exploratory": true
+  },
+  {
+   "label": "judge 재채점 |Δ|\n편집 S1 (soft)",
+   "value": 6.980764991181659,
+   "n": 120,
+   "kind": "judge",
+   "src": "results_rescore_exploratory.json P0-A",
+   "exploratory": true
+  }
+ ]
+}

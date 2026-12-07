@@ -1,0 +1,11 @@
+files 2280 unparseable 2 clips 1892 in_rl_test 235 rl_dev 1657
+detect_events  calls  4854 clips 1126 (dev 981) sec median 0.57 p90 1.42 items median 1.0
+   backends [('clap-htsat-unfused (창 1.0s/hop 0.5s, 상대점수, 하한 0.05) · E14 재순', 4128), ('clap-htsat-unfused (창 1.0s/hop 0.5s, 상대점수, 하한 0.05) — 하한 미달(', 713), ('clap-htsat-unfused (창 1.0s/hop 0.5s, 상대점수, 하한 0.05)', 11)]
+transcribe     calls  7723 clips 1375 (dev 1214) sec median 1.53 p90 2.26 items median 5
+   backends [('whisper-large-v3-turbo (word 단위, WhisperX 대체)', 3478), ('whisper-large-v3-turbo (segment 단위, WhisperX 대체)', 2754), ('whisper-large-v3-turbo (segment 단위, WhisperX 대체) · E14 인용문 불', 529)]
+analyze_music  calls   745 clips  328 (dev 281) sec median 0.26 p90 1.64 items median 3
+   backends [('librosa 0.11.0 (sr 22050, hop 512)', 745)]
+describe       calls   814 clips  193 (dev 165) sec median 0.31 p90 0.84 items median 0.0
+   backends [('clap-htsat-unfused 제로샷 (후보 47개, 창 1.0s/hop 0.5s, 상대점수, 하한 0.', 807), ('clap(오디오가 너무 짧다)', 7)]
+diarize        calls   753 clips  398 (dev 353) sec median 6.63 p90 7.86 items median 4
+   backends [('pyannote/speaker-diarization-3.1 / 직접 조립 (segmentation-3.0 +', 753)]

@@ -1,0 +1,10 @@
+{
+ "tag": "abl_noreadact_seed1",
+ "best_val_J": 1.3490706389327112,
+ "best_step": 160099,
+ "reload_val_J": 1.3490706389327112,
+ "reload_ok": true,
+ "val_read_rate": 0.0,
+ "train_sec": 76.1,
+ "env_steps": 300000
+}

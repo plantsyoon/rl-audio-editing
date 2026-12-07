@@ -1,0 +1,149 @@
+{
+ "tag": "final",
+ "n_clips": 120,
+ "mu_pts": 5.092855750321604,
+ "F4": {
+  "n": 120,
+  "pearson": 0.8956514688745381,
+  "mean_logged": 60.34904100529101,
+  "mean_rescored": 60.593584656084644,
+  "mean_diff": 0.24454365079365042,
+  "mad": 4.238591269841269,
+  "pass": true
+ },
+ "mean_V_maj_by_S1_option": {
+  "STOP": {
+   "mean": 66.5395171957672,
+   "n": 120
+  },
+  "UNDO": {
+   "mean": 60.593584656084644,
+   "n": 120
+  },
+  "REROUTE": {
+   "mean": 63.31001984126985,
+   "n": 120
+  },
+  "REPAIR_VERIFY": {
+   "mean": 67.09656084656083,
+   "n": 120
+  }
+ },
+ "run_variance_S1r_minus_S1": {
+  "n": 15,
+  "mean": 2.1468253968253967,
+  "mean_abs": 7.313492063492066,
+  "frac_same_hash": 0.26666666666666666
+ },
+ "gates": {
+  "G1": {
+   "metric": "crossfit best repaired node - S1 (v23, no cost)",
+   "mean": 2.2338789682539684,
+   "lo": 0.40917658730158696,
+   "hi": 4.102269345238094,
+   "p": 0.018,
+   "n": 120,
+   "pass_rule": "mean>=2.0 & lo>0",
+   "pass_raw": true,
+   "p_holm": 0.09,
+   "pass": false
+  },
+  "G2": {
+   "metric": "per-clip crossfit best S1 option - best fixed option (v23, cost incl.)",
+   "mean": 1.5277603699245694,
+   "lo": -0.7696760722826824,
+   "hi": 3.883858209948152,
+   "p": 0.1886,
+   "n": 120,
+   "best_fixed": "STOP",
+   "frac_pick_differs_from_modal": 0.4666666666666667,
+   "mean_U23_by_option": {
+    "STOP": 61.317146735238076,
+    "UNDO": 56.66858522730154,
+    "REROUTE": 56.56878894590012,
+    "REPAIR_VERIFY": 60.0702549059939
+   },
+   "pass_rule": "mean>=1.0 & lo>0 & differ>=30%",
+   "pass_raw": false,
+   "p_holm": 0.3772,
+   "pass": false
+  },
+  "G3": {
+   "metric": "5-fold CV ridge policy on S1-observable features - best fixed option (v23, cost incl.)",
+   "mean": -2.5992585218342557,
+   "lo": -5.248621623555067,
+   "hi": -0.014000091130347024,
+   "p": 0.0484,
+   "n": 120,
+   "obs_value": {
+    "mean": -1.2736266428119156,
+    "lo": -3.496651142686096,
+    "hi": 0.7299367067816673,
+    "p": 0.227,
+    "n": 120
+   },
+   "pass_rule": "mean>=0.5 & lo>0",
+   "pass_raw": false,
+   "p_holm": 0.1728,
+   "pass": false
+  },
+  "G4": {
+   "metric": "tree lookahead - greedy (v1 select, v23 eval, cost incl.) [upper-bound analysis]",
+   "mean": 0.8713923225300143,
+   "lo": -0.8248384848991521,
+   "hi": 2.6875557428676,
+   "p": 0.3384,
+   "n": 60,
+   "frac_S1_choice_differs": 0.38333333333333336,
+   "n_deep": 60,
+   "pass_rule": "mean>=0.5 & lo>0 & differ>=10%",
+   "pass_raw": false,
+   "p_holm": 0.3772,
+   "pass": false
+  },
+  "G5": {
+   "metric": "CV policy (G3) - initial-edit-only S1 STOP, cost incl. mu=0.5mu*",
+   "mean": -2.5992585218342557,
+   "lo": -5.332286791275559,
+   "hi": -0.0746164675958723,
+   "p": 0.0432,
+   "n": 120,
+   "pass_rule": "mean>=0.5 & lo>0",
+   "pass_raw": false,
+   "p_holm": 0.1728,
+   "pass": false
+  }
+ },
+ "reward_variants": {
+  "R0_0.5/0.5": {
+   "mean_by_option": {
+    "STOP": 62.19900850772486,
+    "UNDO": 56.25307596804229,
+    "REROUTE": 56.15509846970966,
+    "REPAIR_VERIFY": 61.26883294832192
+   },
+   "best_option": "STOP",
+   "oracle_minus_best_fixed_naive": 7.62702919480909
+  },
+  "R1_0.6/0.4": {
+   "mean_by_option": {
+    "STOP": 59.2036050685714,
+    "UNDO": 49.29170030666665,
+    "REROUTE": 53.786943707804895,
+    "REPAIR_VERIFY": 58.631465223454214
+   },
+   "best_option": "STOP",
+   "oracle_minus_best_fixed_naive": 7.990262661510236
+  },
+  "R2_0.6/0.4+0.5EM": {
+   "mean_by_option": {
+    "STOP": 64.62027173523808,
+    "UNDO": 52.62503363999999,
+    "REROUTE": 58.786943707804895,
+    "REPAIR_VERIFY": 63.631465223454214
+   },
+   "best_option": "STOP",
+   "oracle_minus_best_fixed_naive": 10.073595994843558
+  }
+ }
+}
