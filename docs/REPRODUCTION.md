@@ -89,7 +89,7 @@ CascadeEnv에는 "편집 결과가 다음 입력이 되는" 구조가 없다. �
 
 ## 4. Implemented Algorithms (구현한 알고리즘)
 
-모두 직접 구현했다(PyTorch, RL 라이브러리 미사용). 강의 예제에서 가져온 것과 바꾼 것은 `presentation/CODE_MAPPING.md`에 정리했다.
+모두 직접 구현했다(PyTorch, RL 라이브러리 미사용). 강의 예제와의 대응은 덱 59장(A18)과 `docs/CODE_PROVENANCE.md`에 정리했다.
 
 | 분류 | 알고리즘 | 코드 | 비고 |
 |---|---|---|---|
@@ -361,7 +361,7 @@ aecrl/                     ← 서버 ~/aecrl 과 같은 구조 (~/aecrl 로 sym
   algos/{reinforce,ppo,ddqn,linucb_lints,X6_offline}/   코드 + RESULT.md + 집계 JSON + 그림
 phase2/                    ← 보상(reward)·상태(state)·순차성(sequential)·일반화(generalization)
                              ·SeqEditEnv(seqenv)·도구 수준 감사(toolrl, 종료)
-presentation/              ← 보고서 PPT/PDF, 그림, 수치 검증표, 대본, Q&A, MODEL_CHECKPOINTS.md
+presentation/              ← 보고서 PPT/PDF, 그림, 수치 검증표, MODEL_CHECKPOINTS.md
 phase3/active/             ← Active Editing 통제 환경(덱 29·30·57·58)
 phase4_rlaif/              ← RLAIF 후보 선택 추가 연구(덱 이후, 원자료 jsonl 제외)
 (release/)                 ← 로컬 모델 묶음 사본. .gitignore로 제외, Release 자산/외부 링크로만 배포(§9)
@@ -427,8 +427,7 @@ python load_and_eval.py --bundle . --code <저장소>/aecrl --report verify.json
 |---|---|
 | `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` | **최종 보고서**, 61장(본문 33 + 부록 28), 한국어 Speaker Notes |
 | `presentation/VERIFIED_NUMBERS.md`, `figure_data/numbers.json` | 모든 수치의 출처·상태 검증표 |
-| `presentation/MATH_AND_IMPLEMENTATION.md`, `HYPERPARAMS.md`, `CODE_MAPPING.md` | 수식–코드 대조, 하이퍼파라미터, 강의 예제 대응 |
-| `presentation/PRESENTATION_SCRIPT_KR.md`, `EXPECTED_QUESTIONS_AND_ANSWERS.md` | 대본, 예상 질문 |
+| `presentation/MATH_AND_IMPLEMENTATION.md`, `HYPERPARAMS.md` | 수식–코드 대조, 하이퍼파라미터 |
 | `presentation/figures/` | 그림 PNG(Portable Network Graphics; 200 dpi)/SVG. `scripts/generate_figures.py`로 다시 만들 수 있다 |
 
 ---
@@ -478,4 +477,4 @@ python load_and_eval.py --bundle . --code <저장소>/aecrl --report verify.json
 24. Xiao, S., et al. (2023). C-Pack (BGE(BAAI General Embedding)). arXiv:2309.07597.
 25. Wang, L., et al. (2022). Text Embeddings by Weakly-Supervised Contrastive Pre-training (E5). arXiv:2212.03533.
 
-**코드 출처.** 강의 예제(ex009, ex014–ex017, ex022, ex023)의 갱신식과 구조를 바탕으로 직접 다시 구현했다. 무엇을 가져오고 무엇을 바꿨는지는 `presentation/CODE_MAPPING.md`에 있다. AI(Artificial Intelligence) 코딩 도구의 도움을 받았고, 수식과 코드는 `presentation/MATH_AND_IMPLEMENTATION.md`에서 줄 단위로 대조했다.
+**코드 출처.** 강의 예제(ex009, ex014–ex017, ex022, ex023)의 갱신식과 구조를 바탕으로 직접 다시 구현했다. 출처 분류와 확인할 항목은 `docs/CODE_PROVENANCE.md`에 있다. AI(Artificial Intelligence) 코딩 도구의 도움을 받았고, 수식과 코드는 `presentation/MATH_AND_IMPLEMENTATION.md`에서 줄 단위로 대조했다.

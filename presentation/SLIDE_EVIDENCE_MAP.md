@@ -99,7 +99,7 @@
 | 6 | 분해 보상 평균 = 공식 J (오차 < 1e−12) | assert | 1,686 × 9 arm | MATH_AND_IMPLEMENTATION.md §2.1, data/build_report.md | doc (assert) |
 | 7 | arm 평균 비용 E15 0.250 / E12 0.336 / E13 0.298분 | 분 | RL-dev | data/mu_star.json (cost.mean_min_dev) | raw |
 | 10 | 관측 149 = 54 + 3 + 90 + 2 | 차원 | — | rl/featurize.py L63–71 | code |
-| 13–15 | DDQN·REINFORCE·PPO 구현 세부(Huber, RLOO, λ-return 등) | — | — | MATH_AND_IMPLEMENTATION.md §3–5, CODE_MAPPING.md | code |
+| 13–15 | DDQN·REINFORCE·PPO 구현 세부(Huber, RLOO, λ-return 등) | — | — | MATH_AND_IMPLEMENTATION.md §3–5, docs/CODE_PROVENANCE.md | code |
 | 16 | LinUCB/LinTS μ=0 J: full 62.69, TS-bandit 62.40, UCB-bandit 62.08 | J | P2 | linucb summary (p2.*) | raw |
 | 16, A5 | narrow 로그에서 naive DQN이 행동정책보다 −1.30 | ΔJ_μ | P1 | INTEGRATED_RESULTS.md §5 | doc |
 | 17 | 최소 검출 효과 ≈ 1.5 J | MDE | OOF | INTEGRATED_RESULTS.md §7 | doc |
@@ -148,7 +148,7 @@
 | 5 | 데이터 전처리 및 분할 | aecrl/data/splits.json, splits_report.md; rl/evaluate.py L75–82(build_fold, fit_split="outer_train"); aecrl/algos/reinforce/run_job.py L77. |
 | 6 | 기존 Audio Editing Agent | aecrl/runs/baselines/oof_baselines.json(B3_mu0.00: E12 60.48, E13† 60.65; E15, identity); data/mu_star.json(mean_min_dev). |
 | 7 | Cascade Environment | aecrl/rl/env.py L59–75(tab.phi[i, col], C[i, col] 조회). |
-| 8 | Reinforcement Learning Workflow | aecrl/rl/{data,featurize,env,nets,buffers,evaluate,stats}.py, CODE_MAPPING.md. |
+| 8 | Reinforcement Learning Workflow | aecrl/rl/{data,featurize,env,nets,buffers,evaluate,stats}.py. |
 | 9 | MDP Formulation | rl/env.py docstring·step, rl/evaluate.py L36–37, MATH_AND_IMPLEMENTATION.md §1. |
 | 10 | State Representation | rl/featurize.py L13–24, L28–71; table_meta.json. |
 | 11 | Action Space and Masking | rl/env.py L4–7, L51–57; rl/nets.py L8, L24–37; ddqn.py L53–71; ppo.py L149; x6lib.py L177. |
@@ -199,5 +199,5 @@
 | 56 | A16 통계 방법과 비교의 성격 | INTEGRATED_RESULTS.md §7; MDP_FORMULATION.md §6–7; aecrl/algos/ppo/results_summary.json(summary.P1/P2); phase2/sequential/results/c1_main.md; PREREG_GATES.md; rl/stats.py. |
 | 57 | A17 도구 단위 행동 조사 (종료) | phase2/toolrl/{TOOL_LEVEL_ACTION_AUDIT, ACTION_HEADROOM_PILOT, NEW_MDP_CANDIDATES, RESEARCH_PIVOT_PLAN}.md(문서 값); COURSE_PROJECT_FINAL_RESULTS.md §4("조건을 만족하는 문제가 없었다. RL 학습하지 않음"). V0–V4 실행 기록은 없음(파일럿 값만). |
 | 58 | A17 Active Editing 세부: 모방학습·Ablation·사전 등록 변경 | phase3/active/FINAL_ADDITIONAL_EXPERIMENT_REPORT.md(핵심 수치 표); CONTRIBUTION_DECOMPOSITION.md(BC − B4 −0.94, BC→PPO − PPO −1.09, 사후 B4 대비 +0.24/+0.20); results/FINAL_ANALYSIS.json(exploratory.D_DAgger +0.032); RL_NECESSITY_ANALYSIS.md §2; PREREG_DEVIATIONS.md D1–D8. 상태: exploratory / doc. |
-| 59 | A18 강의 예제 ↔ 구현 대응 | CODE_MAPPING.md; MATH_AND_IMPLEMENTATION.md. |
+| 59 | A18 강의 예제 ↔ 구현 대응 | MATH_AND_IMPLEMENTATION.md; docs/CODE_PROVENANCE.md. |
 | 60 | A18 재현성·실행 환경 | HYPERPARAMS.md §9; aecrl/README.md; HANDOUT_REQUIREMENTS.md §2; algos/*/RESULT.md; REWARD_EXPERIMENTS.md. |

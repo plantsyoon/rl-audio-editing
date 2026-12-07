@@ -187,3 +187,7 @@ presentation/package-lock.json
 presentation/scripts/*.js
 presentation/scripts/*.ps1
 presentation/figure_data/abbr_first_use.json
+presentation/PRESENTATION_SCRIPT_KR.md
+presentation/EXPECTED_QUESTIONS_AND_ANSWERS.md
+presentation/DECK_OUTLINE_FINAL.md
+presentation/CODE_MAPPING.md
