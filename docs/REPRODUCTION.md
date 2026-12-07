@@ -327,7 +327,7 @@ PYTHONUTF8=1 python scripts/generate_figures.py    # figure_data/*.json → figu
    - 실제 전체 실행 시간이 아니다. 실측 wall-clock 대비 검증 R²는 0.28이다.
    - REINFORCE −48%, PPO −58%의 비용 절감은 이 모형 기준이다.
 2. **분류기 비용 단서.**
-   - 정책이 쓰는 분류기 특징의 공유 고정비(13.6 s/clip, 상한 근사)를 비용에 넣으면 REINFORCE − E15는 **+0.41 [−0.22, +1.08], p_Holm 0.21로 유의하지 않다.**
+   - 비용을 실측 wall 시간으로 바꾸고 정책이 쓰는 분류기 특징의 공유 고정비(13.6 s/clip, 상한 근사)를 더하면 REINFORCE − E15는 **+0.41 [−0.22, +1.08], p_Holm 0.21로 유의하지 않다.**
 3. **비유의 ≠ 동등.**
    - CI(Confidence Interval)가 0을 포함하는 차이(CQL, BC, PPO − rule_cascade, μ=0의 모든 RL − E15)는 "차이를 검출하지 못했다"는 뜻이지 "같다"는 뜻이 아니다.
    - PPO − DP plug-in 동등성 TOST(Two One-Sided Tests) p = 0.1385로, 동등 판정에 **실패**했다.
