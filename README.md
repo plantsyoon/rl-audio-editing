@@ -153,7 +153,7 @@ CascadeEnv, RL-dev OOF n = 1,347, seed 5개, μ = 0.5μ\*, B = 3. 괄호는 E15 
 
 | 실험 | 표본 | 지표 | 결과 | 근거 |
 |---|---|---|---|---|
-| SeqEditEnv (실제 순차 편집) | RL-dev 120 clip 파일럿 | 심사 점수 − 실측 시간 비용 | 사전 등록 게이트 G1–G5 모두 미달 | 덱 25장, 부록 A15(50–52장), `phase2/seqenv/` |
+| SeqEditEnv (실제 순차 편집) | RL-dev 120 clip 파일럿 | 심사 점수 − 실측 시간 비용 | 사전 등록 게이트 G1–G5 모두 미달 | 덱 25장, 부록 A15(50–55장), `phase2/seqenv/` |
 | Active Editing (통제 환경) | test 240 (과목 RL-test와 별개) | 정답 오디오 대비 dB | REINFORCE − 최강 비RL 규칙 +0.49 [−0.10, +1.09], Case A | 덱 25장, 부록 A17(58장), `phase3/active/results/FINAL_ANALYSIS.json` |
 | RLAIF 후보 선택 (덱 이후 추가 연구) | 봉인 69 clip | 기존 verifier 대비 ΔJ(%p) | 주 정책 −0.69 [−2.70, +1.43], 사전 기준 미달 | [`extra/phase4_rlaif/docs/FINAL_RLHF_REPORT.md`](extra/phase4_rlaif/docs/FINAL_RLHF_REPORT.md) |
 

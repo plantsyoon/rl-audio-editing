@@ -165,7 +165,7 @@
 | 22 | IF·CR·EMR 비교와 보상 변형 | figure_data/fig09_if_cr_emr.json; phase2/reward/results/{A1_own,A2_own,A3}.json; phase2/reward/REWARD_EXPERIMENTS.md. |
 | 23 | 잘못된 사전 정지 | phase2/reward/results/a4_identity.json(rates, attrib), phase2/reward/a4_identity.py; 사례: figure_data/prestop_example.json ← scripts/extract_prestop_example.py, 서버 reinforce runs/sel/*/f0_s0/result.json(test_best) 읽기 전용 사본, aecrl/data/table.npz 행 1(id 69e897fbf1844435bec75ece). |
 | 24 | RQ4: 결정을 여러 단계로 늘리면 나아지는가 | phase2/sequential/results/c2_horizon.json, c1_main.json, c3_diversity.json; figure_data/fig15_budget.json. |
-| 25 | 추가 검증: 실제 순차 편집과 통제 환경 | phase2/seqenv/GATE_FINAL_RESULTS.md, PREREG_GATES.md; phase3/active/results/FINAL_ANALYSIS.json(요약, 세부는 50–52·58장 근거). |
+| 25 | 추가 검증: 실제 순차 편집과 통제 환경 | phase2/seqenv/GATE_FINAL_RESULTS.md, PREREG_GATES.md; phase3/active/results/FINAL_ANALYSIS.json(요약, 세부는 50–55·58장 근거). |
 | 26 | 결과 해석 및 한계 | INTEGRATED_RESULTS.md §3, §7; COURSE_PROJECT_FINAL_RESULTS.md §0, §3.2, §4, §4.2, §7; phase2/seqenv/GATE_FINAL_RESULTS.md, FAILURE_ANALYSIS_V3.md §2, §5, §7; phase3/active/RL_NECESSITY_ANALYSIS.md §1, §4. |
 | 27 | 결론 및 향후 연구 | 슬라이드 19–25와 부록 A8·A12·A15·A17의 근거 파일; COURSE_PROJECT_FINAL_RESULTS.md §0, §4, §6; phase2/toolrl/RESEARCH_PIVOT_PLAN.md. |
 | 28 | References | REFERENCES_VERIFIED.md |

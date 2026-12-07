@@ -63,7 +63,7 @@
 | 환경 | 표본 | 지표·비용 | 덱 |
 |---|---|---|---|
 | CascadeEnv | RL-dev 바깥 5-fold OOF, n = 1,347, seed 5 | J, Jμ (×100, 공식 다수결); 비용 = NNLS 추정 도구 시간 | 2–24, 30–37, 39–49, 56 |
-| SeqEditEnv | RL-dev 120 clip 파일럿 (2단계 60) | V, U (J점); 비용 = 실측 라우터 시간 × 같은 μ | 25, 48(n 43·15), 50–52, 54–55 |
+| SeqEditEnv | RL-dev 120 clip 파일럿 (2단계 60) | V, U (J점); 비용 = 실측 라우터 시간 × 같은 μ | 25, 48(n 43·15), 50–55 |
 | Active Editing | 통제 환경 test 240 (과목 RL-test 300과 별개) | 정답 대비 dB (IF·CR·EMR 아님) | 25, 38, 57–59 |
 | RL-test 300 | FREEZE.json 커밋 후 2026-12-07 1회 평가, n = 300 | J, Jμ (CascadeEnv와 같음), `aecrl/runs/final/FINAL_TEST.md` | 5, 26, 27, 61, 63 |
 | RLAIF (Phase 4, 덱 미포함) | c11 내부 보류 69 clip(66 묶음) | ΔJ %p vs 기존 verifier, Qwen3-Omni 심사기 | 없음. 저장소 `extra/phase4_rlaif/`(코드·문서·결과, 원자료 jsonl 제외), README 별도 실험 표에 링크 |
