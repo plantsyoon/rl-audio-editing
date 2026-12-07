@@ -187,3 +187,6 @@ presentation/PRESENTATION_SCRIPT_KR.md
 presentation/EXPECTED_QUESTIONS_AND_ANSWERS.md
 presentation/DECK_OUTLINE_FINAL.md
 presentation/CODE_MAPPING.md
+
+# 도구 상태 파일 (gh CLI 등)
+.local/
