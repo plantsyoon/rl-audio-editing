@@ -2,7 +2,7 @@
 
 - 위치: 서버 `~/aecrl/phase2/state/`, 로컬 사본 `audio_rl/phase2/state/`
 - 정책 학습기: `algos/reinforce`의 REINFORCE를 그대로 썼다(`run_job.py` 무수정, `build_fold`만 감쌈).
-  - fold별 선택 설정(sel.json: lr 1e-3, G∈{1,4,8})과 net 64-64, 50k step, inner_val 조기 종료는 모든 상태에서 같다. B=3, μ∈{0.5μ*, 0}.
+  - fold별 선택 설정(sel.json: lr 1e-3, M∈{1,4,8})과 net 64-64, 50k step, inner_val 조기 종료는 모든 상태에서 같다. B=3, μ∈{0.5μ*, 0}.
   - 5 fold × 5 seed(0–4), OOF n=1,347이다. RL-test와 FREEZE.json은 쓰지 않았다.
 - 통계
   - J_μ 대괄호는 seed t-CI다.

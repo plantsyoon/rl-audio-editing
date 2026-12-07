@@ -80,7 +80,7 @@ E15 대비 IF/CR/EMR 변화의 결정 그룹별 분해(점수 단위 ×100, 각 
 ### A1 보상 민감도: w ∈ {0.5,…,0.9} × μ/μ* ∈ {0, 0.25, 0.5, 1.0} (완료, 서버, 500 job, 탐색적)
 
 설정과 선택 규칙:
-- REINFORCE는 phase-1 에이전트를 그대로 썼다(`algos/reinforce/reinforce.py` import). 설정은 lr 1e-3, G=4 그룹 LOO baseline(phase-1 μ=0.5에서 5개 fold 중 3개가 선택), 50k step이다. seed 0–4 × 5 fold.
+- REINFORCE는 phase-1 에이전트를 그대로 썼다(`algos/reinforce/reinforce.py` import). 설정은 lr 1e-3, M=4 그룹 LOO baseline(phase-1 μ=0.5에서 5개 fold 중 3개가 선택), 50k step이다. seed 0–4 × 5 fold.
 - 학습 보상은 R=w·IF+(1−w)·CR(soft, 분해)−μ·c다.
 - 조기 종료 기준은 두 가지다. **own**(주): inner_val에서 자기 학습 보상의 리턴이 최대인 checkpoint. **off**(보조): inner_val의 공식 J_μ가 최대인 checkpoint.
 - 파일럿은 같은 job 큐의 seed 0–2 부분집계(`A1pilot_own_TABLES.md`)로 대신했다. 사전에 정한 선택 규칙은 "inner_val J_μ가 w=0.5보다 0.5 이상 떨어지지 않는 범위에서 inner_val IF가 최대인 w"다. μ=0.5에서는 이 규칙으로 **w=0.6**이 뽑혔다(Δval J_μ −0.42). w=0.7은 −1.13으로 탈락했다. A2의 기반 w는 0.6과 0.5로 정했다.

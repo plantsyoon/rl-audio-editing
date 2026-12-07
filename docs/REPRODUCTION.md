@@ -190,7 +190,7 @@ $P -W ignore -m scripts.run_baselines --mu_mult 0 0.5 --B 2 --arms DEP2 --tag _K
 ```bash
 cd ~/aecrl/algos/reinforce
 python run_job.py --lr 1e-3 --G 4 --mu_mult 0.5 --B 3 --fold 0 --seed 0 --out runs/sel/<cfg>/f0_s0   # 단일 job
-python launch.py sel --par 6        # 주 격자 lr{1e-4,3e-4,1e-3} × G{1,4,8} × μ{0,0.5} × 5 fold × 5 seed
+python launch.py sel --par 6        # 주 격자 lr{1e-4,3e-4,1e-3} × M{1,4,8} × μ{0,0.5} × 5 fold × 5 seed
 python aggregate.py --select        # inner_val 기준 fold별 HP 선택 → sel.json
 python launch.py abl                # no-baseline 절제 + 보상 셔플 대조 (sel.json 필요)
 python launch.py ext                # Pareto μ, B=1, K=2, 민감도 (sel.json 필요)

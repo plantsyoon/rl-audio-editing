@@ -2,7 +2,7 @@
 
 - 작성: 2026-11-28, 서버 `~/aecrl/phase2/generalization/`. D1–D4 완료(총 700 job, 실패 0; 11:07 서버 재부팅으로 끊긴 job은 done.flag 기준으로 재실행). D5(PPO 확인)는 조건 불충족으로 생략.
 - 수치는 모두 **RL-dev 바깥 5-fold OOF(n=1,347)**, 공식 macro(다수결) ×100이다. RL-test·FREEZE.json은 쓰지 않았다(`split="test"` 호출 0회).
-- 분할·fold·seed 0–4·B=3, lr 1e-3, fold별 G는 `algos/reinforce/sel.json`(inner_val 선택) 그대로다. 조기 종료와 선택은 inner_val로만 한다. 50k step, 2k step마다 평가, patience 10.
+- 분할·fold·seed 0–4·B=3, lr 1e-3, fold별 M(rollout 수, 코드 변수 `G`)은 `algos/reinforce/sel.json`(inner_val 선택) 그대로다. 조기 종료와 선택은 inner_val로만 한다. 50k step, 2k step마다 평가, patience 10.
 - 모든 비교는 **탐색적(exploratory)**이다. 확증 비교(P1/P2)는 PPO로 정의되어 있고 여기서는 다루지 않는다.
 - 통계: seed t-CI(5 seed의 OOF J_μ), Δ는 seed 평균 clip별 J_μ 기여의 fold 층화 paired bootstrap(10,000회), Holm 보정은 표 하나 안에서만 했다.
 - 재현 검증: 100% 데이터 64×64 설정은 원 REINFORCE RESULT.md §4.1과 같은 OOF J_μ 62.69 [62.35, 63.04]를 냈다(seed별 값도 같음).

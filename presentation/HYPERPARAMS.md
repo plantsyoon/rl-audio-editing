@@ -45,14 +45,14 @@
 | 항목 | 값 |
 |---|---|
 | 정책 / critic | 149→64→64→7 마스크 softmax / V-MLP 149→64→64→1 (lr_v 1e-3, 배치당 4 step) |
-| 격자 | lr {1e-4, 3e-4, 1e-3} × G {1 (V baseline), 4, 8 (LOO 그룹)} |
-| 배치 | 64 에피소드 = (64/G) clip × G |
+| 격자 | lr {1e-4, 3e-4, 1e-3} × M {1 (V baseline), 4, 8 (LOO 그룹)}. M = 같은 clip의 rollout 수(코드 변수·인자는 `G`, 예: `--G 4`) |
+| 배치 | 64 에피소드 = (64/M) clip × M rollout |
 | 엔트로피 c_H | 0.01 |
 | grad clip | 없음(노름만 로그) |
 | 총 step / 평가 / patience | 50,000 / 2,000 step마다 / 10회 연속 무개선이면 중단 |
 | HP 선택 | fold별로 9개 설정 중 seed 평균 best inner_val J_μ가 최대인 것 |
-| 선택 결과 μ=0.5μ* | 전 fold lr 1e-3. G: f0=1, f1=8, f2=4, f3=4, f4=4 |
-| 선택 결과 μ=0 | 전 fold lr 1e-3. G: f0=8, f1=8, f2=1, f3=4, f4=4 |
+| 선택 결과 μ=0.5μ* | 전 fold lr 1e-3. M: f0=1, f1=8, f2=4, f3=4, f4=4 |
+| 선택 결과 μ=0 | 전 fold lr 1e-3. M: f0=8, f1=8, f2=1, f3=4, f4=4 |
 | job 수 | 2 μ × 9 cfg × 5 fold × 5 seed = 450 |
 | seed 효과 | `seed + 100·fold`로 정책 초기화, clip 표집, 행동 표집을 바꾼다 |
 
@@ -115,9 +115,9 @@
 
 | 실험 | 값 |
 |---|---|
-| A1 보상 가중 | w {0.5, …, 0.9} × μ/μ* {0, 0.25, 0.5, 1.0}. REINFORCE lr 1e-3, G=4, 50k step, seed 0–4 (500 job). 사전 규칙으로 w=0.6 선택 |
+| A1 보상 가중 | w {0.5, …, 0.9} × μ/μ* {0, 0.25, 0.5, 1.0}. REINFORCE lr 1e-3, M=4, 50k step, seed 0–4 (500 job). 사전 규칙으로 w=0.6 선택 |
 | A2 EM 보상 | β {0.1, 0.25, 0.5, 1.0} × w {0.6, 0.5}, μ=0.5μ* (200 job) |
-| A3 CMDP | τ {0.8363, 0.85, 0.87} × b_cost {0.25, 0.15}분. 본실험 lr_dual 0.01(파일럿 {0.01, 0.05, 0.2}). EMA 0.9, 위반 ×10. REINFORCE lr 1e-3, G=4, ent 0.01, 50k step, patience 15. 5 fold × 5 seed (150 job) |
+| A3 CMDP | τ {0.8363, 0.85, 0.87} × b_cost {0.25, 0.15}분. 본실험 lr_dual 0.01(파일럿 {0.01, 0.05, 0.2}). EMA 0.9, 위반 ×10. REINFORCE lr 1e-3, M=4, ent 0.01, 50k step, patience 15. 5 fold × 5 seed (150 job) |
 | P5 PPO 보상 재학습 | w0.6·β0, w0.5·β0.5, ε와 c2는 phase-1 P1 선택값, 51,200 step |
 
 ## 8. SeqEditEnv 파일럿 — `phase2/seqenv/` (학습 없음, 데이터 수집과 채점만)

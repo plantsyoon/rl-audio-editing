@@ -61,7 +61,7 @@
 | $\epsilon_\beta$ | 오프라인 로그 행동정책의 혼합률 | 0.5 / 0.05 | `COV` |
 | $c_1,\ c_2$ | PPO 가치 손실 계수, 엔트로피 계수 | 0.5, {0, 0.01, 0.05} | `c1`, `c2` |
 | $c_H$ | REINFORCE 엔트로피 계수 | 0.01 | `ent_coef` |
-| $G$ | 같은 clip의 rollout 수(그룹 크기) | 1, 4, 8 | `G` |
+| $M$ | 같은 clip의 rollout 수(그룹 크기). 반환값 $G_t$와 구분하려고 문서·덱에서는 M으로 쓴다 | 1, 4, 8 | `G` (인자 `--G`) |
 | $\alpha_{UCB}$, $v$, $\lambda_{ridge}$ | LinUCB 보너스, LinTS 분산, ridge 정규화 | 격자 | `alpha`, `v`, `lam` |
 | $\alpha_{CQL}$ | CQL 계수 | {0, 0.1, 1, 3} | `alpha` |
 | $\lambda_{CR},\ \lambda_C$ | CMDP 라그랑주 승수(CR 제약, 비용 제약) | ≥0 | `l_cr`, `l_c` |
@@ -151,7 +151,7 @@ $$\pi_\theta(a|s)=\frac{\mathbb 1[a\in\mathcal A(s)]e^{z_a}}{\sum_b\mathbb 1[b\i
 - **초기 상태 분포**
   - 학습: $i\sim\mathrm{Unif}(\text{split})$를 복원추출한다. `reset`에서 `rng.randint`(L45)를 쓴다. $s_0=(x_i,\mathbf 0,\mathbf 0,0,1)$이다.
   - 평가: split의 모든 clip을 정해진 순서로 정확히 한 번씩 돈다(`evaluate.py` L36–37).
-  - REINFORCE·CMDP는 clip을 균등 복원추출한 뒤 clip마다 G번 rollout한다(`reinforce.py` L86–91).
+  - REINFORCE·CMDP는 clip을 균등 복원추출한 뒤 clip마다 M번 rollout한다(`reinforce.py` L86–91).
 - **리턴**: $G_0=R_{i,j_\tau}-\mu\,C_T$.
 
 ### 1.5 특수 경우 (MDP_FORMULATION §5와 코드가 일치)
@@ -261,11 +261,11 @@ $$\nabla J\approx\frac1N\sum_i\sum_t\nabla\log\pi_\theta(a_t|s_t)R_t,\qquad R_t=
 ### 4.2 구현
 
 - **reward-to-go**: γ=1, 에피소드 경계에서 0으로 초기화한다(`reinforce.py` L109–117).
-- **baseline 'value' (G=1)**
+- **baseline 'value' (M=1)**
   - $A_t=G_t-V_\psi(s_t)$이고, $V$는 `torch.no_grad()`로 **detach**한다(L125–128).
   - 정책 갱신 뒤 critic을 같은 배치에서 MSE$(V_\psi(s_t),G_t)$로 4번 Adam step(lr_v 1e-3) 학습한다(L146–149).
   - 정책 갱신에는 갱신 **전** V를 쓴다.
-- **baseline 'group' (G=4, 8)**: **leave-one-out 평균**이다(L129–133).
+- **baseline 'group' (M=4, 8)**: **leave-one-out 평균**이다(L129–133).
 $$A^{(g)}_t=G_0^{(g)}-\frac1{G-1}\sum_{g'\ne g}G_0^{(g')}\quad(\text{에피소드의 모든 step에 같은 값})$$
   - 이것은 **RLOO(Kool et al. 2019)**이고 표준 GRPO가 아니다. std로 나누지 않는다. 이 선택은 Dr. GRPO(Liu et al. 2025)의 지적을 따른다.
   - reward-to-go와의 정합: 첫 CALL부터 쌓인 과거 보상은 $\sum_{t'<t}r_{t'}=-\mu C_t$다. 그래서 $b_t=\overline{G_0}^{(-g)}-\sum_{t'<t}r_{t'}$는 $s_t$(=$C_t$ 포함)와 다른 rollout의 함수다. 즉 $a_t$에 의존하지 않는 유효한 기준선이다 [07 p.34]. 이때 $G_t-b_t=G_0^{(g)}-\overline{G_0}^{(-g)}$가 된다(docstring L15–17).
@@ -274,7 +274,7 @@ $$A^{(g)}_t=G_0^{(g)}-\frac1{G-1}\sum_{g'\ne g}G_0^{(g')}\quad(\text{에피소�
 - **손실 부호**(L140–141)
 $$\mathcal L=-\frac1{N_{ep}}\sum_{\text{steps}}\log\pi_\theta(a_t|s_t)A_t-c_H\,\overline{H}$$
   - 최소화하면 경사 상승이 된다. $c_H=0.01$이다. 엔트로피는 마스크 분포의 엔트로피다.
-  - 배치는 64 에피소드 = (64/G) clip × G rollout이다(L82–91).
+  - 배치는 64 에피소드 = (64/M) clip × M rollout이다(L82–91).
   - 정책 grad clip은 없다. 1e9로 두고 로그만 남긴다(L143).
 - **선택·조기 종료**: 2,000 step마다 inner_val의 공식 $J_\mu$를 잰다. 10회 연속 개선이 없으면 멈춘다(`run_job.py` L57, L112–124).
 
@@ -385,7 +385,7 @@ $$\delta_t=r_t+\gamma(1-d_t)V(s_{t+1})-V(s_t),\qquad \hat A_t=\delta_t+\gamma\la
   - 제약은 **기댓값(평균) 제약**이고, 표본(clip)별 제약이 아니다.
 - **라그랑지안**(L7): $\mathcal L(\pi,\lambda)=\mathbb E[\mathrm{IF}]+\lambda_{CR}(\mathbb E[\mathrm{CR}]-\tau)-\lambda_C(\mathbb E[C]-b_{cost})$, $\lambda\ge0$
   - CR은 하한 제약이라 +, 비용은 상한 제약이라 −다.
-- **primal**: 에피소드 종료 보상을 스칼라화한다(L53–56). 이것을 G=4 LOO REINFORCE로 최대화한다.
+- **primal**: 에피소드 종료 보상을 스칼라화한다(L53–56). 이것을 M=4 LOO REINFORCE로 최대화한다.
 $$r=\frac{\mathrm{IF}_i+\lambda_{CR}\mathrm{CR}_i-\lambda_C\,C_i}{1+\lambda_{CR}}$$
   - 학습 env는 μ=0이다. 비용은 λ_C로만 들어간다(L106).
   - IF_i와 CR_i는 각각 w=1, w=0 분해 soft 보상이다(L100–102).

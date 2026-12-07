@@ -98,7 +98,7 @@ def double_boot(D, strata, n_boot=10000, seed=0):
 def cfg_label(c):
     lr = c.split("_lr")[1].split("_")[0]; G = c.split("_G")[1].split("_")[0]
     extra = c.split("_G%s" % G)[1]
-    return "lr=%s G=%s%s" % (lr, G, extra.replace("_", " "))
+    return "lr=%s M=%s%s" % (lr, G, extra.replace("_", " "))
 
 
 def select():
@@ -389,7 +389,7 @@ def ext_tables(sel, grid, plt):
     if E:
         Rsel = load("sel")
         L += ["## 탐색적: 격자 밖 lr=3e-3 (선택에 쓰지 않음, 격자 끝 lr=1e-3이 매번 뽑힌 데 대한 확인)", "",
-              "| 설정 | μ/μ* | inner-val J_μ | OOF J | OOF J_μ (seed 평균 [t-CI]) | 비용 | 사전 정지 | ΔJ_μ vs 같은 G의 lr=1e-3 [paired CI] |",
+              "| 설정 | μ/μ* | inner-val J_μ | OOF J | OOF J_μ (seed 평균 [t-CI]) | 비용 | 사전 정지 | ΔJ_μ vs 같은 M의 lr=1e-3 [paired CI] |",
               "|---|---:|---:|---:|---|---:|---:|---|"]
         for c in sorted(E):
             if not all((f, s) in E[c] for f in FOLDS for s in SEEDS):
