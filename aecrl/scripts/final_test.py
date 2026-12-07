@@ -62,6 +62,8 @@ def summarize(tab, rows, rec, mu):
 
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     _check_test("test")
     freeze_sha = hashlib.sha1(open(FREEZE, "rb").read()).hexdigest()
     sel = json.load(open(os.path.join(OUT, "selection.json")))
@@ -91,8 +93,11 @@ def main():
                 _, rec = evaluate(pol, env)
                 assert list(rec["row"]) == list(rows)
                 seeds.append(summarize(tab, rows, rec, mu))
-            keys = [k for k, v in seeds[0][0].items() if isinstance(v, (int, float)) and v is not None]
-            res[lab] = {k: float(np.mean([x[0][k] for x in seeds])) for k in keys}
+            keys = [k for k, v in seeds[0][0].items() if isinstance(v, (int, float)) or v is None]
+            res[lab] = {}
+            for k in keys:   # seeds with no pre-stop have false_prestop None -> mean over the others
+                vals = [x[0][k] for x in seeds if isinstance(x[0][k], (int, float))]
+                res[lab][k] = float(np.mean(vals)) if vals else None
             res[lab].update({k + "_sd": float(np.std([x[0][k] for x in seeds], ddof=1)) for k in ("J", "J_mu")})
             res[lab]["config"] = name
             cl[lab] = dict(J=np.mean([x[1] for x in seeds], 0), cost=np.mean([x[2] for x in seeds], 0),
@@ -157,7 +162,7 @@ def main():
         L.append("| %s | %+.2f [%+.2f, %+.2f] | %s | %s |" % (k, v["mean"], v["lo"], v["hi"], fmt_p(v["p_two"]),
                                                        fmt_p(v["p_holm"]) if "p_holm" in v else "—"))
     L.append("")
-    L.append("P1 동등(95% CI ⊂ [−1, +1]): %s" % comp["P1: PPO - dp_plugin (J_mu, mu=0.5mu*)"]["equivalent_within_1"])
+    L.append("P1 동등(95%% CI ⊂ [−1, +1]): %s" % comp["P1: PPO - dp_plugin (J_mu, mu=0.5mu*)"]["equivalent_within_1"])
     open(os.path.join(OUT, "FINAL_TEST.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("\n".join(L))
 
