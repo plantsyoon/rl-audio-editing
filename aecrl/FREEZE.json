@@ -1,0 +1,37 @@
+{
+  "title": "RL-test 300 one-shot evaluation (XT, RL_WORKFLOW.md section 5)",
+  "frozen_on": "2026-12-07",
+  "written_before": "any final-model training and any read of RL-test outcomes",
+  "test_split": {"name": "rl_test", "n": 300, "splits_hash": "04529a71899e"},
+  "data": {"table": "aecrl/data/table.npz", "costs": "aecrl/data/cost_tool.npy, cost_wall.npy", "mu_star": "aecrl/data/mu_star.json (frozen 2026-11-27)"},
+  "procedure": {
+    "featurizer_and_reward_constants": "fit on all of RL-dev (1,347 clips) - rl/evaluate.py build_fold(fold=None)",
+    "training_rows": "splits.json dev_inner.inner_train (1,077 clips)",
+    "early_stopping_and_checkpoint_selection": "greedy official J_mu on dev_inner.inner_val (270 clips), same rule and budget as the OOF runs (REINFORCE 50k steps, eval every 2k, patience 10; PPO 51,200 steps, eval every update)",
+    "hp_selection": "same rule as OOF selection: one grid run with seed 0 on dev_inner, pick the config with the highest inner_val J_mu. REINFORCE lr {1e-4,3e-4,1e-3} x M {1,4,8} (code arg --G); PPO eps {0.1,0.2,0.3} x c2 {0,0.01,0.05}. Done separately for each setting.",
+    "seeds": [0, 1, 2, 3, 4],
+    "settings": {"main": {"B": 3, "mu": "0.5 mu*"}, "quality": {"B": 3, "mu": 0}},
+    "policy_at_test": "greedy policy from best.pt of each seed",
+    "baselines": "identity, E15, rule_cascade, prestop_x+E15, dp_plugin (FQI) - scripts/run_baselines.py makers, fitted on RL-dev with the same inner split",
+    "platform": "local Windows CPU, Python venv from requirements.txt (torch 2.5.1+cpu). Server OOF runs were on Linux; results are not bit-identical (checked: same untrained score, best checkpoint differs slightly)."
+  },
+  "comparisons": {
+    "preregistered_primary": {
+      "source": "MDP_FORMULATION.md section 6 (P1, P2), Holm over the two",
+      "P1": "PPO - dp_plugin, J_mu, B=3, mu=0.5mu*; equivalence margin +-1.0: 'equivalent' if the 95% CI lies inside [-1, +1]",
+      "P2": "PPO - E15, J, B=3, mu=0 (paired)"
+    },
+    "secondary_replication_of_deck_claims": {
+      "family": "REINFORCE (mu=0.5mu*) - {E15, rule_cascade, prestop_x+E15, dp_plugin} on J_mu, Holm over these 4",
+      "also_reported_without_test": "REINFORCE - E15 on J (quality) at mu=0.5mu*; prestop rate; mean tool cost; false-prestop rate",
+      "sensitivity": "REINFORCE - E15 J_mu with measured wall time plus the shared fixed cost 13.6 s/clip (0.226 min) for policies that use x, as in phase2/sequential A5"
+    }
+  },
+  "statistics": "per-clip contributions on the 300 test clips (macro decomposition, rl/data.py per_clip_J); RL policies averaged over the 5 seeds per clip; paired bootstrap over clips stratified by complexity, 10,000 resamples, seed 0 (rl/stats.py); two-sided p, reported as p < 1e-4 when no resample crosses 0",
+  "power_note": "n = 300 gives a minimum detectable effect of about 3.2 J (aecrl/algos/ppo/INTERP.md). Non-significance on test is expected for effects of the OOF size (~1 point) and is not by itself evidence against the OOF result.",
+  "rules": [
+    "Test is evaluated once, by scripts/final_test.py only; every call is logged in test_once.json with time and this file's sha1.",
+    "All results are reported whatever they are; nothing in this file is changed after the test run.",
+    "If a bug forces a rerun, the rerun and its reason are reported next to the first result."
+  ]
+}

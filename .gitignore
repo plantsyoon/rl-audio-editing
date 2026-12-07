@@ -32,10 +32,6 @@ id_rsa*
 # 3. 챌린지 원천·파생 데이터 (지시문 텍스트, clip별 judge 점수, 서버 경로 포함)
 #    → 공개 허락을 확인하면 해당 줄을 지우고 커밋한다 (SUBMISSION_CHECKLIST §4.3)
 # ---------------------------------------------------------------
-aecrl/data/table.npz
-aecrl/data/transitions_K3.npz
-aecrl/data/cost_tool.npy
-aecrl/data/cost_wall.npy
 # 상태 실험 임베딩 특징 (챌린지 오디오·지시문에서 추출)
 phase2/state/feats/
 # SeqEditEnv 파일럿 clip별 노드 로그 (지시문 원문 + 서버 wav 경로)

@@ -51,6 +51,8 @@ def main():
                     help="shuffle: permute reward rows among training clips (reward-shuffle control)")
     ap.add_argument("--steps", type=int, default=51200)
     ap.add_argument("--hidden", default="64,64")
+    ap.add_argument("--final", action="store_true",
+                    help="final model for RL-test: fit on all RL-dev, train on dev_inner.inner_train, select on dev_inner.inner_val; never touches RL-test (FREEZE.json)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
@@ -60,10 +62,15 @@ def main():
     B, mm, arms = SETTINGS[a.setting]
     tab = Table()
     mu = mm * tab.mu_star
-    feat, R, r_max = build_fold(tab, a.fold, arms, reward="soft", fit_split="outer_train")
-    tr_ids = tab.split_ids("inner_train", a.fold)
-    va_ids = tab.split_ids("inner_val", a.fold)
-    te_ids = tab.split_ids("outer_test", a.fold)
+    if a.final:   # featurizer/reward on all RL-dev; test slot = inner_val so RL-test is never read here
+        feat, R, r_max = build_fold(tab, None, arms, reward="soft")
+        tr_ids, va_ids = list(tab.splits["dev_inner"]["inner_train"]), list(tab.splits["dev_inner"]["inner_val"])
+        te_ids = va_ids; a.fold = 5
+    else:
+        feat, R, r_max = build_fold(tab, a.fold, arms, reward="soft", fit_split="outer_train")
+        tr_ids = tab.split_ids("inner_train", a.fold)
+        va_ids = tab.split_ids("inner_val", a.fold)
+        te_ids = tab.split_ids("outer_test", a.fold)
     Rtr = R
     if a.control == "shuffle":
         Rtr = R.copy()
