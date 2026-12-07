@@ -66,7 +66,7 @@ Windows에서 저장소 경로에 한글이 있으면 `AECRL_ROOT`가 Python에 
 
 예상 출력 (2026-12-07 실제 실행 결과):
 - (1) 285개 파일 모두 `OK`.
-- (2) `PASS` 31줄. Windows에서는 30개가 통과하고, 마지막 `cpu_guard` 검사가 `/proc/self/fd`가 없어 멈춥니다(Linux 전용 검사).
+- (2) `PASS` 31줄, 마지막 줄 `ALL 31 CHECKS PASSED`. Windows 11에서도 31개 모두 통과합니다(2026-12-07 확인, 약 11초).
 - (3) 마지막 줄 `bit-exact 285 / 285 runs`. 평균은 `MEAN reinforce|mu0.50| ... J 63.36  J_mu 62.69`, `MEAN ppo|P1| ... J 62.82  J_mu 62.29` 등 아래 표와 같습니다. CPU 1개로 약 1분.
 
 학습 명령(REINFORCE·PPO·DDQN·LinUCB/LinTS·CQL/BC), 데이터 생성, 서버 경로 규칙은 [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) §5–6에 있습니다. 진입점 예: `aecrl/algos/reinforce/run_job.py`, `aecrl/algos/ppo/train_job.py`, `aecrl/algos/ddqn/train.py`.
