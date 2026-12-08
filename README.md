@@ -11,7 +11,7 @@
 | 바로가기 | 위치 |
 |---|---|
 | 최종 PPT 보고서 (63장, 본문 28 + 부록 35) | [`presentation/Reinforcement_Learning_Project_Final.pptx`](presentation/Reinforcement_Learning_Project_Final.pptx) · [PDF](presentation/Reinforcement_Learning_Project_Final.pdf) |
-| 학습 모델 다운로드 | [GitHub Release v1.0 — `model_bundle.tar.gz`](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0) (56 MB, checkpoint 285개) |
+| 학습 모델 다운로드 | [GitHub Release v1.0 — `model_bundle.tar.gz`](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0) (56 MB, checkpoint 285개) · RL-test 최종 모델 `final_test_models.tar.gz` (1.8 MB, 20개) |
 | 상세 재현 문서 | [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) (데이터·환경·알고리즘별 명령·전체 결과) |
 | 핸드아웃 점검표 | [`docs/HANDOUT_CHECKLIST.md`](docs/HANDOUT_CHECKLIST.md) |
 | 코드 출처 정리 | [`docs/CODE_PROVENANCE.md`](docs/CODE_PROVENANCE.md) |
@@ -57,9 +57,12 @@ export AECRL_ROOT="$PWD/aecrl"       # Windows Git Bash: export AECRL_ROOT="$(cd
 python -W ignore model_bundle/load_and_eval.py --bundle model_bundle --code aecrl --report verify.json
 # 빠르게: --algo reinforce --setting mu0.50 --folds 0  (1 fold × 5 seed)
 
-# (4) RL-test 300 최종 평가 재현 — 계획은 aecrl/FREEZE.json, 16코어 CPU로 약 10분
-python -W ignore aecrl/scripts/final_train.py --par 12   # RL-dev 전체로 HP 선택 + seed 5개 학습 (test 미접근)
-python -W ignore aecrl/scripts/final_test.py             # test 1회 평가 → aecrl/runs/final/FINAL_TEST.md
+# (4) RL-test 300 최종 모델 — 계획은 aecrl/FREEZE.json
+#     학습된 모델: Release의 final_test_models.tar.gz (selection.json의 설정 × seed 0–4, 20개, SHA256SUMS 포함)
+#     다시 학습하려면(16코어 CPU로 약 10분, test 미접근):
+python -W ignore aecrl/scripts/final_train.py --par 12
+#     test는 2026-12-07에 이미 1회 사용했습니다. final_test.py는 기록용으로만 남겨 두었고 다시 실행하지 않습니다
+#     (실행하면 test를 읽고 aecrl/test_once.json에 호출이 추가됩니다). 결과는 aecrl/runs/final/FINAL_TEST.md.
 ```
 
 Windows에서 저장소 경로에 한글이 있으면 `AECRL_ROOT`가 Python에 전달되지 않거나 torch 캐시 폴더 생성이 실패할 수 있습니다. 이때는 영문 경로로 옮기거나 `export TORCHINDUCTOR_CACHE_DIR=<영문 임시 폴더>`를 함께 지정합니다.
@@ -162,7 +165,7 @@ CascadeEnv, RL-dev OOF n = 1,347, seed 5개, μ = 0.5μ\*, B = 3. 괄호는 E15 
 ## 4. 자료
 
 - **최종 PPT:** `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf`. 슬라이드별 수치 근거는 `presentation/SLIDE_EVIDENCE_MAP.md`, 수치 검증표는 `presentation/VERIFIED_NUMBERS.md`입니다.
-- **학습 모델:** [Release v1.0](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0)의 `model_bundle.tar.gz` (55,949,870 B, sha256 `8aee3a392dfda593c61a731704784d7884083444aa1cc195f2a8d389f324f1fc`). 구성과 선택 규칙은 묶음 안 `README.md`와 `presentation/MODEL_CHECKPOINTS.md`에 있습니다.
+- **학습 모델:** [Release v1.0](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0)의 `model_bundle.tar.gz` (55,949,870 B, sha256 `8aee3a392dfda593c61a731704784d7884083444aa1cc195f2a8d389f324f1fc`). 구성과 선택 규칙은 묶음 안 `README.md`와 `presentation/MODEL_CHECKPOINTS.md`에 있습니다. RL-test 300 평가에 쓴 최종 모델 20개는 같은 Release의 `final_test_models.tar.gz` (1,752,491 B, sha256 `db910dbb817a7e4740aed9424f9f490961993daef3a0ad5b4617ef825e023c69`)입니다. test 평가 뒤인 2026-12-08에 추가했고, 묶음 안 파일은 `aecrl/runs/final/`의 학습 산출물을 그대로 복사한 것입니다.
 - **상세 실험:** 전체 결론 [`docs/background/COURSE_PROJECT_FINAL_RESULTS.md`](docs/background/COURSE_PROJECT_FINAL_RESULTS.md), MDP 정의 [`MDP_FORMULATION.md`](MDP_FORMULATION.md), 수식–코드 대조 `presentation/MATH_AND_IMPLEMENTATION.md`.
 - **참고문헌:** 덱 28장(References)과 [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) §12. 강화학습 강의자료 01–12(2026년 2학기)를 이론 기준으로 썼습니다.
 - **외부 코드·데이터·모델:** RL 라이브러리는 쓰지 않았습니다(PyTorch·numpy·scikit-learn만 사용). 데이터는 MMAE 벤치마크(GC-4 대회) 편집 로그와 Qwen3-Omni 심사기 점수에서 만들었습니다. 원본 오디오, 실행 로그 원본, 심사 원응답은 넣지 않았습니다. 학습·평가에 쓰는 표(`aecrl/data/table.npz`: clip별 지시문·심사 점수·arm 로그 요약)와 비용 파일, clip ID, 집계 결과 JSON, Active Editing 합성 지시문(`phase3/active/data/instances.jsonl`)은 들어 있습니다. 자세한 출처는 [`docs/CODE_PROVENANCE.md`](docs/CODE_PROVENANCE.md)에 있습니다.

@@ -5,6 +5,7 @@
 - 서버 작업 폴더는 `~/aecrl/release_check/` 하나다. 그 밖의 서버 파일은 읽기만 했다. GPU는 쓰지 않았다(CPU, `CUDA_VISIBLE_DEVICES=""`, `nice -n 19`).
 - RL-test 300은 건드리지 않았다. 재평가 대상은 RL-dev outer_test 5 fold뿐이다.
 - 다운로드: [GitHub Release v1.0 `model_bundle.tar.gz`](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0) (55,949,870 B, sha256 `8aee3a39…f324f1fc`).
+- RL-test 300 최종 모델: 같은 Release의 `final_test_models.tar.gz` (1,752,491 B, sha256 `db910dbb…5e023c69`). `aecrl/runs/final/selection.json`의 설정 × seed 0–4 = 20개 `best.pt`와 `result.json`, `SHA256SUMS`. 2026-12-08 추가(test 평가 뒤, 파일은 학습 산출물 그대로).
 
 ## 1. 선택 checkpoint 표
 
