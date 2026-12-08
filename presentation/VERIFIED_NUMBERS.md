@@ -98,9 +98,9 @@
 |---|---:|---:|---|---:|---|---|
 | REINFORCE | 59.01 | 62.69 | **+3.68 [+3.06, +4.31]** | 60.60 | **+2.09 [+1.58, +2.61]** | 학습 전 = 같은 망 초기값 greedy(확률 표집 초기값 대비 +3.91). 셔플 = **선택된 fold별 설정 그대로** 셔플 보상으로 학습 |
 | PPO | 59.23 | 62.29 | **+3.06 [+2.53, +3.61]** | 60.66 | **+1.73 [+1.25, +2.23]** | 학습 전 = update 0 greedy. 셔플 = **고정 HP(ε 0.2, c2 0.01)**의 정상 보상 62.39 − 같은 HP 셔플 60.66 (선택된 PPO 62.29가 기준이 아님) |
-| Double DQN | 59.37 | 60.57 | **+1.20 [+0.71, +1.70]** | 59.54 | **+1.04 (점추정만; 문서의 +1.03은 반올림된 60.57−59.54)** | 셔플 차이 CI는 저장되지 않음 |
+| Double DQN | 59.37 | 60.57 | **+1.20 [+0.71, +1.70]** | 59.54 | **+1.04 [+0.58, +1.50]** (seed 단위 Welch, p .0012; 문서의 +1.03은 반올림된 60.57−59.54) | clip별 기록이 없어 paired bootstrap 불가 → seed 5 대 5 Welch 구간(`presentation/scripts/ddqn_shuffle_seed_ci.py`) |
 
-μ = 0: REINFORCE +2.38 [+1.73, +3.03](greedy 초기값 대비; INTEGRATED의 +2.28은 확률 표집 초기값 대비) / 셔플 +0.59 [+0.19, +1.01]; PPO +2.36 [+1.75, +2.96] / +1.03 [+0.58, +1.50]; DDQN +1.58 [+1.08, +2.09] / +1.08(점).
+μ = 0: REINFORCE +2.38 [+1.73, +3.03](greedy 초기값 대비; INTEGRATED의 +2.28은 확률 표집 초기값 대비) / 셔플 +0.59 [+0.19, +1.01]; PPO +2.36 [+1.75, +2.96] / +1.03 [+0.58, +1.50]; DDQN +1.58 [+1.08, +2.09] / +1.09 [+0.76, +1.42](seed 단위 Welch).
 상태: REINFORCE 점추정 raw(초기값 = main.json `init_greedy`; 셔플 60.60/62.27은 서버 runs/shuffle 25 run에서 재계산), CI는 **doc-CI**(`aecrl/algos/reinforce/RESULT_TABLES.md`, aggregate.py 출력). PPO·DDQN은 raw(`results_summary.json` comp.init_greedy / shuffle_vs_default, `ddqn/results.json`).
 
 ## 5. 통계 핵심
@@ -239,7 +239,7 @@
 |---|---|---|
 | 1 | 비용 R² "0.40"(PPO RESULT §8.4) vs "0.28"(SEQUENTIAL A5) | 0.40 = trim 적합 표본 안 R²(mu_star.json), 0.28 = 실측 wall 대비 검증 R²(a5_cost.json). 둘 다 표기, 의미 구분 |
 | 2 | REINFORCE μ=0 학습 전 대비 "+2.28"(INTEGRATED) vs "+2.38" | +2.28 = 확률 표집 초기값 대비, +2.38 = greedy 초기값 대비. μ=0.5의 +3.68은 greedy 기준 → 덱은 greedy로 통일(+2.38) |
-| 3 | 셔플 대조 정의가 알고리즘마다 다름 | REINFORCE = 선택 설정 그대로; PPO = 고정 HP 정상 62.39 vs 셔플 60.66; DDQN = 점추정. 그림 캡션에 명시 |
+| 3 | 셔플 대조 정의가 알고리즘마다 다름 | REINFORCE = 선택 설정 그대로; PPO = 고정 HP 정상 62.39 vs 셔플 60.66; DDQN = seed 단위 Welch 구간(clip별 기록 없음). 그림 각주에 명시 |
 | 4 | REINFORCE − E15 CI [0.68, 1.99](RESULT) vs [0.70, 1.99](SEQUENTIAL C1) | 같은 데이터 다른 bootstrap 난수. 원 RESULT 값 사용 |
 | 5 | G1 +2.23(공식) vs +0.87 / +1.51–1.73(helper), G4 +0.87 vs 0.00 / +0.82 | §7 참조: 트리 깊이·노드 집합·동점 규칙 차이. 공식값 사용 + 각주 |
 | 6 | 트리 oracle 65.02(gates.py) vs 62.43(helper) | 깊이 2 포함 vs 깊이 1 트리 |
@@ -280,7 +280,7 @@ fig01_dataset_categories · fig04a_algorithms_Jmu · fig04b_algorithms_J_mu05 ·
 | paired MDE ≈ 1.1 (Jμ, sd_diff 0.39) / ≈ 0.7 (J, P2 CI 반폭) | noise.json e_eval_sample | 파생 |
 
 ## 부록: Final 덱(2026-11-30) 추가 확인
-- 잘못된 사전 정지 실제 사례(Final 슬라이드 23): `scripts/extract_prestop_example.py` → `figure_data/prestop_example.json`. 고정 규칙(REINFORCE seed 0, C2b 291 clip 중 IF 이득이 중앙값 1/3에 가장 가까운 clip, 동률은 작은 행). 결과 행 1, id 69e897fbf1844435bec75ece, E15 arm, IF 1/3→2/3, CR 1→1, EM 0. 지시문은 `aecrl/data/table.npz` `texts[1]`에서 id 일치를 assert한 뒤 기록(공개 벤치마크 MMAE 지시문). clip J 66.7 vs 83.3, E15 추정 비용 0.274분.
+- 잘못된 사전 정지 실제 사례(Final 슬라이드 23): `presentation/scripts/extract_prestop_example.py` → `figure_data/prestop_example.json`. 고정 규칙(REINFORCE seed 0, C2b 291 clip 중 IF 이득이 중앙값 1/3에 가장 가까운 clip, 동률은 작은 행). 결과 행 1, id 69e897fbf1844435bec75ece, E15 arm, IF 1/3→2/3, CR 1→1, EM 0. 지시문은 `aecrl/data/table.npz` `texts[1]`에서 id 일치를 assert한 뒤 기록(공개 벤치마크 MMAE 지시문). clip J 66.7 vs 83.3, E15 추정 비용 0.274분.
 - 전처리 적합 범위: `build_fold(fit_split="outer_train")`이 TF-IDF·SVD·표준화·보상 정규화 상수를 outer_train 전체(inner_val 포함)에서 적합 → HP 선택은 엄밀한 nested CV가 아님. Final 슬라이드 5에 명시.
 
 ## RL-test 300 1회 평가 (덱 5·26·27·61·63장, README §3)

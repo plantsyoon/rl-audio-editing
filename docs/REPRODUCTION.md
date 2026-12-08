@@ -316,7 +316,7 @@ PYTHONUTF8=1 python scripts/generate_figures.py    # figure_data/*.json → figu
 |---|---|---|
 | REINFORCE | +3.68 [+3.06, +4.31] | +2.09 [+1.58, +2.61] |
 | PPO | +3.06 [+2.53, +3.61] | +1.73 [+1.25, +2.23] (고정 HP 기준) |
-| Double DQN | +1.20 [+0.71, +1.70] | +1.04 (점추정) |
+| Double DQN | +1.20 [+0.71, +1.70] | +1.04 [+0.58, +1.50] (seed 단위 Welch; `presentation/scripts/ddqn_shuffle_seed_ci.py`) |
 
 보상 셔플은 clip 특징과 보상의 연결만 끊는다. 정상 학습이 셔플보다 높다는 것은 정책이 **clip별 신호를 학습했다**는 뜻이다. 순차 RL이 필요하다는 증거는 아니다.
 

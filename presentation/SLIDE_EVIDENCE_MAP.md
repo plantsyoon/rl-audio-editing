@@ -25,7 +25,7 @@
 | 21, A12 | 사전 지정 P1: PPO − DP +0.72, 90% CI [+0.31, +1.13] → 동등성 판정 실패 | ΔJ_μ, TOST | P1 | results_summary.json summary.P1 (stat.PPO_P1_prereg_vs_DP) | raw |
 | 20 | 학습이 일어났다: REINFORCE 학습 전 대비 +3.68 [+3.06, +4.31], 셔플 대비 +2.09 [+1.58, +2.61] | ΔJ_μ | P1 | main.json init_greedy; RESULT_TABLES.md; server runs/shuffle (learn.REINFORCE.mu0.5) | doc-CI (점추정 raw) |
 | 20 | PPO 학습 전 대비 +3.06 [+2.53, +3.61], 셔플 대비 +1.73 [+1.25, +2.23] (셔플은 고정 HP ε0.2·c2 0.01 기준) | ΔJ_μ | P1 | results_summary.json comp (learn.PPO.mu0.5) | raw |
-| 20, A3 | DDQN 학습 전 대비 +1.20 [+0.71, +1.70], 셔플 대비 +1.03(점추정) | ΔJ_μ | P1 | ddqn/results.json (learn.Double DQN.mu0.5) | raw |
+| 20, A3 | DDQN 학습 전 대비 +1.20 [+0.71, +1.70], 셔플 대비 +1.04 [+0.58, +1.50](seed 단위 Welch, presentation/scripts/ddqn_shuffle_seed_ci.py) | ΔJ_μ | P1 | ddqn/results.json (learn.Double DQN.mu0.5) | raw |
 | 19 | 학습 곡선: inner-val J_μ 상승, train > val (fig05) | J_μ vs step | 선택 설정 25 run | server runs/*/curves.json.gz, curve.json → curves_raw.json | raw |
 | 19 | PPO 200k step: train 67.64 vs val 62.24 — 조기 종료 필요 | J | P2, ε0.2 c2 0.01, 2 seed | results_summary.json diag_200k (curve.PPO_200k_last) | raw |
 | 22, 23 | 이득은 "언제 실행하지 않을지"에서 온다: 사전정지 41–51% | prestop | P1 | p1.REINFORCE/PPO | raw |
@@ -163,7 +163,7 @@
 | 20 | 알고리즘별 성능 비교 | figure_data/fig04_algorithms.json; aecrl/runs/baselines/oof_baselines.json, oof_baselines_B1.json(B1_mu0.50 dp_plugin: J 63.50, Jμ 62.61, 비용 0.176); phase2/sequential/results/c1_main.md; aecrl/algos/ppo/results_summary.json(summary.P1/P2); phase2/sequential/results/a5_cost.json. |
 | 21 | 비용–품질 관계 | figure_data/fig08_pareto.json; aecrl/algos/reinforce/RESULT_TABLES.md(Pareto 표); data/mu_star.json; phase2/sequential/results/a5_cost.json. |
 | 22 | IF·CR·EMR 비교와 보상 변형 | figure_data/fig09_if_cr_emr.json; phase2/reward/results/{A1_own,A2_own,A3}.json; phase2/reward/REWARD_EXPERIMENTS.md. |
-| 23 | 잘못된 사전 정지 | phase2/reward/results/a4_identity.json(rates, attrib), phase2/reward/a4_identity.py; 사례: figure_data/prestop_example.json ← scripts/extract_prestop_example.py, 서버 reinforce runs/sel/*/f0_s0/result.json(test_best) 읽기 전용 사본, aecrl/data/table.npz 행 1(id 69e897fbf1844435bec75ece). |
+| 23 | 잘못된 사전 정지 | phase2/reward/results/a4_identity.json(rates, attrib), phase2/reward/a4_identity.py; 사례: figure_data/prestop_example.json ← presentation/scripts/extract_prestop_example.py, 서버 reinforce runs/sel/*/f0_s0/result.json(test_best) 읽기 전용 사본, aecrl/data/table.npz 행 1(id 69e897fbf1844435bec75ece). |
 | 24 | RQ4: 결정을 여러 단계로 늘리면 나아지는가 | phase2/sequential/results/c2_horizon.json, c1_main.json, c3_diversity.json; figure_data/fig15_budget.json. |
 | 25 | 추가 검증: 실제 순차 편집과 통제 환경 | phase2/seqenv/GATE_FINAL_RESULTS.md, PREREG_GATES.md; phase3/active/results/FINAL_ANALYSIS.json(요약, 세부는 50–55·58장 근거). |
 | 26 | 결과 해석 및 한계 | INTEGRATED_RESULTS.md §3, §7; COURSE_PROJECT_FINAL_RESULTS.md §0, §3.2, §4, §4.2, §7; phase2/seqenv/GATE_FINAL_RESULTS.md, FAILURE_ANALYSIS_V3.md §2, §5, §7; phase3/active/RL_NECESSITY_ANALYSIS.md §1, §4. |

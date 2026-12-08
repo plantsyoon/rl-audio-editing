@@ -53,7 +53,7 @@
 |---|---|
 | REINFORCE | **+2.09 [+1.58, +2.61]** |
 | PPO | **+1.73 [+1.25, +2.23]** |
-| Double DQN | +1.04 (점추정, `presentation/VERIFIED_NUMBERS.md` §4) |
+| Double DQN | +1.04 [+0.58, +1.50] (seed 단위 Welch, `presentation/VERIFIED_NUMBERS.md` §4) |
 
 보상 셔플은 clip 특징과 보상의 연결만 끊는다. 정상 학습이 1~2점 높다는 것은 정책이 clip마다 다른 신호를 보고 판단했다는 뜻이다.
 
