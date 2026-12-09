@@ -1,14 +1,14 @@
 # NEW_MDP_CANDIDATES — 도구 단위 MDP 후보 A–E 평가
 
-작성 2026-11-28 (toolrl 담당). 근거는 TOOL_LEVEL_ACTION_AUDIT.md(코드), ACTION_HEADROOM_PILOT.md(CPU 실제 실행, 6 clip·트리 3개), seqenv 보고서(GATE_FINAL_RESULTS 등)다. 표기는 `~/aecrl/audit/THEORY_NOTES.md`를 따른다. MDP $(S,A,P,R,\gamma)$ [01 p.29, p.32], Bellman 최적 $Q^*(s,a)=\sum_{s'}P(s'|s,a)[R+\gamma\max_{a'}Q^*(s',a')]$ [02 p.16], 문맥 밴딧 [05 p.38].
+작성 2026-11-28 (toolrl 담당). 근거는 TOOL_LEVEL_ACTION_AUDIT.md(코드), ACTION_HEADROOM_PILOT.md(CPU 실제 실행, 6 clip·트리 3개), seqenv 보고서(GATE_FINAL_RESULTS 등)다. 표기는 `~/aecrl/audit/THEORY_NOTES.md`를 따른다. MDP $`(S,A,P,R,\gamma)`$ [01 p.29, p.32], Bellman 최적 $`Q^*(s,a)=\sum_{s'}P(s'|s,a)[R+\gamma\max_{a'}Q^*(s',a')]`$ [02 p.16], 문맥 밴딧 [05 p.38].
 **모든 점수는 CPU 대리지표다(IF/CR/EMR 아님).**
 
 ## 0. 공통 정의
 
-- $x_0$: 원본 입력, $c$: 지시문. 상태 오디오는 $y_t$, 누적 편집 구간은 $\Sigma_t$, 길이 변경 여부는 $\ell_t$, 남은 예산은 $b_t$, 이미 쓴 행동 종류의 집합은 $U_t$다.
-- 전이 $P$: 도구 함수 $f_a$를 그대로 적용한다. DSP와 CPU 분리기(HTDemucs, DnR)는 **결정적**이므로 $P(s'|s,a)=\mathbb 1[s'=f_a(s)]$다(재실행 md5 일치로 확인). SAM 도구를 쓰면 seed에 따라 확률적이 된다.
-- 종료: STOP 행동 또는 $b_t=0$. 종료 전이에서 라우터 preserve를 적용한다(구간 밖 원본; $\ell=1$이면 건너뜀).
-- 보상: 종료할 때만 $R=\text{score}(\text{preserve}(y_T),x_0,c)-\lambda\cdot N_{\text{행동}}-\mu\cdot\text{시간}$, $\gamma=1$(짧은 에피소드).
+- $`x_0`$: 원본 입력, $`c`$: 지시문. 상태 오디오는 $`y_t`$, 누적 편집 구간은 $`\Sigma_t`$, 길이 변경 여부는 $`\ell_t`$, 남은 예산은 $`b_t`$, 이미 쓴 행동 종류의 집합은 $`U_t`$다.
+- 전이 $`P`$: 도구 함수 $`f_a`$를 그대로 적용한다. DSP와 CPU 분리기(HTDemucs, DnR)는 **결정적**이므로 $`P(s'|s,a)=\mathbb 1[s'=f_a(s)]`$다(재실행 md5 일치로 확인). SAM 도구를 쓰면 seed에 따라 확률적이 된다.
+- 종료: STOP 행동 또는 $`b_t=0`$. 종료 전이에서 라우터 preserve를 적용한다(구간 밖 원본; $`\ell=1`$이면 건너뜀).
+- 보상: 종료할 때만 $`R=\text{score}(\text{preserve}(y_T),x_0,c)-\lambda\cdot N_{\text{행동}}-\mu\cdot\text{시간}`$, $`\gamma=1`$(짧은 에피소드).
 - 판정 기준 6개(코디네이터 지시): ① 제어 가능한 효과 ② 측정 가능한 목표 ③ 행동 상호작용 ④ 비근시안 가치 ⑤ 공정하고 강한 비-RL 비교 ⑥ 싼 경험 수집. **사소한 정식화(해석해, 격자 탐색으로 풀림, 교환 가능, greedy = 최적)는 대조군으로 쓴다.**
 
 ## 1. 평가 표
@@ -30,33 +30,33 @@
 ## 2. 정식 MDP 스케치
 
 ### A. 적응형 소리 제거
-- $s_t=(y_t,x_0,c,\hat d,\Sigma_t,b_t)$. $\hat d$는 대상 설명(지시문에서 추출).
-- $a\in\{\text{residual}(k,[t_0,t_1])\}\cup\{\text{gain\_stem}(k,g,[t_0,t_1])\}\cup\{\text{STOP},\text{UNDO}\}$, 분리기 $k\in\{\text{htd},\text{dnr},\text{sam}\}$, $g\in\{-6,-10,-15,-20,-30\}$ dB.
-- $P$: CPU 분리기면 결정적, SAM이면 seed 분포.
-- $R=G_{\text{remove}}(y_T)+\beta\,P_{\text{keep}}(y_T)-\lambda n$, $T\le 3$.
-- Bellman: 결정적이므로 $V^*(s)=\max(R_{\text{stop}}(s),\max_a V^*(f_a(s)))$.
-- 파일럿 결과: res→res의 R은 res와 같다(C3 29.91 = 29.91). 두 번째 제거에는 가치가 없다. 사실상 1단계 문맥 밴딧 $\max_a\mathbb E[R\mid c,x_0,a]$다. **문제는 $R$을 잴 수 없다는 것이다**(평가기 ρ −0.36).
+- $`s_t=(y_t,x_0,c,\hat d,\Sigma_t,b_t)`$. $`\hat d`$는 대상 설명(지시문에서 추출).
+- $`a\in\{\text{residual}(k,[t_0,t_1])\}\cup\{\text{gain\_stem}(k,g,[t_0,t_1])\}\cup\{\text{STOP},\text{UNDO}\}`$, 분리기 $`k\in\{\text{htd},\text{dnr},\text{sam}\}`$, $`g\in\{-6,-10,-15,-20,-30\}`$ dB.
+- $`P`$: CPU 분리기면 결정적, SAM이면 seed 분포.
+- $`R=G_{\text{remove}}(y_T)+\beta\,P_{\text{keep}}(y_T)-\lambda n`$, $`T\le 3`$.
+- Bellman: 결정적이므로 $`V^*(s)=\max(R_{\text{stop}}(s),\max_a V^*(f_a(s)))`$.
+- 파일럿 결과: res→res의 R은 res와 같다(C3 29.91 = 29.91). 두 번째 제거에는 가치가 없다. 사실상 1단계 문맥 밴딧 $`\max_a\mathbb E[R\mid c,x_0,a]`$다. **문제는 $`R`$을 잴 수 없다는 것이다**(평가기 ρ −0.36).
 
 ### B. 음량 이득 최적화
-- $s=(x_0,c,\text{줄기 에너지 비율 }p,\text{피크 헤드룸 }h)$, $a=g\in\mathbb R$(연속), $T=1$.
-- 실현 변화 $\Delta\approx g$(C6). 혼합 변화는 $10\log_{10}(1-p+p\,10^{g/10})$, 포화점은 $h$로 해석적으로 정해진다.
-- $\arg\max_g R$은 1차원 단봉이다. RL은 불필요하다. **대조군.**
+- $`s=(x_0,c,\text{줄기 에너지 비율 }p,\text{피크 헤드룸 }h)`$, $`a=g\in\mathbb R`$(연속), $`T=1`$.
+- 실현 변화 $`\Delta\approx g`$(C6). 혼합 변화는 $`10\log_{10}(1-p+p\,10^{g/10})`$, 포화점은 $`h`$로 해석적으로 정해진다.
+- $`\arg\max_g R`$은 1차원 단봉이다. RL은 불필요하다. **대조군.**
 
 ### C. 배경 보존
 - 보존은 도구 계약(`blend_in_span`)과 preserve가 이미 강제한다(구간 밖 비트 동일). 남은 자유도는 "구간을 얼마나 넓게 잡나"와 "길이 변경 도구를 쓰나" 정도다.
-- 순차 결정 문제가 아니라 **제약** $\text{CR-proxy}(y_T)\ge\tau$로 쓰는 것이 맞다(제약 RL은 seqenv에서 이미 실패한 축이라 다시 열지 않는다).
+- 순차 결정 문제가 아니라 **제약** $`\text{CR-proxy}(y_T)\ge\tau`$로 쓰는 것이 맞다(제약 RL은 seqenv에서 이미 실패한 축이라 다시 열지 않는다).
 - 보존 대리는 측정 가능하다(clip 안 ρ ≈ −0.44). 다른 후보의 **보조 보상·제약**으로 재사용한다.
 
 ### D. 다중 지시 편집 (Multi-Objective Sequential Audio Editing)
-- $s_t=(y_t,x_0,c=\{c_1..c_m\},U_t,\Sigma_t,\ell_t,b_t,\text{peak}(y_t))$.
-- $a\in\{(\text{종류 }u\notin U_t,\ \theta_u)\}\cup\{\text{STOP}\}$. 종류는 지시 항목에 대응한다(gain_stem 대상 k, residual, eq preset, cut 등). $\theta$는 세기·구간·분리기다.
-- $P$: 결정적(CPU). 두 번째 이후 행동은 **현재 $y_t$를 다시 분리**한다. 그래서 $f_b\circ f_a\ne f_a\circ f_b$일 수 있다. 실제로 파형은 −21~−36 dB만큼 다르다.
-- $R=\sum_i G_i(y_T)+P(y_T)-\lambda n$, $T\le m$(+1).
-- 비근시안이 되는 조건: $Q^*(s,a)\ne r_{\text{greedy}}(s,a)+\max V^*$, 즉 지금의 최선 1단계 행동이 뒤 행동의 효과를 줄이거나 키울 때다.
+- $`s_t=(y_t,x_0,c=\{c_1..c_m\},U_t,\Sigma_t,\ell_t,b_t,\text{peak}(y_t))`$.
+- $`a\in\{(\text{종류 }u\notin U_t,\ \theta_u)\}\cup\{\text{STOP}\}`$. 종류는 지시 항목에 대응한다(gain_stem 대상 k, residual, eq preset, cut 등). $`\theta`$는 세기·구간·분리기다.
+- $`P`$: 결정적(CPU). 두 번째 이후 행동은 **현재 $`y_t`$를 다시 분리**한다. 그래서 $`f_b\circ f_a\ne f_a\circ f_b`$일 수 있다. 실제로 파형은 −21~−36 dB만큼 다르다.
+- $`R=\sum_i G_i(y_T)+P(y_T)-\lambda n`$, $`T\le m`$(+1).
+- 비근시안이 되는 조건: $`Q^*(s,a)\ne r_{\text{greedy}}(s,a)+\max V^*`$, 즉 지금의 최선 1단계 행동이 뒤 행동의 효과를 줄이거나 키울 때다.
 - 파일럿에서 그런 경우는 ① 중간 soft clip(헤드룸을 먼저 쓰면 나중 이득이 깎임) ② 길이 변경(뒤 행동의 구간 좌표·preserve가 바뀜) 둘뿐이었다. 둘 다 규칙(전역 1회 혼합 + 피크 맞춤, 길이 변경은 마지막)으로 없앨 수 있다. 국소 평가로는 상호작용 \|I\| ≤ 0.63점이다.
 
 ### E. 편집 구간 최적화
-- $s=(x_0,c,\text{Read 결과 구간들})$, $a=(\delta_0,\delta_1)$ 경계 보정 또는 구간 부분집합 선택, $T=1$.
+- $`s=(x_0,c,\text{Read 결과 구간들})`$, $`a=(\delta_0,\delta_1)`$ 경계 보정 또는 구간 부분집합 선택, $`T=1`$.
 - 최적은 Read 구간 그대로다(C5: pad 0이 최선, C4: 정답 경계 ±0.5 s 안에서 htd R 14.9~16.7). 1단계 격자 문제다. 불확실성은 Read(ASR·CLAP 타임스탬프)의 품질에 있고, 그것은 GPU 지각 서버의 몫이다. **대조군.**
 
 ## 3. 종합

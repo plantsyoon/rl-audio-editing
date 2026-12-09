@@ -66,17 +66,17 @@ Gymnasium과 RL 라이브러리 없이 numpy/PyTorch로 직접 구현했다(`aec
 
 | 요소 | 정의 |
 |---|---|
-| State(관측) | $o_t=(x_i, m_t, \Phi_t, C_t, b_t/B)$ = **149차원**<br>· $x_i$ 54 = 지시문 TF-IDF→SVD 32 + 구조 3 + 분류기 19<br>· 실행 마스크 3<br>· 실행한 arm의 trace 요약 3×30<br>· 누적 비용 1<br>· 남은 예산 비율 1<br>clip 정체 $i$는 관측에 없다(정보 상태 MDP(Markov Decision Process)) |
+| State(관측) | $`o_t=(x_i, m_t, \Phi_t, C_t, b_t/B)`$ = **149차원**<br>· $`x_i`$ 54 = 지시문 TF-IDF→SVD 32 + 구조 3 + 분류기 19<br>· 실행 마스크 3<br>· 실행한 arm의 trace 요약 3×30<br>· 누적 비용 1<br>· 남은 예산 비율 1<br>clip 정체 $`i`$는 관측에 없다(정보 상태 MDP(Markov Decision Process)) |
 | Action | 7개(유효 행동 마스크 적용)<br>· `0–2` CALL_{E15,E12,E13}: 미실행이고 b>0일 때 유효<br>· `3` SUBMIT_identity: 항상 유효<br>· `4–6` SUBMIT_k: 실행한 arm만 유효 |
-| Reward | CALL_k → $-\mu c_{ik}$ (분 단위 추정 도구 비용)<br>SUBMIT_j → $R_{ij}=w\frac{N}{N_{IF}}\mathrm{IF}_{ij}+(1-w)\frac{N}{N_{CR}}\mathrm{CR}_{ij}+\beta\,\mathrm{EM}_{ij}$ (분해 보상, 주 설정 w=0.5, β=0)<br>학습에는 soft(3표 평균)를, 평가에는 공식 다수결을 쓴다 |
-| 전이·종료 | 같은 $i$에서는 결정적 lookup이다. SUBMIT이면 terminated다(truncation 없음). 예산 B=3, 지평 ≤ 4 step, **γ = 1** |
-| 목적·지표 | $J=0.5\,\mathrm{IF}+0.5\,\mathrm{CR}$ (공식 sample macro ×100)<br>$J_\mu=J-100\,\mu\,\bar C$<br>주 설정 μ = 0.5μ\* |
+| Reward | CALL_k → $`-\mu c_{ik}`$ (분 단위 추정 도구 비용)<br>SUBMIT_j → $`R_{ij}=w\frac{N}{N_{IF}}\mathrm{IF}_{ij}+(1-w)\frac{N}{N_{CR}}\mathrm{CR}_{ij}+\beta\,\mathrm{EM}_{ij}`$ (분해 보상, 주 설정 w=0.5, β=0)<br>학습에는 soft(3표 평균)를, 평가에는 공식 다수결을 쓴다 |
+| 전이·종료 | 같은 $`i`$에서는 결정적 lookup이다. SUBMIT이면 terminated다(truncation 없음). 예산 B=3, 지평 ≤ 4 step, **γ = 1** |
+| 목적·지표 | $`J=0.5\,\mathrm{IF}+0.5\,\mathrm{CR}`$ (공식 sample macro ×100)<br>$`J_\mu=J-100\,\mu\,\bar C`$<br>주 설정 μ = 0.5μ\* |
 
 `BanditEnv`(Track A)도 있다. 세 arm을 모두 실행한 뒤 고르는 1단계 문맥 밴딧이다. 문맥은 [x, φ×3]이다.
 
 ### 3.2 SeqEditEnv (Phase 2/3, 실제 순차 편집)
 
-CascadeEnv에는 "편집 결과가 다음 입력이 되는" 구조가 없다. 그래서 실제 라우터와 도구로 $x_{t+1}=f_{a_t}(x_t,q)$를 실행하는 환경을 따로 만들었다(`phase2/seqenv/`).
+CascadeEnv에는 "편집 결과가 다음 입력이 되는" 구조가 없다. 그래서 실제 라우터와 도구로 $`x_{t+1}=f_{a_t}(x_t,q)`$를 실행하는 환경을 따로 만들었다(`phase2/seqenv/`).
 
 | 항목 | 내용 |
 |---|---|

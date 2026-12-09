@@ -22,9 +22,9 @@
 | B1 | No-Read (최선 맹목) | Read를 쓰지 않는다. 후보는 STOP / 전역 VOL / **에너지 휴리스틱**(원본 RMS가 중앙값 + δ dB를 넘는 1 s 칸 상위 m개에 과제별 도구)이다. δ ∈ {0, 3, 6, 9}, m ∈ {1, 2, 3}, 도구 ∈ {MUTE, VOL} 격자 | train J 최대 |
 | B2 | Always-Read | 첫 단계에 DETECT(A)(compound면 다음에 DETECT(B)), 그다음 검출 항목 상위 n개를 과제별 도구로 편집(remove → MUTE, lower → VOL; compound는 A → MUTE, B → VOL), 그다음 STOP. 점수 하한 τ 미만인 항목은 건너뛴다 | n ∈ {1, 2, 3}, τ ∈ {0.05, 0.08, 0.12} |
 | B3 | Fixed Read sequence | DETECT(A), DESCRIBE(A)(, DETECT(B)) → B2와 같은 편집 규칙 | B2와 같음 |
-| B4 | Immediate Greedy | 매 단계 $\hat g(s,a)-\lambda c(a)$가 최대인 행동. ĝ는 train 전이에서 학습한 "그 행동의 즉시 품질 변화" 회귀기(GBRT, 배포 가능한 특징만). 최댓값 ≤ 0이면 STOP | 회귀기 하이퍼파라미터는 val |
-| B5 | Greedy VOI | B4에 Read의 한 단계 정보가치 추정을 더한다. Read의 값 = $\hat v(s)-\lambda c$, $\hat v$ = "읽은 뒤 최선 1단계 편집의 즉시 품질 변화" 회귀기(train에서 실제로 읽어 만든 표적). 편집의 값은 ĝ | val |
-| B6 | Supervised action-value | 신탁 DP의 Q 값(정답 미래)을 표적으로 $\hat Q(s,a)$를 회귀하고, 배포 때 argmax한다(정답 없이 특징만). **강한 비-RL 기준선** | val |
+| B4 | Immediate Greedy | 매 단계 $`\hat g(s,a)-\lambda c(a)`$가 최대인 행동. ĝ는 train 전이에서 학습한 "그 행동의 즉시 품질 변화" 회귀기(GBRT, 배포 가능한 특징만). 최댓값 ≤ 0이면 STOP | 회귀기 하이퍼파라미터는 val |
+| B5 | Greedy VOI | B4에 Read의 한 단계 정보가치 추정을 더한다. Read의 값 = $`\hat v(s)-\lambda c`$, $`\hat v`$ = "읽은 뒤 최선 1단계 편집의 즉시 품질 변화" 회귀기(train에서 실제로 읽어 만든 표적). 편집의 값은 ĝ | val |
+| B6 | Supervised action-value | 신탁 DP의 Q 값(정답 미래)을 표적으로 $`\hat Q(s,a)`$를 회귀하고, 배포 때 argmax한다(정답 없이 특징만). **강한 비-RL 기준선** | val |
 | B7 | Supervised whole-path | 초기 관측(과제, 원본 RMS)에서 신탁 최적 **행동열 템플릿**(B1·B2·B3 계열 템플릿 라이브러리 중 최선)을 분류해 실행 | val |
 | B8 | Contextual bandit (LinUCB) | 초기 문맥 → B7과 같은 템플릿 라이브러리 중 하나. train에서 온라인 학습, α ∈ {0.1, 0.5, 1} | val |
 
