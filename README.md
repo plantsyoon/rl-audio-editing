@@ -16,9 +16,9 @@
 | 코드 출처 정리 | [`docs/CODE_PROVENANCE.md`](docs/CODE_PROVENANCE.md) |
 | RL-test 300 평가 결과 | [`aecrl/runs/final/FINAL_TEST.md`](aecrl/runs/final/FINAL_TEST.md) · 사전 고정한 계획 [`aecrl/FREEZE.json`](aecrl/FREEZE.json) |
 
-**처음 읽는 순서 (약 15분).** ① 이 README §2–3 → ② 덱 본문 28장(특히 7–12 환경, 18–25 결과, 26–27 결론) → ③ 숫자를 확인하려면 [`presentation/VERIFIED_NUMBERS.md`](presentation/VERIFIED_NUMBERS.md) → ④ 실행은 §1.
+**처음 읽는 순서 (약 15분).** ① 이 README §2–3 → ② 숫자를 확인하려면 [`presentation/VERIFIED_NUMBERS.md`](presentation/VERIFIED_NUMBERS.md) → ③ 실행은 §1.
 
-저장소 구성: `aecrl/`(환경·알고리즘·결과, 과제의 중심) · `phase2/`(보상·상태·순차성 분석, 실제 순차 편집 환경) · `phase3/active/`(통제 환경 실험) · `presentation/`(보고서와 그림) · `docs/`(재현·점검·출처, `docs/background/`는 개발 중 정리 문서) · `MDP_FORMULATION.md`(정식화와 사전 지정 계획). `extra/phase4_rlaif/`는 덱 이후의 과제 범위 밖 추가 연구입니다.
+저장소 구성: `aecrl/`(환경·알고리즘·결과, 과제의 중심) · `phase2/`(보상·상태·순차성 분석, 실제 순차 편집 환경) · `phase3/active/`(통제 환경 실험) · `presentation/`(수치 검증표와 그림) · `docs/`(재현·점검·출처, `docs/background/`는 개발 중 정리 문서) · `MDP_FORMULATION.md`(정식화와 사전 지정 계획). `extra/phase4_rlaif/`는 과제 범위 밖 추가 연구입니다.
 
 ---
 
@@ -86,7 +86,7 @@ Windows에서 저장소 경로에 한글이 있으면 `AECRL_ROOT`가 Python에 
 | State | 149차원: 지시문 특징 54 + 실행 마스크 3 + 실행한 arm의 로그 요약 3×30 + 누적 비용 + 남은 예산 비율 |
 | Action | 7개, 유효 행동 마스크 적용: CALL_{E15, E12, E13}(arm 실행), SUBMIT_identity(원본 제출), SUBMIT_k(실행한 결과 제출) |
 | Reward | CALL: −μ × 추정 도구 비용(분). SUBMIT: IF·CR 가중 점수. γ = 1, 예산 B = 3 |
-| 지표 | J = ½IF + ½CR(×100), J_μ = J − 100·μ·평균 비용. 주 설정 μ = 0.5μ\* (μ\* = 0.10186/분). 비용 단가와 μ\*는 fold를 나누기 전 RL-dev 전체(outer_test 포함)로 한 번 적합해 고정한 보상 상수입니다(경미한 누설, 덱 5장). |
+| 지표 | J = ½IF + ½CR(×100), J_μ = J − 100·μ·평균 비용. 주 설정 μ = 0.5μ\* (μ\* = 0.10186/분). 비용 단가와 μ\*는 fold를 나누기 전 RL-dev 전체(outer_test 포함)로 한 번 적합해 고정한 보상 상수입니다(경미한 누설). |
 
 직접 구현한 정책: REINFORCE(가치 기준선), PPO-clip(GAE), Double DQN, LinUCB/LinTS, 오프라인 CQL. 비교 대상: 기존 LLM 에이전트 E15, 규칙 기반 정책, DP plug-in, 행동 복제(BC). 하이퍼파라미터는 fold마다 inner validation으로 골랐습니다(`presentation/HYPERPARAMS.md`).
 
@@ -115,7 +115,7 @@ CascadeEnv, RL-dev OOF n = 1,347, seed 5개, μ = 0.5μ\*, B = 3. 괄호는 E15 
 
 **확인하지 못한 것**
 
-- 이 비교들은 사전 지정 주 가설이 아닌 탐색적 비교입니다(정책별 15개 비교 안에서 Holm 보정, 덱 20장).
+- 이 비교들은 사전 지정 주 가설이 아닌 탐색적 비교입니다(정책별 15개 비교 안에서 Holm 보정).
 - 위 비용은 도구 호출로 추정한 값입니다. 비용을 실측 시간으로 바꾸고, 상태 계산에 드는 공유 고정비(사전 정지 판단에 쓰는 분류기 등, 회귀 절편 13.6초/clip)를 더하면 REINFORCE − E15는 **+0.41 [−0.22, +1.08], Holm p 0.21로 유의하지 않습니다.** 13.6초는 상한 근사라, 실제 고정비가 이보다 작으면 차이는 커집니다.
 - 비용을 빼고(μ = 0) 품질 J만 보면 어떤 RL도 E15와 차이가 검출되지 않았습니다(PPO +0.48, Holm p 0.099).
 - 사전 정지한 clip의 약 절반(47–49%)은 편집했다면 더 나았던 clip이라, 정지 판단에는 개선 여지가 남아 있습니다.
@@ -155,16 +155,16 @@ CascadeEnv, RL-dev OOF n = 1,347, seed 5개, μ = 0.5μ\*, B = 3. 괄호는 E15 
 
 | 실험 | 표본 | 지표 | 결과 | 근거 |
 |---|---|---|---|---|
-| SeqEditEnv (실제 순차 편집) | RL-dev 120 clip 파일럿 | 심사 점수 − 실측 시간 비용 | 사전 등록 게이트 G1–G5 모두 미달 | 덱 25장, 부록 A15(50–55장), `phase2/seqenv/` |
-| Active Editing (통제 환경) | test 240 (과목 RL-test와 별개) | 정답 오디오 대비 dB | REINFORCE − 최강 비RL 규칙 +0.49 [−0.10, +1.09], Case A | 덱 25장, 부록 A17(58장), `phase3/active/results/FINAL_ANALYSIS.json` |
-| RLAIF 후보 선택 (덱 이후 추가 연구) | 봉인 69 clip | 기존 verifier 대비 ΔJ(%p) | 주 정책 −0.69 [−2.70, +1.43], 사전 기준 미달 | [`extra/phase4_rlaif/docs/FINAL_RLHF_REPORT.md`](extra/phase4_rlaif/docs/FINAL_RLHF_REPORT.md) |
+| SeqEditEnv (실제 순차 편집) | RL-dev 120 clip 파일럿 | 심사 점수 − 실측 시간 비용 | 사전 등록 게이트 G1–G5 모두 미달 | `phase2/seqenv/` |
+| Active Editing (통제 환경) | test 240 (과목 RL-test와 별개) | 정답 오디오 대비 dB | REINFORCE − 최강 비RL 규칙 +0.49 [−0.10, +1.09], Case A | `phase3/active/results/FINAL_ANALYSIS.json` |
+| RLAIF 후보 선택 (추가 연구) | 봉인 69 clip | 기존 verifier 대비 ΔJ(%p) | 주 정책 −0.69 [−2.70, +1.43], 사전 기준 미달 | [`extra/phase4_rlaif/docs/FINAL_RLHF_REPORT.md`](extra/phase4_rlaif/docs/FINAL_RLHF_REPORT.md) |
 
 ---
 
 ## 4. 자료
 
-- **슬라이드 근거:** 슬라이드별 수치 근거는 `presentation/SLIDE_EVIDENCE_MAP.md`, 수치 검증표는 `presentation/VERIFIED_NUMBERS.md`입니다.
+- **수치 근거:** 수치 검증표는 `presentation/VERIFIED_NUMBERS.md`, 주장별 근거 파일은 `presentation/SLIDE_EVIDENCE_MAP.md`입니다.
 - **학습 모델:** [Release v1.0](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0)의 `model_bundle.tar.gz` (55,949,870 B, sha256 `8aee3a392dfda593c61a731704784d7884083444aa1cc195f2a8d389f324f1fc`). 구성과 선택 규칙은 묶음 안 `README.md`와 `presentation/MODEL_CHECKPOINTS.md`에 있습니다. RL-test 300 평가에 쓴 최종 모델 20개는 같은 Release의 `final_test_models.tar.gz` (1,752,491 B, sha256 `db910dbb817a7e4740aed9424f9f490961993daef3a0ad5b4617ef825e023c69`)입니다. test 평가 뒤인 2026-12-08에 추가했고, 묶음 안 파일은 `aecrl/runs/final/`의 학습 산출물을 그대로 복사한 것입니다.
 - **상세 실험:** 전체 결론 [`docs/background/COURSE_PROJECT_FINAL_RESULTS.md`](docs/background/COURSE_PROJECT_FINAL_RESULTS.md), MDP 정의 [`MDP_FORMULATION.md`](MDP_FORMULATION.md), 수식–코드 대조 `presentation/MATH_AND_IMPLEMENTATION.md`.
-- **참고문헌:** 덱 28장(References)과 [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) §12. 강화학습 강의자료 01–12(2026년 2학기)를 이론 기준으로 썼습니다.
+- **참고문헌:** [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) §12. 강화학습 강의자료 01–12(2026년 2학기)를 이론 기준으로 썼습니다.
 - **외부 코드·데이터·모델:** RL 라이브러리는 쓰지 않았습니다(PyTorch·numpy·scikit-learn만 사용). 데이터는 MMAE 벤치마크(GC-4 대회) 편집 로그와 Qwen3-Omni 심사기 점수에서 만들었습니다. 원본 오디오, 실행 로그 원본, 심사 원응답은 넣지 않았습니다. 학습·평가에 쓰는 표(`aecrl/data/table.npz`: clip별 지시문·심사 점수·arm 로그 요약)와 비용 파일, clip ID, 집계 결과 JSON, Active Editing 합성 지시문(`phase3/active/data/instances.jsonl`)은 들어 있습니다. 자세한 출처는 [`docs/CODE_PROVENANCE.md`](docs/CODE_PROVENANCE.md)에 있습니다.
