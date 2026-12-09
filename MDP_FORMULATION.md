@@ -303,7 +303,7 @@ RL-dev의 바깥 5-fold로 측정한다. ridge와 GBM을 쓰고, 지표는 CV R�
 |---|---|---|
 | 리턴 | $`\gamma=1`$, 유한 지평, 종료 시 부트스트랩 없음 | [01 p.43], [10 p.7] |
 | 보상 분해 | $`\frac1N\sum_iR_{ij}=J_j`$를 build 단계에서 assert | — |
-| REINFORCE | $`\nabla J=\mathbb{E}[\sum_t\nabla\log\pi(a_t|s_t)(G_t-b(s_t))]`$, $`G_t=\sum_{t'\ge t}r_{t'}`$(무할인 reward-to-go) | [07 p.31, p.33–37] |
+| REINFORCE | $`\nabla J=\mathbb{E}[\sum_t\nabla\log\pi(a_t\vert s_t)(G_t-b(s_t))]`$, $`G_t=\sum_{t'\ge t}r_{t'}`$(무할인 reward-to-go) | [07 p.31, p.33–37] |
 | Actor-Critic | $`\delta_t=r_t+\gamma V(s_{t+1})(1-d_t)-V(s_t)`$, 종료 시 $`V=0`$ | [08 p.5–7] |
 | GAE | $`\hat A_t=\sum_k(\gamma\lambda)^k\delta_{t+k}`$. $`\gamma=1`$이고 종료 보상, 지평 ≤4이므로 λ는 critic 편향–분산 절충일 뿐이다. λ=0.95로 고정한다 | [09 p.38, p.40, p.50] |
 | PPO-clip | $`L=\mathbb{E}[\min(\rho_tA_t,\mathrm{clip}(\rho_t,1\pm\epsilon)A_t)]`$, 전체 손실 $`L^{CLIP}-c_1(V-V^{targ})^2+c_2H`$. old 확률은 수집 시 고정 | [09 p.24, p.30] |
@@ -312,8 +312,8 @@ RL-dev의 바깥 5-fold로 측정한다. ridge와 GBM을 쓰고, 지표는 CV R�
 | UCB 계열 | LinUCB $`\hat\theta_a^\top x+\alpha\sqrt{x^\top A_a^{-1}x}`$ (강의 UCB의 선형 일반화) | [05 p.26, p.38] |
 | Thompson | 강의는 Beta 사후분포. 여기서는 연속 보상이라 가우스 선형 사후분포로 확장 | [05 p.36] |
 | CQL | $`L=L_{DDQN}+\alpha\,\mathbb{E}_s[\log\sum_{a\in\mathcal{A}(s)}e^{Q(s,a)}-\mathbb{E}_{a\sim D}Q(s,a)]`$ | [12 p.15] |
-| BC | $`\max_\theta\mathbb{E}_{(s,a)\sim D}\log\pi_\theta(a|s)`$ | [11 p.4–10] |
-| IS/WIS/DR OPE | $`\hat J_{IS}=\frac1n\sum\prod_t\frac{\pi(a_t|s_t)}{\pi_\beta(a_t|s_t)}G`$. 행동 정책은 ε 혼합이라 지지 집합이 보장된다 | [03 p.56], [12 p.25] |
+| BC | $`\max_\theta\mathbb{E}_{(s,a)\sim D}\log\pi_\theta(a\vert s)`$ | [11 p.4–10] |
+| IS/WIS/DR OPE | $`\hat J_{IS}=\frac1n\sum\prod_t\frac{\pi(a_t\vert s_t)}{\pi_\beta(a_t\vert s_t)}G`$. 행동 정책은 ε 혼합이라 지지 집합이 보장된다 | [03 p.56], [12 p.25] |
 | 보상 형성 | 쓰지 않음. 쓴다면 잠재 기반, $`\Phi(\text{terminal})=0`$ | [10 p.15] |
 
 ## 9. 왜 이 정식화인가 (대안과 기각 이유)
