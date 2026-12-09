@@ -8,7 +8,7 @@
 - $x_0$: 원본 입력, $c$: 지시문. 상태 오디오는 $y_t$, 누적 편집 구간은 $\Sigma_t$, 길이 변경 여부는 $\ell_t$, 남은 예산은 $b_t$, 이미 쓴 행동 종류의 집합은 $U_t$다.
 - 전이 $P$: 도구 함수 $f_a$를 그대로 적용한다. DSP와 CPU 분리기(HTDemucs, DnR)는 **결정적**이므로 $P(s'|s,a)=\mathbb 1[s'=f_a(s)]$다(재실행 md5 일치로 확인). SAM 도구를 쓰면 seed에 따라 확률적이 된다.
 - 종료: STOP 행동 또는 $b_t=0$. 종료 전이에서 라우터 preserve를 적용한다(구간 밖 원본; $\ell=1$이면 건너뜀).
-- 보상: 종료할 때만 $R=\text{score}(\text{preserve}(y_T),x_0,c)-\lambda\cdot\#\text{행동}-\mu\cdot\text{시간}$, $\gamma=1$(짧은 에피소드).
+- 보상: 종료할 때만 $R=\text{score}(\text{preserve}(y_T),x_0,c)-\lambda\cdot N_{\text{행동}}-\mu\cdot\text{시간}$, $\gamma=1$(짧은 에피소드).
 - 판정 기준 6개(코디네이터 지시): ① 제어 가능한 효과 ② 측정 가능한 목표 ③ 행동 상호작용 ④ 비근시안 가치 ⑤ 공정하고 강한 비-RL 비교 ⑥ 싼 경험 수집. **사소한 정식화(해석해, 격자 탐색으로 풀림, 교환 가능, greedy = 최적)는 대조군으로 쓴다.**
 
 ## 1. 평가 표
