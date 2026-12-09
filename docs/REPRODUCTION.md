@@ -478,4 +478,4 @@ python load_and_eval.py --bundle . --code <저장소>/aecrl --report verify.json
 24. Xiao, S., et al. (2023). C-Pack (BGE(BAAI General Embedding)). arXiv:2309.07597.
 25. Wang, L., et al. (2022). Text Embeddings by Weakly-Supervised Contrastive Pre-training (E5). arXiv:2212.03533.
 
-**코드 출처.** 강의 예제(ex009, ex014–ex017, ex022, ex023)의 갱신식과 구조를 바탕으로 직접 다시 구현했다. 출처 분류와 확인할 항목은 `docs/CODE_PROVENANCE.md`에 있다. AI(Artificial Intelligence) 코딩 도구의 도움을 받았고, 수식과 코드는 `presentation/MATH_AND_IMPLEMENTATION.md`에서 줄 단위로 대조했다.
+**코드 출처.** 강의 예제(ex009, ex014–ex017, ex022, ex023)의 갱신식과 구조를 바탕으로 직접 다시 구현했다. 출처 분류는 `docs/CODE_PROVENANCE.md`에 있다. AI(Artificial Intelligence) 코딩 도구의 도움을 받았고, 수식과 코드는 `presentation/MATH_AND_IMPLEMENTATION.md`에서 줄 단위로 대조했다.

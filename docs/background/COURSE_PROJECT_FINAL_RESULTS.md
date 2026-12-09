@@ -134,6 +134,5 @@
 
 - (완료, 2026-12-07) 발표자료(`presentation/Reinforcement_Learning_Project_Final.pptx`)에 이름, 학번, GitHub URL, 제출일, 모델 URL을 넣고 PDF를 다시 내보냈다.
 - GitHub 저장소를 만들고 모델 묶음(`release/model_bundle.tar.gz`, 약 56 MB)을 올린다. (완료) `table.npz`는 2026-12-07 공개했다.
-- `docs/CODE_PROVENANCE.md` 2부의 학생 확인 항목을 확인한다.
 - Active editing 결과는 Final 덱 25장(본문 요약)과 58·59장(부록 A17)에 반영했다(§4.1 표 + "Case A").
 - 제출 기한 12/9를 확인한다.

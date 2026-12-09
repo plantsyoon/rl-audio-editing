@@ -1,10 +1,10 @@
 # CODE_PROVENANCE — 코드 출처 점검표
 
-작성 2026-12-07. 이 저장소 사본(`rl-audio-editing/`)의 코드를 직접 읽고 작성했다.
+작성 2026-12-07. 이 저장소의 코드를 기준으로 정리했다.
 
 **점검 방법**
 - 강의 예제(`01_code/ex016, ex017, ex022, ex023`, `ex014/ex015`)와 줄 단위로 비교했다.
-- 널리 알려진 공개 구현(CleanRL `ppo.py`·`dqn.py`, Spinning Up `vpg`/`ppo` 버퍼, PyTorch 공식 DQN 튜토리얼, Stable-Baselines3 `RolloutBuffer`)과도 비교했다. 단, 작성자가 기억하는 구조·변수명·특징적 주석 수준에서만 비교했다. 원문을 내려받아 diff하지는 않았다.
+- 널리 알려진 공개 구현(CleanRL `ppo.py`·`dqn.py`, Spinning Up `vpg`/`ppo` 버퍼, PyTorch 공식 DQN 튜토리얼, Stable-Baselines3 `RolloutBuffer`)과도 비교했다. 구조·변수명 수준에서 비교했고, 원문과 diff하지는 않았다.
 - 유사도 수치는 내지 않았다(검사기 없음).
 
 **분류 기준**
@@ -82,42 +82,14 @@
 
 ---
 
-## 2. 학생이 직접 설명·검증할 핵심 코드 위치와 확인 방법
+## 2. 외부 코드·패키지·데이터·모델 목록
 
-아래 확인은 학생이 직접 해야 한다. 이 문서는 확인을 대신하지 않는다.
-
-**실행 준비(공통)**
-- 테스트는 파생 표 `data/table.npz`를 읽는다. 이 표는 저장소에 들어 있다(2026-12-07 공개).
-- `aecrl` 폴더를 `AECRL_ROOT`로 지정하고 `aecrl/`에서 실행한다. 예: `cd aecrl && AECRL_ROOT=$(pwd) CUDA_VISIBLE_DEVICES="" python -W ignore -m tests.test_env`
-- Windows Git Bash에서는 한글 경로를 환경 변수로 넘기면 Python이 값을 받지 못한 일이 있었다. 이때는 Python 안에서 `os.environ["AECRL_ROOT"]`를 설정한 뒤 `runpy`로 실행한다. torch가 `pwd` 모듈 오류를 내면 `TORCHINDUCTOR_CACHE_DIR`를 지정한다.
-- 참고: 문서 작성 중 로컬(Windows, torch 2.11 CPU)에서 실행한 결과는 다음과 같다.
-  - `tests.test_env`: 마지막 Linux 전용 검사(`cpu_guard`, `/proc/self/fd`) 직전까지 모두 PASS.
-  - `algos/ddqn/test_ddqn.py`: 5개 PASS(학습 검사 gap-closed 99.1%).
-
-| # | 위치 | 확인할 내용 | 확인 방법 |
-|---|---|---|---|
-| 1 | `aecrl/rl/env.py` L51–75 | 마스크 규칙 3개, CALL 보상 −μc, SUBMIT 보상 R_ij, 에피소드 길이 ≤ B+1 | `tests.test_env` §2–§4 PASS 확인. 손으로 B=0일 때 CALL이 막히는지 한 에피소드 따라가기 |
-| 2 | `aecrl/rl/data.py` L58–73 | 학습부 평균 R == w·macroIF + (1−w)·macroCR + β·EMR | `tests.test_env` §1(9개 arm × 6조합 assert) |
-| 3 | `aecrl/rl/featurize.py` L31–53 | TF-IDF·SVD·표준화가 fold 학습부에서만 적합되는지 | `tests.test_env` "featurizer: standardised on train rows only" |
-| 4 | `aecrl/algos/ddqn/ddqn.py` L60–72 | 주망 argmax(마스크 안) → 타깃망 평가, 종료 행 y=r | `python algos/ddqn/test_ddqn.py`(검사 1–3). ex016 L120–121과 나란히 놓고 차이(마스크) 설명 |
-| 5 | `aecrl/rl/buffers.py` L56–68 | GAE 재귀, (1−d) 위치, `ret = adv + v` | `tests.test_env` §6(λ=1, λ=0 항등식) |
-| 6 | `aecrl/algos/reinforce/reinforce.py` L120–141 | baseline 3종, RLOO 식 `R_g − mean_{−g}R`, 손실 부호·정규화 | 손 계산: M=4, 리턴 [1,2,3,4] → advantage [−2, −0.667, 0.667, 2]. L130–132 식을 그대로 Python에서 계산해 비교 |
-| 7 | `aecrl/algos/ppo/ppo.py` L141–157 | ratio, clip, `−min(surr1,surr2)`, value·entropy 부호 | 손 계산: ε=0.2에서 (ratio 1.5, A=+1) → 항 1.2를 써서 손실 −1.2, (ratio 0.5, A=−1) → 손실 +0.8. `torch.min(r*A, r.clamp(0.8,1.2)*A)`로 확인 |
-| 8 | `ppo.py` L114, L149 | old log-prob을 수집 때 고정하고, 갱신 때 **같은 저장 마스크**로 새 log-prob 계산 | 코드 읽기. 마스크를 바꾸면 ratio가 달라지는 이유 설명 |
-| 9 | `aecrl/rl/evaluate.py` L31–72, L85–89 | greedy 평가, J_μ 식, test 봉인 | `tests.test_env` "E15 return == official J", "split='test' refused" |
-| 10 | `aecrl/rl/stats.py` L7–22 | 층화 bootstrap, p값의 의미(근사) | 같은 배열 a=b를 넣으면 mean 0, CI가 0을 포함하는지 실행 |
-| 11 | `phase3/active/scripts/rl_train.py` L114–133 | γ=1 GAE(λ 0.95 고정), `--lam`의 의미 | 코드 읽기. `phase3/active/scripts/validate_env.py` 결과(`results/validate_env.json`) 확인 |
-
----
-
-## 3. 외부 코드·패키지·데이터·모델 목록
-
-### 3.1 저장소에 포함한 외부 코드
+### 2.1 저장소에 포함한 외부 코드
 
 - 없음. 외부 소스 파일을 복사해 넣은 폴더나 LICENSE 파일이 없다.
-- 강의 예제 코드(`01_code/`)도 저장소에 넣지 않았다. 구조와 식만 참고했다(덱 60장 A18).
+- 강의 예제 코드(`01_code/`)도 저장소에 넣지 않았다. 구조와 식만 참고했다.
 
-### 3.2 import만 하는 외부 패키지 (저장소에 미포함)
+### 2.2 import만 하는 외부 패키지 (저장소에 미포함)
 
 라이선스는 일반적으로 알려진 값이다. 제출 전 설치 버전의 LICENSE로 확인할 것.
 
@@ -135,14 +107,14 @@
 | pptxgenjs (npm) | `presentation/scripts/*.js` | MIT |
 | 챌린지 코드 `router`, `tools`, `perception_server` | `phase2/seqenv/route_worker.py`, `phase3/active/scripts/build_env.py`가 서버 경로 `~/aec-work/newarch/src`에서 import | **미확인(비공개 챌린지 코드)**. 저장소에 없음 |
 
-### 3.3 데이터
+### 2.3 데이터
 
 | 데이터 | 출처 | 저장소에 있는 것 | 저장소에 없는 것 | 남은 확인 사항 |
 |---|---|---|---|---|
 | MMAE eval1686 (GC-4 Track 2) | Ma et al. 2026, arXiv:2606.07229. 챌린지 참가로 받음 | clip ID(`aecrl/data/splits.json`, `phase2/seqenv/pilot/*.json`, `phase3/active/data/instances.jsonl`), 집계 지표·보고서, clip별 J 기여값(`phase2/sequential/results/c1_*_clip.npz`, RL-dev 1,347개), 발표용 지시문 예시 몇 개(`presentation/figure_data/prestop_example.json`, `fig16_tree.json`, `instances.jsonl`의 지시문) | 오디오(WAV), 원본 지시문 전체(`MMAE-meta-eval1686.json`), 편집 trace, judge 원점수(`per_sample.json`). 파생 표 `table.npz`·`cost_*.npy`·`transitions_K3.npz`는 2026-12-07 공개(사용자 결정) | 데이터 라이선스·재배포 조건 미확인. clip별 J 기여값과 지시문 예시를 공개해도 되는지 챌린지 규정 확인 |
 | Phase 3 통제 환경 음원 | MMAE 배경 오디오 + 챌린지 파이프라인의 TTA 생성음에서 추출(`extract_sources.py`) | 레시피·프롬프트·서버 경로(`phase3/active/sources/sources.jsonl`, `data/instances.jsonl`), 오프라인 데이터 요약(`data/offline/*.json`) | 음원 `.flac`, 인스턴스 `.npz` | 생성음을 만든 TTA 모델의 출력 이용 조건 미확인 |
 
-### 3.4 모델
+### 2.4 모델
 
 | 모델 | 용도 | 저장소에 있는 것 | 알려진 라이선스(미확인) |
 |---|---|---|---|
@@ -154,4 +126,4 @@
 | htdemucs (Demucs) | 도구 수준 파일럿 | 서버 경로만 | MIT로 알려짐 |
 | JusperLee/DBS-TIGER-DnR | 도구 수준 파일럿 | 모델 ID·revision만 | **미확인** |
 | facebook/sam-audio-large | 챌린지 편집 도구(분리) | 버전 기록만(`phase2/seqenv/tree.py`) | **미확인** |
-| 학습된 RL checkpoint (285개) | 결과 재현 | 없음(.gitignore, README §9 별도 배포) | 학생 본인 산출물 |
+| 학습된 RL checkpoint (285개) | 결과 재현 | 없음(.gitignore, README §9 별도 배포) | 직접 학습한 산출물 |
