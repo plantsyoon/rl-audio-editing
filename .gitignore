@@ -190,3 +190,7 @@ presentation/CODE_MAPPING.md
 
 # 도구 상태 파일 (gh CLI 등)
 .local/
+
+# 최종 발표자료(PPT·PDF)는 저장소에 올리지 않음
+presentation/Reinforcement_Learning_Project_Final.pdf
+presentation/Reinforcement_Learning_Project_Final.pptx
